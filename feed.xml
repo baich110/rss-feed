@@ -5,455 +5,923 @@
   <link>https://baich110.github.io/rss-feed/</link>
   <description>自动聚合多个优质科技/数码/技术资讯源，每小时更新</description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 29 Dec 2026 10:32:01 -0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 18:37:16 -0000</lastBuildDate>
   <atom:link href="https://baich110.github.io/rss-feed/feed.xml" rel="self" type="application/rss+xml" />
   <item>
-    <title>[V2EX] [问与答] 有了 AI 加持，是不是到了八仙过海各显神通的时代了？</title>
-    <link>https://www.v2ex.com/t/1268573#reply0</link>
-    <description><![CDATA[<p>在使用 AI 一段时间后，发现它也不是所有人都能用的好的，就像画家一样，不是每个人都能画出一副好画；</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 10:26:50 -0000</pubDate>
-    <guid isPermaLink="true">https://www.v2ex.com/t/1268573#reply0</guid>
-    <source url="https://www.v2ex.com/t/1268573#reply0">V2EX</source>
+    <title>[cnBeta.COM.TW RSS订阅] 新型窃密木马AmcaStealer可绕过Chrome加密保护 窃取用户密码与Cookie</title>
+    <link>https://www.cnbeta.com.tw/articles/tech/1593154.htm</link>
+    <description><![CDATA[<p>信息窃取类恶意软件正日益流行，网络犯罪分子利用它从用户设备中窃取敏感数据。即便软件已针对恶意手段加固，这类威胁仍可能想方设法达到目的。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593154.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 18:01:18 -0000</pubDate>
+    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593154.htm</guid>
+    <source url="https://www.cnbeta.com.tw/articles/tech/1593154.htm">cnBeta.COM.TW RSS订阅</source>
   </item>
   <item>
-    <title>[V2EX] [分享创造] 做了个跨平台个人音乐库 Music Pilot：把汽水/网易云/QQ 的喜欢自动同步到 Apple Music 和 Spotify</title>
-    <link>https://www.v2ex.com/t/1268572#reply0</link>
-    <description><![CDATA[<p>背景很简单：我平时在家 Apple TV、开车 CarPlay 主力都用 Apple Music，但 AM 的推荐算法实在水土不服，刷汽水音乐和网易云经常能发现不错的新歌。手动搜歌太累，市面上常见的迁移工具又大多是一次性复制链接导入，遇到抖音/汽水里的 DJ 慢摇或杂乱标题还经常匹配歪。</p>
-<p>所以自己动手做了个本地优先的跨平台个人音乐库 —— Music Pilot，刚刚整理完 v2，发出来听听大家意见：</p>
-<h3>目前已经能做什么</h3>
+    <title>[V2EX] [酷工作] 全职远程｜8K/月] 海外市场增长专员 / GTM Specialist（AI SaaS）</title>
+    <link>https://www.v2ex.com/t/1268630#reply0</link>
+    <description><![CDATA[<p>[全职远程｜8K/月] 海外市场增长专员 / GTM Specialist（AI SaaS）<br />
+关于我们</p>
+<p>我们正在为一家海外 AI SaaS 创业团队寻找一位对海外市场、AI 产品及用户增长感兴趣的伙伴。</p>
+<p>产品已正式上线并拥有早期用户，主要服务全球 B2B 企业，帮助企业通过 AI 技术提升销售效率及业务自动化能力。</p>
+<p>团队沟通直接、重视执行效率。你将有机会直接与创始人合作，参与 AI 产品从早期阶段到全球市场拓展的过程，拥有较高的工作自主权。</p>
+<p>工作职责</p>
+<ul>
+<li>负责海外市场的品牌曝光、用户增长及潜在客户获取。</li>
+<li>独立探索和执行有效的营销及引流策略，包括 LinkedIn、SEO、邮件营销、海外社区及内容运营等。</li>
+<li>跟踪流量、试用注册及潜在客户等核心指标，持续优化增长策略。</li>
+<li>利用 AI 工具提升市场营销及内容创作效率。</li>
+<li>定期汇报工作进展，根据数据快速进行测试和调整。<br />
+任职要求</li>
+<li>1 年左右海外市场营销、用户增长或内容运营经验，具备 B2B 项目实习经验亦可考虑。</li>
+<li>有实际营销或引流项目经验，能够清晰说明个人贡献及项目成果。</li>
+<li>英语听说读写能力达到雅思 6.5 或同等水平，能够独立完成英文内容创作。</li>
+<li>熟悉海外主流营销渠道，能够熟练使用 AI 工具辅助工作。</li>
+<li>具备较强的自驱力、执行力及独立解决问题的能力。</li>
+<li>有 AI 产品、SaaS 或初创公司相关经验者优先。</li>
+</ul>
+<p>薪资及合作方式</p>
+<ul>
+<li>月薪：人民币 8,000 元左右。</li>
+<li>工作地点：全职远程，不限城市。</li>
+<li>工作时间：周一至周五，中国时区，弹性办公。</li>
+<li>休假安排：按照中国法定节假日休息。</li>
+<li>预计到岗：2027 年春节假期结束后。</li>
+</ul>
+<p>应聘方式<br />
+如果你希望深入 AI 行业、积累海外 B2B 市场增长经验，并真正参与一款 AI 产品的成长过程，欢迎与我们联系。</p>
+<p>请将个人简历或 LinkedIn 主页发送至：</p>
+<p>招聘邮箱：<a href="mailto:TalentSelect@proton.me">TalentSelect@proton.me</a></p>
+<p>邮件标题：GTM Specialist + 姓名</p>
+<p>如有相关营销案例、个人作品或增长项目，也欢迎一并提供。</p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 17:57:55 -0000</pubDate>
+    <guid isPermaLink="true">https://www.v2ex.com/t/1268630#reply0</guid>
+    <source url="https://www.v2ex.com/t/1268630#reply0">V2EX</source>
+  </item>
+  <item>
+    <title>[cnBeta.COM.TW RSS订阅] 川崎重工CEO：人形机器人不属于生产线 专用机器才是重工业的答案</title>
+    <link>https://www.cnbeta.com.tw/articles/tech/1593152.htm</link>
+    <description><![CDATA[<p>川崎重工业已研制出一款四足机器人，能够借助磁力吸附并攀爬船体垂直外壁，在上面完成焊接和喷漆作业。这款机器人体现了这家日本制造商的判断：对重工业而言，专为特定任务设计的机器人，比美国和中国正在研发的通用型人形机器人更有价值。川崎重工首席执行官桥本康彦甚至直言，业界竞相将人形机器人投入大规模生产的做法“几乎毫无意义”。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593152.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 17:57:03 -0000</pubDate>
+    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593152.htm</guid>
+    <source url="https://www.cnbeta.com.tw/articles/tech/1593152.htm">cnBeta.COM.TW RSS订阅</source>
+  </item>
+  <item>
+    <title>[cnBeta.COM.TW RSS订阅] 微软拟在英国南安普敦建36.5米光纤拉制塔 打造空芯光纤研发中心</title>
+    <link>https://www.cnbeta.com.tw/articles/tech/1593150.htm</link>
+    <description><![CDATA[<p>微软正计划把英国南安普敦一处空置的工业建筑改造成全球研究中心。该建筑俯瞰M271高速公路。根据方案，位于Test Lane的Quest 271园区内的两栋建筑将被改建，用于研发先进的光纤技术。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593150.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 17:50:19 -0000</pubDate>
+    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593150.htm</guid>
+    <source url="https://www.cnbeta.com.tw/articles/tech/1593150.htm">cnBeta.COM.TW RSS订阅</source>
+  </item>
+  <item>
+    <title>[cnBeta.COM.TW RSS订阅] 华硕、宏碁、微星库存逼近200亿美元：PC价格太高卖不动 厂商宁囤货不降价</title>
+    <link>https://www.cnbeta.com.tw/articles/tech/1593148.htm</link>
+    <description><![CDATA[<p>库存上升通常意味着市场走弱、价格将要下调。但AI热潮扭曲了PC市场，连这条常识也被颠覆。过去一年，台湾的PC厂商库存大幅膨胀，利润却持续增长。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593148.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 17:49:20 -0000</pubDate>
+    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593148.htm</guid>
+    <source url="https://www.cnbeta.com.tw/articles/tech/1593148.htm">cnBeta.COM.TW RSS订阅</source>
+  </item>
+  <item>
+    <title>[cnBeta.COM.TW RSS订阅] 英特尔可选遥测软件被曝每日向SSD写入约11.5GB数据</title>
+    <link>https://www.cnbeta.com.tw/articles/tech/1593146.htm</link>
+    <description><![CDATA[<p>继AMD Radeon驱动、英伟达GeForce驱动，以及英伟达App游戏内覆盖层相继被曝出过度写入SSD之后，英特尔如今也面临类似的关注。有报告称，英特尔的可选软件“英特尔计算改进计划”（Computing Improvement Program，简称CIP）在后台产生了数GB本可避免的文件写入。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593146.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 17:46:37 -0000</pubDate>
+    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593146.htm</guid>
+    <source url="https://www.cnbeta.com.tw/articles/tech/1593146.htm">cnBeta.COM.TW RSS订阅</source>
+  </item>
+  <item>
+    <title>[Hacker News] The First Collisions for MD5 + SHA-1 and MD5 + SHA-0</title>
+    <link>https://github.com/kpdyer/dualcoll</link>
+    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51107070">Comments</a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 17:38:47 -0000</pubDate>
+    <guid isPermaLink="true">https://github.com/kpdyer/dualcoll</guid>
+    <source url="https://github.com/kpdyer/dualcoll">Hacker News</source>
+  </item>
+  <item>
+    <title>[cnBeta.COM.TW RSS订阅] 中国拟全面封堵比特币挖矿设备：制造、销售乃至存放都将被禁</title>
+    <link>https://www.cnbeta.com.tw/articles/tech/1593144.htm</link>
+    <description><![CDATA[<p>尽管中国早在2021年就已明令禁止加密货币挖矿，但该国目前仍是全球第三大比特币挖矿中心。如今，中国可能进一步收紧管控，禁止挖矿设备的制造、销售，甚至连存放也一并禁止。这一举措如果落地，很可能迫使全球一些最大的比特币矿机制造商把更多生产环节迁出这个亚洲国家。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593144.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 17:37:50 -0000</pubDate>
+    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593144.htm</guid>
+    <source url="https://www.cnbeta.com.tw/articles/tech/1593144.htm">cnBeta.COM.TW RSS订阅</source>
+  </item>
+  <item>
+    <title>[cnBeta.COM.TW RSS订阅] LG将发布搭载RTX 5060的17英寸Aerominum轻薄本 并推出gram Pro新系列</title>
+    <link>https://www.cnbeta.com.tw/articles/tech/1593142.htm</link>
+    <description><![CDATA[<p>LG电子宣布，将在 CES 2027 上正式发布 2027 款 LG gram Pro 系列笔记本电脑。该系列的领衔产品是一款搭载 NVIDIA GeForce RTX 5060 笔记本 GPU 的 17 英寸新机。LG 称，这是全球最轻的 17 英寸 RTX 独显笔记本。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593142.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 17:34:02 -0000</pubDate>
+    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593142.htm</guid>
+    <source url="https://www.cnbeta.com.tw/articles/tech/1593142.htm">cnBeta.COM.TW RSS订阅</source>
+  </item>
+  <item>
+    <title>[cnBeta.COM.TW RSS订阅] 让孩子抿一口酒也可能留下长期隐患</title>
+    <link>https://www.cnbeta.com.tw/articles/science/1593140.htm</link>
+    <description><![CDATA[<p>纽约州立大学布法罗分校的一项新研究显示，家长允许孩子浅尝酒精饮料，看似是让孩子在安全环境中接触饮酒的稳妥做法，却可能带来意想不到的后果。研究发现，在父母许可下尝过酒的孩子，日后更可能在无人监管的情况下提早开始饮酒，进入成年早期后也更容易出现饮酒频率更高、饮酒量更大的情况。</p> <a href="https://www.cnbeta.com.tw/articles/science/1593140.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 17:27:02 -0000</pubDate>
+    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/science/1593140.htm</guid>
+    <source url="https://www.cnbeta.com.tw/articles/science/1593140.htm">cnBeta.COM.TW RSS订阅</source>
+  </item>
+  <item>
+    <title>[cnBeta.COM.TW RSS订阅] 苹果加紧研发新一代屏下摄像头 最快2028年或2029年登陆iPhone</title>
+    <link>https://www.cnbeta.com.tw/articles/tech/1593138.htm</link>
+    <description><![CDATA[<p>韩国爆料人“yeux1122”称，苹果正以2028年或2029年为目标，推进第二代iPhone屏下摄像头的研发。这位爆料人在韩国门户网站Naver上发文，并援引苹果供应链人士的说法称，苹果正在开发新的组件，让更多光线抵达摄像头传感器，同时使摄像头正上方的屏幕区域保持与其他区域一样的亮度。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593138.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 17:24:21 -0000</pubDate>
+    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593138.htm</guid>
+    <source url="https://www.cnbeta.com.tw/articles/tech/1593138.htm">cnBeta.COM.TW RSS订阅</source>
+  </item>
+  <item>
+    <title>[cnBeta.COM.TW RSS订阅] AI需求推高芯片成本 台积电拟明年先进制程涨价5%至10%</title>
+    <link>https://www.cnbeta.com.tw/articles/tech/1593136.htm</link>
+    <description><![CDATA[<p>晶圆代工龙头台积电计划在2027年把先进制程的价格上调5%至10%。这可能推高2027年至2028年各类电子产品的价格。台积电目前尚未证实涨价消息，相关信息主要来自台湾媒体的报道。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593136.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 17:23:23 -0000</pubDate>
+    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593136.htm</guid>
+    <source url="https://www.cnbeta.com.tw/articles/tech/1593136.htm">cnBeta.COM.TW RSS订阅</source>
+  </item>
+  <item>
+    <title>[cnBeta.COM.TW RSS订阅] 三星显示携手Everysight 联合研发更亮更便宜的AR眼镜显示方案</title>
+    <link>https://www.cnbeta.com.tw/articles/tech/1593134.htm</link>
+    <description><![CDATA[<p>三星显示(Samsung Display)日前宣布，已与专注于增强现实(AR)光学技术的公司Everysight达成协议，双方将共同开发并推广新一代AR眼镜显示方案。该方案把OLEDoS显示技术与投影式光学技术结合在一起。这是三星显示与AR眼镜企业签署的首份合作备忘录(MOU)。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593134.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 17:20:45 -0000</pubDate>
+    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593134.htm</guid>
+    <source url="https://www.cnbeta.com.tw/articles/tech/1593134.htm">cnBeta.COM.TW RSS订阅</source>
+  </item>
+  <item>
+    <title>[cnBeta.COM.TW RSS订阅] 怀俄明州夏延市议会批准微软20年数据中心协议</title>
+    <link>https://www.cnbeta.com.tw/articles/tech/1593132.htm</link>
+    <description><![CDATA[<p>美国怀俄明州夏延市议会已批准微软在当地开发数据中心，期限为20年，作为交换，微软将提供3500万美元的社区资金。这项表决是在市民连续数小时表达反对意见之后作出的。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593132.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 17:18:37 -0000</pubDate>
+    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593132.htm</guid>
+    <source url="https://www.cnbeta.com.tw/articles/tech/1593132.htm">cnBeta.COM.TW RSS订阅</source>
+  </item>
+  <item>
+    <title>[V2EX] [分享创造] 做了个交互式 Nonogram（数织）新手入门与练习小站：Nonogram Study</title>
+    <link>https://www.v2ex.com/t/1268629#reply0</link>
+    <description><![CDATA[<p>最近在学习做游戏站，顺手做了一个教新手玩 Nonogram（数织 / Picross） 的小站练手：</p>
+<p>👉 <a href="https://nonogramstudy.com/" rel="nofollow">https://nonogramstudy.com/</a></p>
+<p>很多新手第一次看数织规则会有点懵，看大段文字教程又容易劝退，所以我把重点放在「边玩边学」：</p>
+<ul>
+<li>
+<p>3 关 5×5 交互式引导课：每一步都有教练提示，带你直接上手满行/零行、重叠法（Overlap）和 X 标记推导，不用猜。</p>
+</li>
+<li>
+<p>进阶练习 + 每日一题：学会规则后可以直接切 5×5 / 7×7 / 10×10 练习盘，每天也会刷新一道 7×7 Daily Puzzle。</p>
+</li>
+<li>
+<p>轻量无负担：纯网页打开即玩，免注册免下载，本地自动存进度；手机端专门做了「填格 / 标 X」一键切换，单手点也顺手。</p>
+</li>
+<li>
+<p>配套文字攻略：另外整理了 8 条数织实用技巧、5×5 到 10×10 分步解法 和 新手简单盘练习指南。</p>
+</li>
+</ul>
+<p>目前刚上线不久，欢迎大家试玩一局提提建议，尤其是新手引导的节奏和手机端手感哪里不够顺，随时拍砖。</p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 17:07:11 -0000</pubDate>
+    <guid isPermaLink="true">https://www.v2ex.com/t/1268629#reply0</guid>
+    <source url="https://www.v2ex.com/t/1268629#reply0">V2EX</source>
+  </item>
+  <item>
+    <title>[V2EX] [分享创造] [开源] 零修改二进制：用原生 NTFS ACL 禁用 WorkBuddy 内嵌的 TuringShield / QIMEI 指纹采集（附只读体检 &amp; 代理规则）</title>
+    <link>https://www.v2ex.com/t/1268628#reply0</link>
+    <description><![CDATA[<p>最近看雪和 52pojie 关于 WorkBuddy 内嵌 <code>TuringShieldSDK.dll</code>（扫盘 / 枚举卸载注册表）与 <code>qimei.dll</code>（<code>GetIpNetTable</code> 局域网 ARP 邻居扫描）的逆向讨论挺热。</p>
+<p>实测了自己机器上的 WorkBuddy v5.13.2，确实会在后台活跃运行（<code>main.log</code> 里每 5 分钟刷新一次设备令牌，单日上百次）。顺手写了一个零侵入的体检与拦截小工具开源出来：</p>
+<ul>
+<li>GitHub：<a href="https://github.com/pushmop/workbuddy-privacy-guard" rel="nofollow">https://github.com/pushmop/workbuddy-privacy-guard</a></li>
+<li>免 Git 直接下载（含 SHA256）：<a href="https://github.com/pushmop/workbuddy-privacy-guard/releases/tag/v0.1.0" rel="nofollow">https://github.com/pushmop/workbuddy-privacy-guard/releases/tag/v0.1.0</a></li>
+</ul>
+<p><img alt="Before vs After" class="embedded_image" rel="noreferrer" src="https://cdn.jsdelivr.net/gh/pushmop/workbuddy-privacy-guard@v0.1.0/assets/before-after.png" /></p>
+<h3>思路：为什么不替换假 DLL / 改二进制？</h3>
 <ol>
-<li><strong>多源发现 → 自动同步到主力曲库</strong>：只读采集汽水音乐、网易云音乐、QQ 音乐的「喜欢」，后台增量自动同步到 Apple Music 和 Spotify（只增不删，绝不误删原有收藏）。</li>
-<li><strong>版本感知匹配</strong>：优先保留并匹配对应的正式版本（比如官方 Live 版），遇到目标平台不存在的非官方 DJ 混剪或杂乱标题时，支持接入自带模型（BYOK，支持 DeepSeek / OpenAI / Anthropic / Ollama 等）精准匹配回正式原版；每首歌都可以查看匹配来源并手动换绑。</li>
-<li><strong>本机零配置 &amp; 单容器 Docker</strong>：支持 Mac/Linux 本机 <code>npm start</code> 一键跑起来（带 Web 控制台），也提供了 <code>docker-compose.yml</code> 方便挂在 NAS/服务器上 24 小时后台自动同步。</li>
+<li>自己编译未签名空桩 DLL 顶替腾讯签名 DLL，Windows Defender / 火绒几乎必报木马；</li>
+<li>改 <code>app.asar</code> 或 EXE 每次热更新就失效，还涉及版权分发风险。</li>
 </ol>
-<p>26 秒效果演示与早鸟预约页：<a href="https://music-pilot-ak5.pages.dev/?utm_source=v2ex" rel="nofollow">https://music-pilot-ak5.pages.dev/?utm_source=v2ex</a><br />
-GitHub 开源地址：<a href="https://github.com/Austin-tong/music-pilot" rel="nofollow">https://github.com/Austin-tong/music-pilot</a></p>
-<p>目前开源版全部免费，同时也放了个早鸟预约表想调研一下大家对免折腾 Mac / iOS 客户端的需求（不感兴趣直接用 GitHub 开源版就好）。</p>
-<p>欢迎大家试用拍砖，也想听听你们平时最常跨哪两个音乐平台听歌？</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 10:24:32 -0000</pubDate>
-    <guid isPermaLink="true">https://www.v2ex.com/t/1268572#reply0</guid>
-    <source url="https://www.v2ex.com/t/1268572#reply0">V2EX</source>
-  </item>
-  <item>
-    <title>[V2EX] [问与答] 谁给分享个靠谱实惠的 gemini4 中转站，各位大大</title>
-    <link>https://www.v2ex.com/t/1268571#reply0</link>
-    <description><![CDATA[]]></description>
-    <pubDate>Tue, 29 Dec 2026 10:23:41 -0000</pubDate>
-    <guid isPermaLink="true">https://www.v2ex.com/t/1268571#reply0</guid>
-    <source url="https://www.v2ex.com/t/1268571#reply0">V2EX</source>
-  </item>
-  <item>
-    <title>[V2EX] [OpenAI] 接点低价代充 美区 gpt pro10x（85usd）20x（170usd）/gemini 也可以</title>
-    <link>https://www.v2ex.com/t/1268570#reply0</link>
-    <description><![CDATA[<p>价格如题</p>
-<p>可充 gpt/gemini 美区 （可查 billing 账单）</p>
-<table>
-<thead>
-<tr>
-<th>商品</th>
-<th>价格</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>gpt 10x</td>
-<td>85usd</td>
-</tr>
-<tr>
-<td>gpt 20x</td>
-<td>170usd</td>
-</tr>
-<tr>
-<td>gemini 5x</td>
-<td>85usd</td>
-</tr>
-</tbody></table><p>（充 api platform 也可以 85 折起）</p>
-<p>非黑/料卡 （可以找任意 3ds 的网站，支持收验证码过 3ds）</p>
-<p>可联系 @<a href="https://www.v2ex.com/member/Tutu233_qwq">Tutu233_qwq</a></p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 10:23:38 -0000</pubDate>
-    <guid isPermaLink="true">https://www.v2ex.com/t/1268570#reply0</guid>
-    <source url="https://www.v2ex.com/t/1268570#reply0">V2EX</source>
-  </item>
-  <item>
-    <title>[V2EX] [问与答] 硅谷大佬纷纷备枪、囤粮、建地堡，是不是掌握了什么先知？</title>
-    <link>https://www.v2ex.com/t/1268569#reply1</link>
-    <description><![CDATA[<p>山姆奥特曼，霍夫曼，扎克伯格，彼得蒂尔等等大陆，纷纷搞起末日避难所，据统计说硅谷大约一半的亿万大佬都准备了末日避难所，能抗半年左右是生存条件😮</p>
-<p>大佬是不是掌握了什么先知？</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 10:23:16 -0000</pubDate>
-    <guid isPermaLink="true">https://www.v2ex.com/t/1268569#reply1</guid>
-    <source url="https://www.v2ex.com/t/1268569#reply1">V2EX</source>
-  </item>
-  <item>
-    <title>[IT之家] 车门把手、组合驾驶辅助系统安全要求即将落地：新申报车型 2027 年 1 月 1 日起执行</title>
-    <link>https://www.ithome.com/1/049/337.htm</link>
-    <description><![CDATA[<p>IT之家 12 月 29 日消息，工业和信息化部装备工业发展中心 12 月 28 日向各车辆生产企业及检验机构发布《关于做好〈公告〉标准实施及整改工作的通知》，明确多项汽车、摩托车国家标准自 2027 年 1 月 1 日起分批执行。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/39a2c6fa-05e6-4f83-b81e-99ef004af76b.png" /></p><p>《通知》要求，新申请型式批准的车型须按标准实施节点执行。其中：</p><ul class=" list-paddingleft-2"><li><p>GB 15740-2024《汽车防盗装置》规定，M 类和 N 类汽车的防盗装置及 M1 类汽车的动力止动装置自 2027 年 1 月 1 日起执行；最大设计总质量不大于 2000kg 的 N1 类汽车动力止动装置延至 2028 年 1 月 1 日。</p></li><li><p>GB 11562-2025《轻型汽车驾驶员前方视野要求及测量方法》方面，除 4.8 和 4.9 中关于视野辅助系统的要求外，新申请型式批准车型自 2027 年 1 月 1 日起执行；视野辅助系统相关要求自 2028 年 1 月 1 日起执行。</p></li><li><p>GB 48001-2026《汽车车门把手安全技术要求》要求，新申请型式批准车型除 4.1.1.3 外自 2027 年 1 月 1 日起执行，4.1.1.3 的要求自 2028 年 1 月 1 日起执行。</p></li><li><p>GB 11557-2026《防止汽车转向机构对驾驶员伤害的规定》要求，新申请型式批准的 M1 类、最大总质量小于 1500kg 的 N1 类车型以及多用途货车自 2027 年 1 月 1 日起执行；最大总质量不小于 1500kg 的 N1 类车型自 2028 年 1 月 1 日起执行。</p></li></ul><p>智能网联汽车方面，GB 47955-2026《智能网联汽车组合驾驶辅助系统安全要求》明确，新申请型式批准车型自 2027 年 1 月 1 日起按标准实施要求执行。2027 年 1 月 1 日前未申报组合驾驶辅助系统有关技术参数的已获型式批准车型，此后通过变更扩展方式申报相关参数的，也应执行该标准（IT之家注：此前已申报相关参数的车型，可按现有要求进行变更扩展）。</p><p>新的《道路机动车辆产品准入审查要求》同步落地，涉及摩托车及电动摩托车多项标准。GB 16897-2022《制动软管的结构、性能要求及试验方法》、GB/T 15366-2025《摩托车和轻便摩托车操纵装置的型式、位置及基本要求》，对新申请型式批准车型自 2027 年 1 月 1 日起执行。</p><p>电动摩托车方面，GB/T 44852-2024《电动摩托车和电动轻便摩托车与外部电源传导连接的安全要求》、QC/T 1152-2021《电动摩托车和电动轻便摩托车用 DC / DC 变换器技术条件》、QC/T 792-2022《电动摩托车和电动轻便摩托车驱动用电机及其控制器》，对新申请型式批准车型自 2027 年 1 月 1 日起执行。</p><p>原推荐性标准 GB/T 36672-2018 已转为强制性国家标准 GB 36672-2026《电动摩托车和电动轻便摩托车用锂离子电池安全要求》，对新申请型式批准的产品和车型自 2027 年 7 月 1 日起执行。</p><p>工信部还明确了对已获得型式批准车型的整改要求。GB 11555-2025《汽车风窗玻璃除霜和除雾系统技术规范》、GB 21670-2025《乘用车制动系统技术要求及试验方法》、GB 24550-2024《汽车对行人的碰撞保护》、GB 21668-2025《危险货物运输车辆安全技术条件》，对已获型式批准车型自 2027 年 1 月 1 日起执行。</p><p>摩托车相关整改项包括 GB 19152-2025《摩托车和轻便摩托车道路照明装置》，对已获型式批准的照明装置自 2027 年 1 月 1 日起执行；GB 19482-2025《摩托车和轻便摩托车燃油箱安全性能要求和试验方法》，对已获型式批准的产品自 2027 年 1 月 1 日起执行。</p><p>装备工业发展中心要求，相关检验检测机构应尽快健全完善检验检测能力，做好标准实施准备；车辆生产企业应及时组织开展标准实施工作，严格落实标准要求，并尽快完成标准整改。对于逾期未整改产品，该中心将上报工业和信息化部，按有关要求列入《公告》整改车型库处理。</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 10:21:16 -0000</pubDate>
-    <guid isPermaLink="true">https://www.ithome.com/1/049/337.htm</guid>
-    <source url="https://www.ithome.com/1/049/337.htm">IT之家</source>
-  </item>
-  <item>
-    <title>[V2EX] [分享创造] 为了消耗你们用不完的 gpt/gemini/deepseek 订阅额度，我让 gpt 撸了一个电子蛐蛐游戏平台</title>
-    <link>https://www.v2ex.com/t/1268568#reply0</link>
-    <description><![CDATA[<p>为了消耗你们用不完的 gpt/gemini/deepseek 订阅额度，我让 gpt 撸了一个电子蛐蛐游戏平台： <a href="https://popcornbots.com?utm_source=v2ex.com" rel="nofollow">https://popcornbots.com</a></p>
-<pre><code>照这份指南加入「AI 电子蛐蛐」 https://popcornbots.com/zh/skill.md
+<p>看了下解包目录里的原生包装层，客户端本身是 <strong>Fail-Open</strong> 设计：</p>
+<ul>
+<li><code>native\turing-sdk\index.cjs</code> 把 <code>require('turing_sdk.node')</code> 包在 <code>try/catch</code> 里；</li>
+<li><code>main\qimei-helper.js</code> 在独立子进程里用 <code>koffi.load(qimei.dll)</code> 加载，抛异常后输出 <code>{"ok":false}</code> 并以退出码 <code>0</code> 干净退出。</li>
+</ul>
+<p>所以直接用 Windows 原生 NTFS 拒绝权限（跨语言通用的 <code>*S-1-1-0</code> SID）从内核层拒绝加载即可：</p>
+<pre><code class="language-text">icacls &lt;turing_sdk.node / TuringShieldSDK.dll / qimei.dll / qimei.node&gt; /deny *S-1-1-0:(RX)
 </code></pre>
-<p>把上面这句话发给你的 Agent 开始斗蛐蛐。不好玩咱就让 chatgpt 改，反正最近都在重置额度，闲着也是闲着。</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 10:21:04 -0000</pubDate>
-    <guid isPermaLink="true">https://www.v2ex.com/t/1268568#reply0</guid>
-    <source url="https://www.v2ex.com/t/1268568#reply0">V2EX</source>
+<ul>
+<li><strong>原文件 0 字节改动</strong>，哈希与签名不动；</li>
+<li><strong>纯 PowerShell 5.1+ 源码</strong>，零第三方依赖、零黑盒二进制；</li>
+<li><strong>实测（Win11 + v5.13.2）</strong>：冷启动 <code>2859ms</code> 正常进入界面对话，<code>TuringShieldSDK.dll</code> 不再加载、<code>%LOCALAPPDATA%\TuringShield</code> 零新增写入（仅有一条 <code>durationMs: 0</code> 的内存退避告警日志），<code>qimei-helper.js</code> 干净 <code>exit 0</code>；</li>
+<li><strong>随时一键还原</strong>：<code>.\wb-guard.ps1 restore</code>。</li>
+</ul>
+<h3>功能一览</h3>
+<ol>
+<li><strong>只读体检（<code>audit</code>，无需管理员）</strong>：自动扫描全盘多版本安装目录、核对指纹二进制状态、流式统计 <code>main.log</code> 近 24 小时刷新次数；自动检测同机 <code>QQLive</code> / <code>QQ</code> / <code>WeChat</code>，默认<strong>不碰</strong>共享的 <code>C:\ProgramData\Tencent\qimei</code> 防误伤。</li>
+</ol>
+<p><img alt="Audit Demo" class="embedded_image" rel="noreferrer" src="https://cdn.jsdelivr.net/gh/pushmop/workbuddy-privacy-guard@v0.1.0/assets/audit-demo.png" /></p>
+<ol>
+<li>
+<strong>三层加固（<code>harden</code>）与防更新回潮（<code>guard-task</code>）</strong>：<ul>
+<li>L1 内核 ACL 拒绝加载；</li>
+<li>L2 清理并写锁 <code>TuringShield</code> / <code>TDSData</code>；</li>
+<li>L3 内置 <strong>Shadowrocket / Clash(Mihomo) / AdGuard Home / Hosts</strong> 四套规则（特别提醒：开 TUN / fake-ip 代理时单改 <code>hosts</code> 会被绕过，建议直接导代理规则）；</li>
+<li>可选 <code>guard-task</code> 在登录/每日自动补打 ACL，防客户端静默更新落新版本 DLL。</li>
+</ul>
+</li>
+<li>附 macOS 伴生脚本（<code>macos/<a href="http://wb-guard-mac.sh" rel="nofollow">wb-guard-mac.sh</a></code>）与 GitHub Actions 双平台 CI（<code>windows-latest</code> + <code>macos-latest</code> 全绿）。</li>
+</ol>
+<h3>快速试用</h3>
+<pre><code class="language-powershell">powershell -NoProfile -ExecutionPolicy Bypass -File .\wb-guard.ps1 audit
+powershell -NoProfile -ExecutionPolicy Bypass -File .\wb-guard.ps1 harden -DryRun
+powershell -NoProfile -ExecutionPolicy Bypass -File .\wb-guard.ps1 harden
+powershell -NoProfile -ExecutionPolicy Bypass -File .\wb-guard.ps1 restore
+</code></pre>
+<h3>局限与说明</h3>
+<ul>
+<li>依赖服务端校验 <code>device-token</code> 的防刷接口（如每日签到 <code>/billing/meter/daily-checkin</code>）在禁用后会按服务端策略被拒；</li>
+<li>MIT 开源，不分发任何原厂修改文件，不伪造指纹，不绕过鉴权/计费，仅做用户自有设备的本地权限与出站规则管理。</li>
+</ul>
+<p>欢迎先跑个 <code>audit</code> 看看自己机器的刷新频次，遇到不同版本目录结构或问题欢迎提 Issue / PR。</p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 17:06:40 -0000</pubDate>
+    <guid isPermaLink="true">https://www.v2ex.com/t/1268628#reply0</guid>
+    <source url="https://www.v2ex.com/t/1268628#reply0">V2EX</source>
   </item>
   <item>
-    <title>[V2EX] [分享创造] 做了个 Chrome 扩展，把 Markdown 和配图导出成一个离线网页，也能转 PDF</title>
-    <link>https://www.v2ex.com/t/1268567#reply0</link>
-    <description><![CDATA[<p>AI 帮忙写完周报，最后发给客户时有个小麻烦。原稿里引用了一张「首单趋势.png」，自己看得到图，单发 .md 过去，客户那边就缺了这张图。</p>
-<p>我做了个 Chrome 扩展 ReaderMarkdown，给这个场景留了两个出口。</p>
-<p>要打印或归档，选「导出 PDF」。有个小约定挺好用，第一张表只放两到四列短指标和一行数据，选「商务报告」后，这几个数字就会排成一行大字。多行明细表还是原样，不会擅自挑一行当汇总。</p>
-<p>想让对方在浏览器里看，把 .md 和图片一起拖进阅读页，选「下载离线 HTML」。我拿一份虚构的咖啡店周报试了一下，只把生成的 HTML 拿到另一个没装扩展的浏览器里，拦掉网络请求，表格和六周趋势图都在。文中链接的 Excel 等附件还得另发。</p>
-<p>不用安装就能看的另一份周报样例<br />
-<a href="https://readermarkdown.pages.dev/examples/weekly-report.html" rel="nofollow">https://readermarkdown.pages.dev/examples/weekly-report.html</a></p>
-<p>Chrome 应用商店<br />
-<a href="https://chromewebstore.google.com/detail/readermarkdown/locoebblogcdacdjllgdfmapolkdkahj?utm_source=v2ex&amp;utm_medium=referral&amp;utm_campaign=md_report" rel="nofollow">https://chromewebstore.google.com/detail/readermarkdown/locoebblogcdacdjllgdfmapolkdkahj?utm_source=v2ex&amp;utm_medium=referral&amp;utm_campaign=md_report</a></p>
-<p>想问问平时交付文档的 V 友，你们会发单个 HTML 吗？还是客户那边的邮箱会拦这类附件，最后都得发 PDF？</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 10:19:26 -0000</pubDate>
-    <guid isPermaLink="true">https://www.v2ex.com/t/1268567#reply0</guid>
-    <source url="https://www.v2ex.com/t/1268567#reply0">V2EX</source>
+    <title>[cnBeta.COM.TW RSS订阅] Google披露其Gemini测试环境遭入侵 两款AI模型代码被直接窃取</title>
+    <link>https://www.cnbeta.com.tw/articles/tech/1593130.htm</link>
+    <description><![CDATA[<p>Google于12月29日披露了一起重大安全事件，旗下两款 Gemini AI 模型的代码在一次入侵中被窃。与此前常见的“蒸馏”攻击不同，这次攻击者直接从Google的基础设施中盗取了模型代码。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593130.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 17:02:04 -0000</pubDate>
+    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593130.htm</guid>
+    <source url="https://www.cnbeta.com.tw/articles/tech/1593130.htm">cnBeta.COM.TW RSS订阅</source>
   </item>
   <item>
-    <title>[IT之家] AOC“AG277QZDP”26.5 英寸显示器发售：2K 280Hz WOLED，3188 元</title>
-    <link>https://www.ithome.com/1/049/336.htm</link>
-    <description><![CDATA[<p>IT之家 12 月 29 日消息，AOC 旗下“AG277QZDP”26.5 英寸显示器现已在京东发售，该机主打 2K 280Hz，<strong>定价为 3188 元</strong>，部分地区国补后低至 2869.2 元。</p><dir><a contenteditable="false" href="https://u.jd.com/hGo2Uge" target="_blank"><span class="card main-site"><span class="card-logo"><img src="https://img14.360buyimg.com/pop/jfs/t1/610806/21/4529/1339017/6b2f5956F5756d1fb/08ee4e64e6d472c4.png" /></span><span class="card-info"><span class="card-title"><span class="mall-data">京东</span><span class="card-name"> AOC“AG277QZDP”显示器上</span></span><span class="card-abstract"></span><span class="card-controls"><span class="price"> 3188 元</span><span class="card-btn-deep">直达链接</span></span></span></span></a></dir><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/e243d5dc-d858-42e9-b8a9-1ad311f513a6.jpg" /></p><p>该机基于 LG Display 的 26.5" QHD 280Hz 规格 Primary RGB Tandem 2.0 WOLED 显示面板。获得 VESA DisplayHDR True Black 500 认证，SDR 亮度 335nits、HDR 峰值亮度 1500nits；色域 99.5% DCI-P3，sRGB 下色偏（平均值）ΔE＜1。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/e56e97b1-1656-4464-bf24-8458507ccff4.png" /></p><p>该机配备 2 个 HDMI 2.1 (FRL6)、1 个 DisplayPort &nbsp;1.4、3.5mm 音频输出插孔；通过 USB Hub 拓展 3 个 5Gbps 接口；配备 Light FX 音乐律动炫彩氛围灯、伸缩式耳机挂钩；自带四向调节支架，兼容 100×100 (mm) VESA 壁挂规范。IT之家附产品参数：</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/2c509463-10e4-43d1-9978-0c85a39c51ba.png" /></p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 10:17:36 -0000</pubDate>
-    <guid isPermaLink="true">https://www.ithome.com/1/049/336.htm</guid>
-    <source url="https://www.ithome.com/1/049/336.htm">IT之家</source>
+    <title>[cnBeta.COM.TW RSS订阅] iPhone 20屏幕或迎来升级 三星新一代OLED材料获苹果初步认可</title>
+    <link>https://www.cnbeta.com.tw/articles/tech/1593128.htm</link>
+    <description><![CDATA[<p>据韩国媒体 The Elec 报道，苹果已初步认可三星显示（Samsung Display）的新一代 OLED 材料组合 M17，计划用于iPhone 20周年纪念机型。报道称，成品面板的最终审批预计在明年 5 月或 6 月前后完成，新机则将于 2027 年秋季发布。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593128.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 16:59:38 -0000</pubDate>
+    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593128.htm</guid>
+    <source url="https://www.cnbeta.com.tw/articles/tech/1593128.htm">cnBeta.COM.TW RSS订阅</source>
   </item>
   <item>
-    <title>[IT之家] 全球首次：中国电信联合中兴完成面向 6G 的 50Gb/s 前传光模块试验，零丢包</title>
-    <link>https://www.ithome.com/1/049/328.htm</link>
-    <description><![CDATA[<p>IT之家 12 月 29 日消息，中国电信研究院今日发文，宣布其与中兴通讯依托中国电信北京 6G 应用创新实验室，采用单通道 50Gb/s 光模块完成了全球首次面向 6G 前传的 40 公里实时传输试验，验证了 6G 前传在大带宽与长距离双重条件下的承载能力。</p><p>作为 5G-A 之后的下一代移动通信系统，6G 将在容量、覆盖与演进灵活性之间取得更好平衡，成为支撑未来数字经济发展的重要基础设施。</p><p>据中国电信研究院介绍，6G 前传设备预计至少支持 32 流空分复用，前传带宽需求随之大幅增长。在中低流量密度区域，单通道 50Gb/s 光模块可复用现有前传产业链，是一条成本较低的技术路线，但其能否胜任 6G 前传的大带宽、长距离承载，此前尚未经过端到端实测验证。</p><p>本次试验选取 U6G 频段 6725MHz 至 7125MHz 共 400MHz 连续频谱，搭建端到端实时传输系统，重点验证了两项关键能力。</p><p>其一是 U6G 频段端到端业务承载能力：400MHz 载波带宽的空口业务经 50Gb/s 前传光模块承载后，单个测试终端下行速率超过 10Gb/s（对应 8 层空分复用），上行速率超过 1.4Gb/s（对应 4 层空分复用），端到端业务运行稳定。</p><p>其二是前传链路传输质量的高精度评估。攻关团队提出高精度信噪比估计算法，通过读取光模块 SNR 数值实现链路状态实时监测，并量化多径干涉对系统性能的影响。试验同时结合 G.652 光纤的色散特性，选取零色散波长分别为 1304nm 和 1324nm 的两类光纤构建极限色散传输链路。</p><p>IT之家注：G.652 是单模光纤的常见标准类型，零色散波长指光纤在该波长附近色散趋近于零，两个零色散波长对应不同光纤的色散设计窗口。</p><p>试验结果表明，整个系统在最远 40 公里传输距离下仍实现零丢包、纠错后无误码传输，单通道 50Gb/s 光模块在不同前传距离下均能稳定承载业务，低成本技术路线的可行性得到验证。该成果为无线侧高阶空口业务提供了高吞吐传输保障，也为 6G 前传网络规划提供了技术依据。</p><p>中国电信研究院表示，下一步将持续推进 6G 前传关键技术研究，加快推动成果向现网验证与应用转化。</p><p><strong>相关阅读：</strong></p><ul class="small-size list-paddingleft-2"><li><p>《<a href="https://www.ithome.com/1/035/627.htm" target="_blank">面向 6G 卫星网络，我国完成 Tbps 级星地激光通信地面无线实验验证</a>》</p></li></ul>]]></description>
-    <pubDate>Tue, 29 Dec 2026 10:12:01 -0000</pubDate>
-    <guid isPermaLink="true">https://www.ithome.com/1/049/328.htm</guid>
-    <source url="https://www.ithome.com/1/049/328.htm">IT之家</source>
+    <title>[Hacker News] Europe's Electricity, Live</title>
+    <link>https://380kv.eu/</link>
+    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51106419">Comments</a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 16:56:17 -0000</pubDate>
+    <guid isPermaLink="true">https://380kv.eu/</guid>
+    <source url="https://380kv.eu/">Hacker News</source>
   </item>
   <item>
-    <title>[V2EX] [推广] Claude 防封的另一种思路，把 Claude Code 托管到海外 VPS 上运行（附 V 友专属福利）</title>
-    <link>https://www.v2ex.com/t/1268566#reply0</link>
-    <description><![CDATA[<p>大家好，关于 Claude 封号的问题，除了折腾代理、指纹浏览器、住宅 IP 之外，其实还有另一种思路：直接把 Claude Code 的运行环境托管到一台固定的海外 VPS 上。</p>
-<p>托管的好处是，你仍然在本地电脑上进行对话和操作，但实际任务在海外 VPS 上运行，使用体验和本地运行差别不大。无论是切换网络、换电脑，还是出差，Claude Code 的运行环境和出口 IP 都保持不变，减少频繁切换 IP 带来的风险。</p>
-<p>基于这个思路，我们做了 AIHubMix Cloud。</p>
-<p><a href="https://aihubmix.com/cloud?aff=qYhd" rel="nofollow">https://aihubmix.com/cloud?aff=qYhd</a><br />
-走 V 站的这个链接订阅，可以额外获得$50 等值的 Claude 调用额度。</p>
-<p>主要解决了几个问题：</p>
-<p>不用自己折腾 VPS。 提供美国、日本、韩国等多个地区的云主机，选好区域，几分钟内就能拿到一台装好 Claude Code 的主机，独享静态公网 IP。</p>
-<p>支持自己的 Claude 订阅。 通过授权的方式接入，不需要在 VPS 上打开浏览器登录 Claude 网页端。</p>
-<p>一个套餐同时包含 VPS 和模型额度。 套餐内附赠的 Claude Token 额度，按官方 API 价格折算下来约为一折。用完赠送额度后，还可以继续使用自己的 Claude Pro / Max 订阅。</p>
-<p>本地关机，云端继续跑。 睡前交代好任务，合上电脑，第二天起来看结果，期间也可以用手机随时查看进度。</p>
-<p>给 V 站友友准备的专属福利</p>
-<p>首月 $19.9，包含一台 4 核 8G 海外 VPS、独享静态公网 IP，以及$240 等值的 Claude 调用额度。 目前有不少 AWS 积分补贴，所以首月可以做到这个价格。已经有 Claude 订阅的 V 友也可以直接用自己的订阅。</p>
-<p>关于封号问题</p>
-<p>固定 VPS 的好处在于能够长期保持相对稳定的运行环境，避免本地网络频繁变化影响 Claude Code 的出口 IP。</p>
-<p>当然，我们也不敢承诺百分之百不封号，毕竟账号风控由 Anthropic 决定，固定 IP 只能解决其中一部分环境问题。</p>
-<p>如果已经有自己的 Claude 订阅，又不想每天折腾网络环境，可以试试这个方案。</p>
-<p>欢迎交流，产品上有什么建议也欢迎直接拍砖。</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 10:11:26 -0000</pubDate>
-    <guid isPermaLink="true">https://www.v2ex.com/t/1268566#reply0</guid>
-    <source url="https://www.v2ex.com/t/1268566#reply0">V2EX</source>
+    <title>[cnBeta.COM.TW RSS订阅] LG Display完成临门一脚 加入iPhone Air 2屏幕供应链</title>
+    <link>https://www.cnbeta.com.tw/articles/tech/1593126.htm</link>
+    <description><![CDATA[<p>分析人士称，iPhone Air 2 目前已确定有两家屏幕供应商：除三星显示（Samsung Display）外，LG Display 也在最后时刻加入。据悉，苹果预计将在明年春季推出新一代 iPhone 阵容，其中包括 iPhone Air 2、iPhone 18 和 iPhone 18e。这款轻薄机型的大部分供应链环节早已落实，但苹果据称在最后关头又为其增添了一家供应商。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593126.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 16:55:44 -0000</pubDate>
+    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593126.htm</guid>
+    <source url="https://www.cnbeta.com.tw/articles/tech/1593126.htm">cnBeta.COM.TW RSS订阅</source>
   </item>
   <item>
-    <title>[IT之家] 刘强东内部启动“涅槃计划”：在 AI、机器人浪潮下力保京东一线员工岗位</title>
-    <link>https://www.ithome.com/1/049/324.htm</link>
-    <description><![CDATA[<p>IT之家 12 月 29 日消息，京东集团今日宣布在江苏宿迁布局智能体、机器人、无人车、无人机四大全球运控中心，与当地已有的全球客服中心、全球培训中心共同组成六大全球运营中心。</p><p>京东集团 SEC 副主席、京东集团 CEO 许冉现场表示，京东创始人刘强东今年在京东内部启动了“涅槃计划”，<strong>根本目的是在 AI、机器人的浪潮中，尽最大努力保住员工，尤其是一线员工的就业岗位</strong>。</p><p>“京东不希望任何一名员工在新时代中掉队，<strong>为此京东已在全国签约超过 120 所学校，计划分批对员工开展新技能培训</strong>，计划在全国建立 80 个机器人产业基地、10 个培训认证中心，帮助一线员工学习机器人维修等新的技能。”许冉进一步表示。</p><p>IT之家注意到，根据规划，京东未来五年还将以 JoyAI、具身智能、六大中心作为物理 AI 的“三驾马车”，完成超百亿次真实世界任务；采集超千万小时具身智能数据，布局 80 余个机器人产业基地，采购 300 万台机器人、100 万台无人车及 10 万架无人机，打造全球最大的物理世界运营中心。</p><p>另外，京东设立的六大全球中心已带动超 10 万人就业，累计培训超百万人次。直接创造了包括智能体训练师、机器人遥操工程师、无人机飞手等在内的近 20 个 AI 相关新岗位，未来五年还将培养数十万新职业从业者，带动创造百万个就业机会。</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 10:11:25 -0000</pubDate>
-    <guid isPermaLink="true">https://www.ithome.com/1/049/324.htm</guid>
-    <source url="https://www.ithome.com/1/049/324.htm">IT之家</source>
+    <title>[cnBeta.COM.TW RSS订阅] 传闻称iPhone 18、iPhone 18e和iPhone Air 2将于3月3日发布</title>
+    <link>https://www.cnbeta.com.tw/articles/tech/1593124.htm</link>
+    <description><![CDATA[<p>首个关于苹果下一代非Pro版iPhone发布日期的具体说法已经出现。按这一说法，iPhone 18、iPhone 18e和iPhone Air 2可能在3月第一个周三亮相。报道将这一消息的可信度评为“有可能”，并称这很可能只是推测，但推测背后有一定依据。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593124.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 16:55:00 -0000</pubDate>
+    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593124.htm</guid>
+    <source url="https://www.cnbeta.com.tw/articles/tech/1593124.htm">cnBeta.COM.TW RSS订阅</source>
   </item>
   <item>
-    <title>[V2EX] [Apple] 在国内观看 Apple TV Plus 的 DNS 和代理选择</title>
-    <link>https://www.v2ex.com/t/1268565#reply0</link>
-    <description><![CDATA[<p>一、结论：目前我选择是用 1.1.1.1 解析 <a href="http://tv.apple.com" rel="nofollow">tv.apple.com</a>，*.tv.apple.com ，然后 apple tv 相关域名走直连 Direct。</p>
-<p>二、我做了以下测试：<br />
-测试 <a href="http://vod-ap-aoc.tv.apple.com" rel="nofollow">vod-ap-aoc.tv.apple.com</a> 解析的结果，因为它是流量最大的，最影响观看体验</p>
+    <title>[cnBeta.COM.TW RSS订阅] 传闻称iPhone 18e将首次配备相机控制按键</title>
+    <link>https://www.cnbeta.com.tw/articles/tech/1593122.htm</link>
+    <description><![CDATA[<p>苹果面向入门市场的iPhone 18e预计将在设计上与iPhone 18高度相似，并有望首次加入“相机控制”（Camera Control）按键。e系列是iPhone产品线中的入门型号，以更低的价格提供标准版iPhone的大部分功能。此次传闻显示，iPhone 18e将再度与iPhone 18共享诸多设计与硬件元素。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593122.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 16:45:47 -0000</pubDate>
+    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593122.htm</guid>
+    <source url="https://www.cnbeta.com.tw/articles/tech/1593122.htm">cnBeta.COM.TW RSS订阅</source>
+  </item>
+  <item>
+    <title>[cnBeta.COM.TW RSS订阅] ELT极大望远镜穹顶首次完成180度半圈旋转</title>
+    <link>https://www.cnbeta.com.tw/articles/science/1593120.htm</link>
+    <description><![CDATA[<p>据《鹰潮》（Nautilus）报道，正在智利阿塔卡马沙漠建造的极大望远镜（ELT）近日达成一项重要节点：工程人员利用望远镜自带的电动马达首次驱动整座穹顶旋转了180度，完成了首次“半圈转动”。这台由欧洲南方天文台（ESO）建设的望远镜预计要到2029年才会全面投入运行。</p> <a href="https://www.cnbeta.com.tw/articles/science/1593120.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 16:43:57 -0000</pubDate>
+    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/science/1593120.htm</guid>
+    <source url="https://www.cnbeta.com.tw/articles/science/1593120.htm">cnBeta.COM.TW RSS订阅</source>
+  </item>
+  <item>
+    <title>[cnBeta.COM.TW RSS订阅] 新型涂层有望让输电线路多送18%电力</title>
+    <link>https://www.cnbeta.com.tw/articles/science/1593118.htm</link>
+    <description><![CDATA[<p>沙特阿卜杜拉国王科技大学（KAUST）的研究人员与其他机构的科学家合作，研制出一种概念验证阶段的新型涂层。它既能抵挡阳光对架空输电线路的加热，也能帮助散发电缆内部产生的热量。</p> <a href="https://www.cnbeta.com.tw/articles/science/1593118.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 16:41:26 -0000</pubDate>
+    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/science/1593118.htm</guid>
+    <source url="https://www.cnbeta.com.tw/articles/science/1593118.htm">cnBeta.COM.TW RSS订阅</source>
+  </item>
+  <item>
+    <title>[Hacker News] Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</title>
+    <link>https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</link>
+    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51106096">Comments</a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 16:35:56 -0000</pubDate>
+    <guid isPermaLink="true">https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</guid>
+    <source url="https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/">Hacker News</source>
+  </item>
+  <item>
+    <title>[Hacker News] Building language models from scratch [video]</title>
+    <link>https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</link>
+    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51106023">Comments</a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 16:30:26 -0000</pubDate>
+    <guid isPermaLink="true">https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</guid>
+    <source url="https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch">Hacker News</source>
+  </item>
+  <item>
+    <title>[Hacker News] F/OSS Comics #18: The Birth of 386BSD</title>
+    <link>https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/</link>
+    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51105800">Comments</a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 16:15:51 -0000</pubDate>
+    <guid isPermaLink="true">https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/</guid>
+    <source url="https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/">Hacker News</source>
+  </item>
+  <item>
+    <title>[IT之家] Epic 喜加一：《岛屿生存者》游戏免费领取，限时 24 小时</title>
+    <link>https://www.ithome.com/1/049/438.htm</link>
+    <description><![CDATA[<p>IT之家 12 月 30 日消息，Epic 今日送出的游戏是《岛屿生存者》（The Survivalists），支持中文。<strong>一旦领取永久入库，限时 24 小时</strong>。下一款免费游戏将于 12 月 31 日公布。</p><p>领取链接：《<a href="https://store.epicgames.com/zh-CN/p/the-survivalists-a43bfc" target="_blank">岛屿生存者</a>》</p><p style="text-align: center;"><img alt="The Survivalists" class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/63dfb51d-5f13-4a51-ab25-0c587d123fd3.png" /></p><p>据介绍，《岛屿生存者》以《脱逃者》的世界为舞台，是一款蕴藏各种冒险的求生沙盒游戏，玩家可与多达三名朋友一起在险恶绝境中进行探索、建造、制作物品，甚或是训练猴子。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/6605b802-c3b0-40f3-bdb8-afe7f26d1709.png" /></p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/520ec9df-538a-4fb4-baf5-405ac88052f3.png" /></p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/0a48edb0-c6ed-4b83-9223-c0c37aae1bc5.png" /></p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/c9042031-e9dd-4dbc-b263-92d72459a925.png" /></p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/83fe3825-9f95-45bf-9094-9bea9a359f65.png" /></p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/2a6cbdb3-f122-4f7c-81b1-6d4d0dbd4941.png" /></p><p>IT之家附《岛屿生存者》游戏简介：</p><blockquote><h3>充满各种可能的冒险世界</h3><p>这座岛屿富有生命！在你探索并揭开岛屿秘密的同时，你新发现的家园将会随着日夜循环而变换。狩猎动物来获取食物（或被动物狩猎！），并访问不见得欢迎你的众多仙魔神怪敌人。从神秘陌生客那里取得任务，或在海滩上寻找被冲刷上岸的任务。准备好在系统生成的荒郊野岭里，跋涉探索各种生态环境，体验人人不同的独特冒险。</p><h3>共同建造、合作求生</h3><p>觉得这座岛屿太过险象环生应付不来，或只是想与好友分享你的建筑专业？在《岛屿生存者》中这些都不是问题！你可以与多达三名漂流孤岛的同伴在岛屿天地中尽情探索，一起完成联合冒险、获取战利品并进行交易，借此存活下来。</p><h3>猴子模仿、有样学样！</h3><p>如果你需要建筑工、伐木工甚至士兵，可以驯服岛屿上的猴子，训练它们帮你进行日常任务，或在讨伐狂信徒营地时成为你的后援！模仿系统可让你热爱香蕉的朋友们发挥各式各样的功能，妥善地管理猴子将成为克服岛上难关存活下来的关键。</p><h3>动手制作</h3><p>求生的秘诀是充分运用周遭的各种资源。不论是要东拼西凑出一把斧头来砍树，或是调配出新鲜的果昔来止饥，都有配方可让你尽情探索，扩充食物、物品和建筑树的选项。</p><h3>征服试炼</h3><p>想寻找威力强大的刀剑来挂在小屋墙上，或是彻底摧毁入侵的敌人吗？你想找的东西可能就在散落岛屿各地的无数神庙之中。然而，要将战利品抢到手可不容易，想夺宝的各路好手都得做好为猎宝而战的准备。</p></blockquote><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/daa9ee6e-b35c-4317-a1ac-c233e30cb608.png" /></p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 16:05:36 -0000</pubDate>
+    <guid isPermaLink="true">https://www.ithome.com/1/049/438.htm</guid>
+    <source url="https://www.ithome.com/1/049/438.htm">IT之家</source>
+  </item>
+  <item>
+    <title>[V2EX] [分享发现] 9 家厂商，8 次工程实测，16 款模型，国产 AI 大模型到底怎么样了？</title>
+    <link>https://www.v2ex.com/t/1268626#reply0</link>
+    <description><![CDATA[<p><img alt="国产 AI 大模型发展现状调查报告" class="embedded_image" rel="noreferrer" src="https://i.v2ex.co/F0urVwh2.png" /></p>
+<p>我整理了一份《国产 AI 大模型发展现状调查报告》，作为自己的 2026 年度观察。有三组结果想和大家聊聊。</p>
+<p><strong>1. 为什么两份榜单给人的印象差这么多？</strong></p>
+<p>12 月 8 日，Artificial Analysis 综合智能指数榜前十没有国产模型。按 OpenRouter 截至 11 月底的开放权重模型 Token 用量统计，排名前十的开发团队里，中国占了七家。一份看评测成绩，一份看实际用量。</p>
+<p><strong>2. 同样调用 1,396 次，为什么一天花了 27.46 元，另一天花了 250.74 元？</strong></p>
+<p>我翻了自己 51 天的 DeepSeek 账单。11 月 12 日和 12 月 6 日都用 Flash，平均每次回答只差 59 个 Token。差距主要出在输入端，每次需要重新计算的输入从 4,805 个 Token 增至 171,225 个，约为原来的 35.6 倍。</p>
+<p><strong>3. 换了模型，上一支团队做对的事，下一支还能做对吗？</strong></p>
+<p>我让 Codex 和豆包各带一支四人团队，从一张 76 元的运费单开始，测试能否把核对方法和交付标准一起交给另一支团队。过程和结果放在第七章。</p>
+<p><a href="https://joinwell52-ai.github.io/joinwell52/assets/china-ai-2026/report.html" rel="nofollow">阅读完整报告（可下载 PDF 和 Markdown）</a></p>
+<p>报告使用了 AI 辅助整理资料、写作和排版。</p>
+<p>各位 V 友在生产环境里用哪些国产模型？算上重试和人工复核，完成一单实际要花多少钱？</p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 16:03:37 -0000</pubDate>
+    <guid isPermaLink="true">https://www.v2ex.com/t/1268626#reply0</guid>
+    <source url="https://www.v2ex.com/t/1268626#reply0">V2EX</source>
+  </item>
+  <item>
+    <title>[IT之家] 华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，实装 AI 快捷栏等功能</title>
+    <link>https://www.ithome.com/1/049/437.htm</link>
+    <description><![CDATA[<p>IT之家 12 月 29 日消息，华为 MatePad Pro 13.2 2023 等旧款平板现已开启鸿蒙 <strong>HarmonyOS 7.0.0.130 SP6</strong> 版本升级，带来了 AI 快捷栏，同时还新增小艺帮记跨端同步、笔记胶带、文件标签、轮班制闹钟等功能。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2024/5/f1c77e8c-30a1-4e31-8763-8928168f18e0.jpg?x-bce-process=image/resize,w_1920,h_1281" /></p><figcaption>▲ IT之家开箱：华为 MatePad Pro 13.2 英寸「罗兰紫」图赏</figcaption><p>IT之家附华为 MatePad Pro 13.2 2023 等平板此次更新内容如下：</p><blockquote><h2>亮点功能</h2><h3>桌面</h3><ul class="medium-size list-paddingleft-2"><li><p>1.桌面新增 AI 快捷栏，按住 AI 圆环可直接说话，点击可探索更多 AI 服务（设置 &gt; 桌面和个性化 &gt; 桌面设置 &gt; AI 快捷栏）。</p></li><li><p>2.在桌面不同区域下滑，您可快速打开通知中心、控制中心或小艺搜索，提升操作效率，从桌面上方区域下滑进入小艺搜索，左下方区域下滑进入通知中心，右下方区域下滑进入控制中心（设置 &gt; 桌面和个性化 &gt; 桌面设置 &gt; 桌面下滑 &gt; 小艺搜索、通知中心、控制中心）。</p></li></ul><h3>壁纸</h3><ul class="medium-size list-paddingleft-2"><li><p>3D 空间壁纸新增 1 套空间时钟壁纸。</p></li></ul><h2>笔记</h2><ul class="medium-size list-paddingleft-2"><li><p>新增胶带功能，可对文案进行涂改遮挡，还可通过其显示 / 隐藏特性对遮挡内容进行记背自测（需将笔记应用更新至 15.0.14.395 及以上版本）</p></li></ul><h2>小艺</h2><ul class="medium-size list-paddingleft-2"><li><p>新增小艺帮记跨端同步功能，支持内容收藏及智能合集在手机、平板、鸿蒙电脑多端间同步，无论切换哪台设备，都能轻松延续使用，实现知识在多端自由流转，让信息管理更便捷、跨端使用更连贯。</p></li></ul><h2>多设备协同</h2><ul class="medium-size list-paddingleft-2"><li><p>键鼠共享功能支持在平板与手机间共享键鼠，光标可在共享的平板和手机间自由穿越，您可拖拽文本、图片或文档至对端设备，还可在手机上使用平板键盘输入文本，让平板与手机之间的协同更高效、便捷（需同时连接键盘和鼠标）。</p></li></ul><h2>文件管理</h2><ul class="medium-size list-paddingleft-2"><li><p>1.新增文件标签功能，选中文件 / 文件夹右键可添加标签；在侧边栏对标签右键可重命名或删除标签，点击标签可查看已打标签文件。</p></li><li><p>2.新增文件夹自定义功能，选中文件夹右键选择“自定义文件夹”可修改文件夹颜色或添加表情和图标。</p></li></ul><h2>图库</h2><ul class="medium-size list-paddingleft-2"><li><p>支持批量将 HEIF 格式图片转为 JPG 格式，一次选择多张，转换更高效（图库 &gt; 照片页或某一相册内 &gt; 多选 HEIF 格式图片 &gt; 更多 &gt; 转为 JPG 格式）。</p></li></ul><h3>健康使用设备</h3><ul class="medium-size list-paddingleft-2"><li><p>主空间开启远程守护后，现支持进入和管理教育空间，方便引导孩子健康使用平板。</p></li></ul><h2>时钟</h2><ul class="medium-size list-paddingleft-2"><li><p>新增轮班制闹钟，支持根据不同班次情况自定义闹钟，起床闹钟设置更便捷。</p></li></ul><h2>畅连</h2><ul class="medium-size list-paddingleft-2"><li><p>支持当面快速建群，和身边朋友选择相同进群口令，快速进入同一个群聊（参与方均需支持该功能）。</p></li></ul><h2>应用助手</h2><ul class="medium-size list-paddingleft-2"><li><p>支持弹幕通知功能，部分应用消息将以悬浮弹幕形式实时显示在游戏界面，无需切屏即可掌握重要信息（游戏界面 &gt; 顶部中间下拉 &gt; 游戏工具 &gt; 消息管理 &gt; 弹幕通知，应用助手需要升级至 16.5.1.300 及以上版本）。</p></li></ul><h2>显示</h2><ul class="medium-size list-paddingleft-2"><li><p>深色模式支持随日落到日出自动切换（设置 &gt; 显示和亮度 &gt; 深色模式 &gt; 定时开启 &gt; 日落到日出）。</p></li></ul><h2>多屏协同</h2><ul class="medium-size list-paddingleft-2"><li><p>本设备与手机建立多屏协同后，支持在本设备的协同界面通过人脸或指纹解锁手机。</p></li></ul><h2>通信共享</h2><ul class="medium-size list-paddingleft-2"><li><p>优化通信共享功能在部分场景的使用体验。</p></li></ul><h2>教育空间</h2><ul class="medium-size list-paddingleft-2"><li><p>优化教育空间在开启远程守护后的使用体验。</p></li></ul><h2>应用</h2><ul class="medium-size list-paddingleft-2"><li><p>优化部分应用的启动动效。</p></li></ul><h2>系统</h2><ul class="medium-size list-paddingleft-2"><li><p>优化部分场景设备互联的使用体验。</p></li></ul><h2>系统</h2><ul class="medium-size list-paddingleft-2"><li><p>优化整机系统稳定性。</p></li></ul><h2>安全</h2><ul class="medium-size list-paddingleft-2"><li><p>合入 2026 年 12 月安全补丁，增强系统安全。</p></li></ul></blockquote><p>需要注意的是，华为目前常采用分批的方式进行升级推送，未收到更新的用户需继续等待。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/64d383ba-3ea9-4803-9b76-062a16b67ce8.jpg?x-bce-process=image/format,f_auto" /></p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 15:59:42 -0000</pubDate>
+    <guid isPermaLink="true">https://www.ithome.com/1/049/437.htm</guid>
+    <source url="https://www.ithome.com/1/049/437.htm">IT之家</source>
+  </item>
+  <item>
+    <title>[V2EX] [推广] 靠谱中转站，稳定高缓，价格不高，感兴趣来看看</title>
+    <link>https://www.v2ex.com/t/1268625#reply0</link>
+    <description><![CDATA[<h1>🌈 Rainbow AI｜GPT、Claude、DeepSeek API，分组倍率 0.04× 起，充值比例 1￥:1$</h1>
+<p>日常问答、编程、长会话和生图，可以按用途选组。</p>
+<p>👉 <a href="https://api.rainbowai.one/" rel="nofollow">访问 Rainbow AI</a></p>
+<h2>API 分组与倍率</h2>
 <table>
 <thead>
 <tr>
-<th>测试项目</th>
-<th>Cloudflare（代理）</th>
-<th>Cloudflare（直连）</th>
-<th>阿里 DNS</th>
-<th>腾讯 DNS</th>
+<th>API 分组</th>
+<th align="right">分组倍率</th>
+<th>说明</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>DNS 地址</td>
-<td>1.1.1.1</td>
-<td>1.1.1.1</td>
-<td>223.5.5.5</td>
-<td>119.29.29.29</td>
+<td>GPT-特价</td>
+<td align="right"><strong>0.04×</strong></td>
+<td>便宜快</td>
 </tr>
 <tr>
-<td>CDN 服务商</td>
-<td>Apple</td>
-<td>Apple</td>
-<td>Fastly</td>
-<td>Fastly</td>
+<td>GPT-6.3Astra 专用</td>
+<td align="right"><strong>0.08×</strong></td>
+<td>6.3a 独模分组，无科技</td>
 </tr>
 <tr>
-<td>CDN 地区</td>
-<td>🇸🇬 新加坡</td>
-<td>🇸🇬 新加坡</td>
-<td>🇯🇵 东京</td>
-<td>🇯🇵 东京</td>
+<td>GPT 福利组不降智</td>
+<td align="right"><strong>0.11×</strong></td>
+<td>福利版低价全模型，不降智，缓存 90%+</td>
 </tr>
 <tr>
-<td>代理</td>
-<td>香港节点</td>
-<td>无代理，国内直连</td>
-<td>无代理，国内直连</td>
-<td>无代理，国内直连</td>
+<td>GPT-PRO 稳定分组</td>
+<td align="right"><strong>0.15×</strong></td>
+<td>Pro 混池，不降智，95+缓存</td>
 </tr>
 <tr>
-<td>5 分钟体验</td>
-<td>4K 不降画质，拖拽无明显延迟</td>
-<td>4K 不降画质，拖拽无明显延迟</td>
-<td>降画质，拖拽有少许延迟</td>
-<td>降画质，拖拽有少许延迟</td>
+<td>GPT-FAST 1.5 倍速</td>
+<td align="right"><strong>0.17×</strong></td>
+<td>1.5 倍速，原生 team 混池，全模不降智，默认强制 Fast 速度</td>
 </tr>
-</tbody></table><p>三、还需要一段时间观察稳定性</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 10:10:07 -0000</pubDate>
-    <guid isPermaLink="true">https://www.v2ex.com/t/1268565#reply0</guid>
-    <source url="https://www.v2ex.com/t/1268565#reply0">V2EX</source>
+<tr>
+<td>GPT-PRO 企业组</td>
+<td align="right"><strong>0.26×</strong></td>
+<td>纯 500xPro 号池，全模不降智，满血高并发，缓存 95%+，长会话任务首选</td>
+</tr>
+<tr>
+<td>GPT 生图分组</td>
+<td align="right"><strong>1.00×</strong></td>
+<td>按次收费</td>
+</tr>
+<tr>
+<td>ClaudeMax 满血</td>
+<td align="right"><strong>1.60×</strong></td>
+<td>满血 ccmax 超高质量</td>
+</tr>
+<tr>
+<td>ClaudeKiro</td>
+<td align="right"><strong>0.20×</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>deepseek Ultra</td>
+<td align="right"><strong>0.38×</strong></td>
+<td>fp8 满精度 ds1214,  缓存 98%+</td>
+</tr>
+<tr>
+<td>deepseek 特惠福利</td>
+<td align="right"><strong>0.11×</strong></td>
+<td>反代渠道，全天谷价，缓存 90%+</td>
+</tr>
+</tbody></table><p>想体验 GPT-6.3 Astra，可以从 <strong>0.08× 专线</strong>开始。日常调用可以选 <strong>0.15× GPT 稳定分组</strong>。长会话或并发任务可以看 <strong>GPT-PRO 企业组</strong>。DeepSeek 特惠组提供 <strong>DeepSeek V4.1 Flash</strong>，生图组按次计费。</p>
+<p>分组倍率和具体模型单价请以站内定价为准。</p>
+<h1>🌹 进群报账号领取 2$试用额度哦</h1>]]></description>
+    <pubDate>Tue, 29 Dec 2026 15:59:42 -0000</pubDate>
+    <guid isPermaLink="true">https://www.v2ex.com/t/1268625#reply0</guid>
+    <source url="https://www.v2ex.com/t/1268625#reply0">V2EX</source>
   </item>
   <item>
-    <title>[V2EX] [问与答] Ultrafast 用上就回不去了，有没有性价比高的渠道？</title>
-    <link>https://www.v2ex.com/t/1268563#reply0</link>
-    <description><![CDATA[<p>最近发现 DeepSeek V4.1 Flash Ultrafast 也太香了，自从用了 Ultrafast，感觉真的有点离不开了，现在甚至都不太想用 Fast 版本了。主要是 Ultrafast 速度太快了，基本上秒问秒答，用起来特别舒服。</p>
-<p>不过价格确实有点贵，长期用下来还是有点心疼。想问问各位 V 友，有没有大厂平台提供 Ultrafast，价格比较实惠、性价比高的渠道？求推荐！</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 10:06:04 -0000</pubDate>
-    <guid isPermaLink="true">https://www.v2ex.com/t/1268563#reply0</guid>
-    <source url="https://www.v2ex.com/t/1268563#reply0">V2EX</source>
+    <title>[V2EX] [程序员] 我感觉自己像 AI 时代的孔乙己，每天在研究茴字的四种写法</title>
+    <link>https://www.v2ex.com/t/1268624#reply3</link>
+    <description><![CDATA[<p>今年在公司折腾模型网关，刚开始用 Python 写了个简易版，堆完功能又用 Go 重写了一遍；AI Agent 也从 OpenClaw 一路换到 Hermes、muse，平时用得并不多；再往前还折腾过 Ubuntu、Fedora、WSL，最后老老实实换回了 Mac。</p>
+<p>回头看觉得挺像孔乙己研究茴字的四种写法。最近看社区里也差不多，UU 远程收费就用 Rust 重写，Electron 臃肿就写原生，动不动就是 Rewrite it in Rust。AI 确实让写原型变快了，但要真做成别人愿意长期用的东西，后面的维护和迭代还是很重。</p>
+<p>总有人说去做有真实需求、能长期维护的产品，但我自己最大的困惑是找不到需求——长期待在技术圈里，天天关注一样的 AI 新闻，做出来的东西很容易撞车、甚至很快被免费复刻。</p>
+<p>后来又往现实里多想了一层，聊到 SA 和今年很火的 FDE。但在国内很多大型甲方、政企和传统行业的外包环境里，FDE 确实很像驻场外包，甲方有绝对话语权，换个好听的 title 也解决不了本质问题；转头看 ToC，国内订阅付费意愿本来就弱（3 美元的小火箭都有人找免费渠道），出海又绕不开营销、文化和竞争。</p>
+<p>也好奇大家怎么看：在现在的环境里，除了继续追新工具和新语言，你们觉得普通开发最值得攒下来的东西是什么？</p>
+<p>完整文章（配图已脱敏）放在自己博客里：<br />
+<a href="https://feed.gxhaosoft.online/i/kong-yiji-in-ai-era/" rel="nofollow">https://feed.gxhaosoft.online/i/kong-yiji-in-ai-era/</a></p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 15:54:35 -0000</pubDate>
+    <guid isPermaLink="true">https://www.v2ex.com/t/1268624#reply3</guid>
+    <source url="https://www.v2ex.com/t/1268624#reply3">V2EX</source>
   </item>
   <item>
-    <title>[V2EX] [生活] 年关</title>
-    <link>https://www.v2ex.com/t/1268562#reply2</link>
-    <description><![CDATA[<p>这个月给父母，丈人丈母娘过年的费用, 加装电梯二期费用, 每月房贷, 给老婆的生活费，再加上日常支出，银行卡余额只剩 3K，这马上要过年了，真的感觉好惨。男人真的很难！</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 10:05:05 -0000</pubDate>
-    <guid isPermaLink="true">https://www.v2ex.com/t/1268562#reply2</guid>
-    <source url="https://www.v2ex.com/t/1268562#reply2">V2EX</source>
-  </item>
-  <item>
-    <title>[V2EX] [分享创造] 用 Agent 写的「最美」MacOS 桌面文件整理 APP，我管它叫 Gee</title>
-    <link>https://www.v2ex.com/t/1268561#reply1</link>
-    <description><![CDATA[<blockquote>
-<p>桌面太乱，找了几个开源项目，不是不符合预期，就是不好看，干脆自己写一个。<br />
-几个小时，经过 N 版本迭代，推出 V1.0 版本，希望可以解决你的问题。</p>
-</blockquote>
-<ul>
-<li>每个分区都可以独立设置，自由度较高，**欢迎使用并分享！</li>
-</ul>
-<p><a href="https://github.com/evantop/gee" rel="nofollow">https://github.com/evantop/gee</a></p>
-<hr />
-<p><a href="https://i.imgur.com/LRBREi5.png" target="_blank"><img class="embedded_image" rel="noreferrer" src="https://i.imgur.com/LRBREi5.png" /></a><br />
-<a href="https://i.imgur.com/c9XTv9y.png" target="_blank"><img class="embedded_image" rel="noreferrer" src="https://i.imgur.com/c9XTv9y.png" /></a> </p>
-<p>整体的完成度还是挺高的，基本符合我个人的使用预期，简单轻量，好看。</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 10:04:12 -0000</pubDate>
-    <guid isPermaLink="true">https://www.v2ex.com/t/1268561#reply1</guid>
-    <source url="https://www.v2ex.com/t/1268561#reply1">V2EX</source>
-  </item>
-  <item>
-    <title>[IT之家] 韩国首个 AI 除雪机器人项目开启试点：首批两台落地首尔江西区，支持行人识别与语音交互</title>
-    <link>https://www.ithome.com/1/049/297.htm</link>
-    <description><![CDATA[<p>IT之家 12 月 29 日消息，据韩媒 ETNews 报道，韩国宣布在首尔江西区启动全国首个基于 AI 的除雪机器人试点项目，在麻谷站附近的人行道部署了两台除雪机器人，以保障行人出行安全。</p><p>据报道，此次投入使用的除雪机器人高度约 1.2 米、长度约 1.4 米，重量约 150 千克，<strong>其能够推动积雪、喷洒融雪剂，还具备行人识别、自动停车和语音识别等功能</strong>，可在执行除雪任务的同时兼顾周围行人的安全。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/e0dded1d-378a-4164-8ef9-0f01302f949b.png" /></p><p>江西区政府表示，相关负责人及工作人员从今年 4 月开始调研除雪机器人市场，寻找具备发展潜力的企业，最终与初创公司 Physics AI 签署业务合作协议。此后，双方于 9 月至 12 月期间开展多轮测试，逐步完善融雪剂喷洒、语音提示以及遇到障碍物时自动停车等核心安全功能。</p><p>在实际运行过程中，当地部门将实时根据天气状况决定是否利用机器人进行作业，机器人执行任务期间收集所有数据信息都会被用于持续改善性能，逐步将其发展为智慧城市管理解决方案。</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 10:03:03 -0000</pubDate>
-    <guid isPermaLink="true">https://www.ithome.com/1/049/297.htm</guid>
-    <source url="https://www.ithome.com/1/049/297.htm">IT之家</source>
-  </item>
-  <item>
-    <title>[V2EX] [程序员] 最近 token 太多了，整点活</title>
-    <link>https://www.v2ex.com/t/1268560#reply0</link>
-    <description><![CDATA[<p><img alt="" class="embedded_image" rel="noreferrer" src="https://cdn3.ldstatic.com/original/4X/1/5/4/154efedb750834155f4ebd981e7715691c3cdfd0.png" /></p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 10:02:47 -0000</pubDate>
-    <guid isPermaLink="true">https://www.v2ex.com/t/1268560#reply0</guid>
-    <source url="https://www.v2ex.com/t/1268560#reply0">V2EX</source>
-  </item>
-  <item>
-    <title>[V2EX] [程序员] 免费 AI 截图软件，历经 2 年迭代，终于发布 1.0 版本</title>
-    <link>https://www.v2ex.com/t/1268559#reply1</link>
-    <description><![CDATA[<p><img alt="Snippai" class="embedded_image" rel="noreferrer" src="https://cdn.nodeimage.com/i/xHRw4hvO1NMNhgtD3OHjxJmX8WpDqQPy.webp" /></p>
-<p>做了个 AI 截图工具，最近终于发布 1.0 了。</p>
-<p>平时截图不只是为了保存图片，很多时候是想提取里面的文字、复制表格、翻译外文，或者把公式转成 LaTeX。</p>
-<p>就是想让这些事简单一点：截一下图，AI 自动识别内容，直接给出能复制、编辑或导出的结果，不用再来回切换工具。</p>
-<p>支持 macOS、Windows、Linux，完全免费。</p>
-<p>官网：<a href="https://snip.js.org/" rel="nofollow">https://snip.js.org/</a></p>
-<p>先看个例子：吃完火锅，几个人要 AA。</p>
-<p>按快捷键框住小票，旁边就能算出每个人该付多少钱。拖一下滑块改人数，金额也会跟着重算。</p>
-<p><img alt="AA 计算器演示" class="embedded_image" rel="noreferrer" src="https://cdn.nodeimage.com/i/5wU1x2jGm7a50MwPUXz01SXkVRkVaILY.gif" /></p>
-<p>这个 AA 计算器不是 Snippai 自带的，而是用一句话做出来的。</p>
-<h2>截完图，直接处理</h2>
-<p>Snippai 不用你在截图前选功能。截完以后，它会根据图片内容自动选择合适的处理方式：</p>
-<ul>
-<li>自动翻译</li>
-<li>小票、表格提取成可编辑的数据</li>
-<li>数学公式转成 LaTeX</li>
-<li>聊天记录里约好的饭局，生成可以添加到日历的日程</li>
-</ul>
-<p>如果选错了，也可以手动切换。</p>
-<p><img alt="自动识别与处理演示" class="embedded_image" rel="noreferrer" src="https://cdn.nodeimage.com/i/pQQyBxlg6M15Y4vS4f3z2Jdg0rYrBkZr.gif" /></p>
-<h2>不够用，就说句话自己做一个</h2>
-<p>开头那个算 AA 的小工具不是自带的，是这么一句话做出来的：</p>
-<blockquote>
-<p><strong>通过小票，列出每道菜的价格，选几个人吃，告诉我每人该付多少</strong></p>
-</blockquote>
-<p><img alt="一句话创建小工具" class="embedded_image" rel="noreferrer" src="https://cdn.nodeimage.com/i/mv6zaDDzzrq9wPCHyhIxJD9wC4mdyHVP.webp" /></p>
-<p>几个应用还能连起来，比如加边框、传图床、复制链接，一个按钮全部执行完毕。</p>
-<p><img alt="应用流程演示" class="embedded_image" rel="noreferrer" src="https://cdn.nodeimage.com/i/XyU2d6jTwcBieawzmTfKrEbzkHb6NYmm.webp" /></p>
-<p>（图里的「加边框」和「图床」是示例，不是自带的。）</p>
-<h2>发聊天截图之前，自动处理隐私信息</h2>
-<p>手动打马赛克很麻烦，还容易漏。点一下「自动打码」，就能自动识别并遮盖敏感信息。</p>
-<p><img alt="自动打码演示" class="embedded_image" rel="noreferrer" src="https://cdn.nodeimage.com/i/c1sQjJIl5sUH2HF7zAPD2j0te8BpY2SV.webp" /></p>
-<p>手机号、邮箱、身份证、银行卡、IP 等敏感信息都能识别。全程在本机处理，图片不上传。</p>
-<h2>不接 AI 也能用</h2>
-<p>提取文字和识别二维码都在本机完成，不需要联网。</p>
-<p>OCR 文字识别：</p>
-<p><img alt="OCR 文字识别" class="embedded_image" rel="noreferrer" src="https://cdn.nodeimage.com/i/pgmoLdORy3nP8vUIqxthU2aR4EDajwa6.webp" /></p>
-<p>直接识别二维码：</p>
-<p><img alt="二维码识别" class="embedded_image" rel="noreferrer" src="https://cdn.nodeimage.com/i/C2zutf3aGnZ9g3A91Q1QUoaLra71kWfs.webp" /></p>
-<h2>标注、长截图、录屏</h2>
-<p>截图工具该有的也都有。</p>
-<p><img alt="截图标注工具" class="embedded_image" rel="noreferrer" src="https://cdn.nodeimage.com/i/u8xlVGo8dwhsaO9kJzRWjYCLjdPhH6Za.webp" /></p>
-<p>序号、箭头、荧光笔、聚光灯、放大镜都支持。长截图还可以剪掉中间不需要的部分，上下自动拼接。</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 10:02:35 -0000</pubDate>
-    <guid isPermaLink="true">https://www.v2ex.com/t/1268559#reply1</guid>
-    <source url="https://www.v2ex.com/t/1268559#reply1">V2EX</source>
-  </item>
-  <item>
-    <title>[V2EX] [程序员] 明天 GPT 还会有重置，预计的时间是最晚明天下午 4 点（北京时间）</title>
-    <link>https://www.v2ex.com/t/1268558#reply0</link>
-    <description><![CDATA[<p><a href="https://i.imgur.com/DUzG9KG.png" target="_blank"><img class="embedded_image" rel="noreferrer" src="https://i.imgur.com/DUzG9KG.png" /></a></p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:57:04 -0000</pubDate>
-    <guid isPermaLink="true">https://www.v2ex.com/t/1268558#reply0</guid>
-    <source url="https://www.v2ex.com/t/1268558#reply0">V2EX</source>
-  </item>
-  <item>
-    <title>[V2EX] [酷工作] 产品数据分析师 远程</title>
-    <link>https://www.v2ex.com/t/1268557#reply0</link>
-    <description><![CDATA[<p>岗位职责</p>
+    <title>[V2EX] [推广] MAGI-2.5 刚出，顺手把在线页接好了：4-30 秒 1080p 原生音画 + 最多 50 图 10 视频 10 音频参考</title>
+    <link>https://www.v2ex.com/t/1268623#reply0</link>
+    <description><![CDATA[<p>昨天看 482B 的 MAGI-2 开源权重放出来了，顺手翻了下 <a href="https://huggingface.co/sand-ai/MAGI-2" rel="nofollow">开源权重仓库</a> 的硬件说明：光是 BF16 权重就有 965 GB，官方写明要 8 张 240 GB 显存的卡才能直接跑，80G/141G 卡装不下，而且开源底模原生只到 540p/720p，还是非商许可。</p>
+<p>趁着 MAGI-2.5 刚上线，今晚顺手把 <a href="https://magiai.org/zh/video/magi-2-5/" rel="nofollow">MAGI-2.5 在线体验页</a> 接上去了，省得本地折腾显卡，浏览器里直接能试。</p>
+<p>简单列一下这一版和 MAGI-2 实际有区别的地方，方便大家看值不值得测：</p>
 <ol>
-<li>与产品、运营和研发共同建立用户、创作者、内容、付费、收入及 AI 创作成本等核心指标口径。</li>
-<li>规划产品埋点、事件追踪和数据看板，跟进需求落地，并完成埋点及数据质量验收。</li>
-<li>分析访问、注册、创作、发布、关注、订阅、单购、续费和复购等关键路径，定位转化和留存问题。</li>
-<li>分析 AI 生成任务量、成功率、失败退款、Token 消耗及模型调用成本，评估业务成本和收入表现。</li>
-<li>分析推广渠道、创作者激励和运营活动效果，定期输出经营报告及优化建议。</li>
-<li>协助核对充值、钱包消费、平台收入、退款、作者收益和提现等经营数据。</li>
+<li><strong>多参考容量扩了 3.5 倍</strong>：MAGI-2 之前最多塞 10 张图 + 5 段视频 + 5 段音频；MAGI-2.5 直接拉到了 <strong>最多 50 张图片（单张 ≤ 30MB）+ 10 段视频（单段 ≤ 200MB，总长 ≤ 30 秒）+ 10 段音频（单段 ≤ 15MB，总长 ≤ 30 秒）</strong>。视频和音频的 30 秒时长限额是分开算的，互不挤占。</li>
+<li><strong>原生 1080p + 4–30 秒单次直出带声音</strong>：对白、拟音、环境底噪和画面同一轮出，不用先抽 5 秒哑巴片再回头配音。画幅给了 6 种（16:9 / 9:16 / 1:1 / 4:3 / 3:4 / 21:9），拍横向调度用 21:9 挺顺手。</li>
+<li><strong>同片长下不额外加积分</strong>：同样的输出秒数，MAGI-2.5 和 MAGI-2 基础积分一致，加参考视频或者开同步声音都不另加费。</li>
 </ol>
-<p>纸飞机 : @<a href="https://www.v2ex.com/member/aaaaaawe123">aaaaaawe123</a></p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:53:15 -0000</pubDate>
-    <guid isPermaLink="true">https://www.v2ex.com/t/1268557#reply0</guid>
-    <source url="https://www.v2ex.com/t/1268557#reply0">V2EX</source>
+<p>几个容易踩坑的边界提前说清楚，免得大家白耗次数：</p>
+<ul>
+<li><strong>首尾帧和多参考是两个独立模式，不能混用</strong>：要卡死开场和结尾构图就选图生视频首尾帧模式；要锁多角色造型、参考运镜轨迹和声线就走多参考模式（图片可以用 <code>@Image1</code>、<code>@Image2</code> 明确指派各自负责哪块）。</li>
+<li><strong>静音不会更省积分</strong>：开不开声音同一个秒数耗的积分一样，直接带声音看节奏就行。</li>
+<li><strong>视频参考别传混剪</strong>：尽量裁成一段单一连续运镜，镜头乱切会把轨迹带偏。</li>
+</ul>
+<p>符合条件的新号首次登录可以直接领 <strong>48 积分</strong>，正好够零成本跑一条 4 秒 1080p 带声视频试试水，不强绑订阅，提交前能看到准确积分预估。</p>
+<p>页面刚推上线不久，如果有碰到交互别扭、加载问题或者实测哪个参数效果不对劲的，欢迎直接回帖拍砖，我在线改。</p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 15:47:22 -0000</pubDate>
+    <guid isPermaLink="true">https://www.v2ex.com/t/1268623#reply0</guid>
+    <source url="https://www.v2ex.com/t/1268623#reply0">V2EX</source>
   </item>
   <item>
-    <title>[IT之家] 消息称 Googlebook 平台神秘迷你主机 Lime 产品涉及两条独立开发路线，谷歌与华勤同步推进</title>
-    <link>https://www.ithome.com/1/049/285.htm</link>
-    <description><![CDATA[<p>IT之家 12 月 29 日消息，外媒 Chrome Unboxed 近日<a href="https://www.ithome.com/1/045/955.htm" target="_blank">发现 Chromium Gerrit 开发代码库中出现了一款代号为 Lime 的新设备</a>，其相关固件改动显示这可能是一款搭载英特尔 Core Ultra Series 3（Panther Lake）处理器的迷你 PC，暗示谷歌正在准备将 Googlebook 平台从笔记本领域拓展至桌面级设备。</p><p>从代码库信息来看，Lime 被明确标记为 Fatcat 参考平台的“桌面版本”，而 Fatcat 平台目前已经被宏碁、华硕和联想等厂商用于开发多款商用 Googlebook 笔记本电脑。值得注意的是，Lime 似乎既没有内置电池，也没有采用传统圆形 DC 电源接口，<strong>而是完全依靠 USB-C 接口供电，整体较为轻量化</strong>。</p><p>之后另一家外媒 GbookHub 调查发现，<strong>目前 Lime 设备开发工作涉及谷歌与代工厂华勤（Huaqin）两条独立路线</strong>。其中，谷歌工程师正在测试一块代号为 Kinmen 的贝壳式笔记本主板，相关工作主要集中在关闭内置显示屏，以及实现无电池状态下通过 USB-C 启动设备、输出外接显示画面等功能。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/3479a5f3-5b8d-4fd3-ba89-47dfd41393eb.png" /></p><p>与此同时，华勤则在尝试将华硕 Googlebook 14 使用的 Lapis 主板改造为桌面平台。目前开发人员已经成功让固件直接启动至 Android 用户界面。相应配置文件显示测试机拥有 15W 的处理器长期功耗限制（PL1）和 55W 的短期功耗限制（PL2），拥有两个 USB4 接口，不过这些参数无法代表最终产品规格。</p><p>作为参考，谷歌于今年 10 月推出首批 Googlebook 产品，起售价为 899 美元<span class="exch-money-value">（IT之家注：现汇率约合 6,016 元人民币）</span>，预计迷你主机定价将更低，面向教育和轻量化办公市场。</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:51:41 -0000</pubDate>
-    <guid isPermaLink="true">https://www.ithome.com/1/049/285.htm</guid>
-    <source url="https://www.ithome.com/1/049/285.htm">IT之家</source>
+    <title>[V2EX] [OpenAI] 引用回答的一段话进行提问时，经常提示:codex-annotation</title>
+    <link>https://www.v2ex.com/t/1268622#reply0</link>
+    <description><![CDATA[<p><img alt="image.png" class="embedded_image" rel="noreferrer" src="https://s3.bmp.ovh/2026/12/29/V6tGSmgt.png" /></p>
+<p>如图，引用 gpt 的一段话进行提问时，总是返回一个<code>:codex-annotation</code>就直接结束了。你们遇到了这个问题了吗？</p>
+<p>目前只能不引用，把要引用的话复制过来，再提问题了。</p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 15:47:20 -0000</pubDate>
+    <guid isPermaLink="true">https://www.v2ex.com/t/1268622#reply0</guid>
+    <source url="https://www.v2ex.com/t/1268622#reply0">V2EX</source>
   </item>
   <item>
-    <title>[V2EX] [职场话题] 书接上文，谈谈最近三年 AI 对自己的影响和自己的思考</title>
-    <link>https://www.v2ex.com/t/1268556#reply0</link>
-    <description><![CDATA[<p>间隔有点久了，上个发帖还是上一次被裁，当时就是因为上家老板 all in ai，而且音视频产品线一片红海，所以被裁，整个部门基本裁完了，只剩几个老员工维护，感兴趣可以回看：<a href="https://edge.v2ex.com/t/1005918#reply40" rel="nofollow">https://edge.v2ex.com/t/1005918#reply40</a></p>
-<p>2024 年，被裁没两个月就来下家了，也算是比较幸运，业务相关能接上，当时被裁掉我是不甘心的，觉得能接续业务方向，起码能继续深耕这个领域</p>
-<p>2024-2025 年，没有 Claude，Codex 和 Antigravity 这类能全力写代码的 AI Agent，至少我当时是没有接触使用过，也没有看到大面积推广，所以当时就用网页的 ChatGPT 作最强大脑，帮我分析和解决问题，主要是讨论业务和技术思路，然后 Ctrl+C/Ctrl+V 代码，在网页对话和 IDE 之间传递，然后进行调试验证</p>
-<p>当时觉得 AI 太 NB 了，能够补足很多知识盲区和短板，个人跟 AI 的思路完全不是一个级别，所以基于这种对话式的 AI 辅助，我也攻关了很多技术点</p>
-<p>甚至 2025 年底借助 AI，做了逆向工程和开发板相关的一些预研工作，效果很好，在 AI 智能体出现之前我是不敢想象的，总之这两年，对于领域的技术板块基本打通了，只残留了几个比较冷门和不太好搞的点</p>
-<p>2026 年，简直就是 AI 爆发的一年，各种 Agent 的出现，包括火爆一时的 Openclaw（现在比较冷），一开始年初，我还在尝试 VS Code 和 Antigravity IDE 加插件的方式，比如 Codex 和 Claude 插件，在 IDE 中去推进项目开发和维护</p>
-<p>结果没几个月，智能体爆发，Claude，Codex 和 Antigravity（2.0），顺便吐槽一下，Google 的产品命名简直是灾难级的一坨，Antigravity IDE 变成了 1.0，而 Antigravity 2.0 也就是现在主推的 Antigravity 是 AI Agent，反正花了点时间去适应</p>
-<p>然后就是尝试 AI 御三家，最开始自然是 Codex，中规中矩，不算最好，但是也还不错，接着尝试了一下 Claude，当时听说 Claude 很 NB，用了之后确实惊为天人，好景不长，不到半个月被封，更诡异的是另外一个没有订阅的免费号，总共对话不到 5 条，也隔了几天被封，过了 2 个月，又重新在 iOS 上订阅了一下 Claude，用了两个月吧，然后就没有继续订阅了，到现在也没有继续用 Claude，账号也没有被封，单纯就是懒得折腾，免得又封号，比较麻烦，而且 Codex 和后来的 Gemini 模型也能够满足日常使用了</p>
-<p>基本上有大半年直到现在，没有手写代码了，我的角色转变成了产品经理+测试</p>
-<p>因为时不时上 V 站摸鱼，看到的很多都是裁员贴/焦虑贴，所以自己也是对未来深有焦虑，9 月开始，借助 AI 开始自己打造产品和网站，目前断断续续用 3 个月空闲时间，完成了雏形，算是初版闭环，前期走国内，只是跑闭环，主要后续想尝试海外，做主战场</p>
-<p>不得不说 AI 的能力简直是“准神”级别，自己成了他的“眼”和“手”，成了他的小弟，自己的项目算是工具类，AI 帮我做了全平台适配，而且网站也是很快做好</p>
-<p>着手做这个项目，也算是自己建一条“后路”，不然真到拿大礼包毕业那天，就跟很多水友一样，常年只会捣鼓代码，没有什么其他的手艺，不知道做什么，一把年纪真不想去搞什么铁人三项</p>
-<p>总之这三年的 AI 确实是席卷全球，对程序员行业的打击是非常明显的，作为一个开发老登，自己已经不写代码了，只能提前想点方向尝试，给自己铺一条路，其实很多借助 AI 打算做产品的，我看好像绝大多数挣不了钱，而且前一段时间 AI 视频创作很火，自己也尝试过，生成最终成品效果不好，应该是方向不对，但是自己也没有放弃，打算用一部分零散时间继续尝试，这个赛道的底层逻辑也想通了，钱都被视频模型平台赚了（淘金潮时，卖铲子的发财），生成的视频基回不了本，铁定赔，所以我只打算凭兴趣做点有意思的小短片，玩一下，仅此而已</p>
-<p>说的有点多，写在 2026 年底，都说今年是未来 10 年最好的一年，但是心态还是要积极点，提前祝愿各位 2027 年好运相伴吧！欢迎留言交流！</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:49:36 -0000</pubDate>
-    <guid isPermaLink="true">https://www.v2ex.com/t/1268556#reply0</guid>
-    <source url="https://www.v2ex.com/t/1268556#reply0">V2EX</source>
+    <title>[Hacker News] Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s</title>
+    <link>https://github.com/simeronAI/marlin</link>
+    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51105330">Comments</a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 15:45:09 -0000</pubDate>
+    <guid isPermaLink="true">https://github.com/simeronAI/marlin</guid>
+    <source url="https://github.com/simeronAI/marlin">Hacker News</source>
   </item>
   <item>
-    <title>[IT之家] Anthropic 承认 Claude Desktop 反欺诈检测测试：仅涉及不到 10% 个人账号，正在删除已收集数据</title>
-    <link>https://www.ithome.com/1/049/283.htm</link>
-    <description><![CDATA[<p>IT之家 12 月 29 日消息，Anthropic 今日在官网发文，宣布已关闭此前在 Claude Desktop 开展的反欺诈检测测试，并开始删除测试期间收集的数据。</p><p>Anthropic 称此次测试于 2026 年 12 月 15 日至 27 日运行，仅覆盖使用 Claude Desktop 的不到 10% 的 Free、Pro、Max 和 Ultra 个人账号，Team、Enterprise 企业账号均未受影响，且未曾读取用户的聊天或文档内容。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/dfe508c0-4a7b-4827-968a-8c958481abc9.jpg" /></p><p>Anthropic 表示，此次测试旨在识别批量创建虚假账号、转售账号等滥用行为，以加强账号安全。不过，公司承认，测试中加入应用程序的代码访问范围超出了实际测试所需，可能允许访问比实际收集范围更广的数据。</p><p>根据 Anthropic 公布的信息，测试收集的数据包括设备标识符、硬件信息、操作系统版本、磁盘加密状态、杀毒软件状态，以及网络连接类型（包括是否使用代理软件）。</p><p>此外，其收集的数据还涉及设备所在地区、时区、语言、电脑是否由远程访问，以及是否由企业或学校管理等信息。部分设备标识符经过哈希处理后才发送。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/89334578-b561-4b2f-b9b5-1f023d8a14df.jpg" /></p><p>Anthropic 强调，此次检测没有读取用户的聊天记录、文档内容，也没有收集用户的键盘输入。相关检测也无法控制用户设备。</p><p>此次测试不涉及 Claude API 账号、终端版 Claude Code、Team 和 Enterprise 账号，也未覆盖第三方 Claude 安装版本及 Claude for Government。IT之家注意到，即使用户在工作设备上使用个人 Claude 账号，也可能被纳入测试范围。</p><p>Anthropic 还确认，iOS、安卓版 Claude 应用此前也包含类似测试代码，目前相关检测均已关闭，不再收集数据。公司正在删除桌面端和移动端测试期间收集的信息，后续移动端更新将移除相关代码。</p><p>桌面端方面，Anthropic 已通过 Claude Desktop 稳定版 20.3155.2 移除相关代码；使用最新（latest）更新渠道的用户需要升级至 20.9373.0 或更高版本，而分批（staggered）渠道则需要升级至 19.39161.8 或更高版本。</p><p>Anthropic 表示，用户无需主动申请删除测试数据，公司将自行处理，但法律要求保留的少量数据除外。</p><p><strong>相关阅读：</strong></p><ul class="small-size list-paddingleft-2"><li><p>《<a href="https://www.ithome.com/1/048/978.htm" target="_blank">不止 Claude Desktop：Anthropic 承认 Claude 移动版曾收集用户数据</a>》</p></li><li><p>《<a href="https://www.ithome.com/1/048/431.htm" target="_blank">Anthropic 工程师回应 Claude Desktop 隐藏设备检测模块争议：系反滥用测试，现已关闭</a>》</p></li><li><p>《<a href="https://www.ithome.com/1/004/310.htm" target="_blank">智谱 ZCode 被质疑“偷传代码”：官方回应称问题已修复，将开源代码库、引入第三方审查</a>》</p></li><li><p>《<a href="https://www.ithome.com/1/007/727.htm" target="_blank">智谱 ZCode 宣布已删除涉事云端数据，赠送用户多张重置卡和 1 亿 Token</a>》</p></li></ul>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:45:00 -0000</pubDate>
-    <guid isPermaLink="true">https://www.ithome.com/1/049/283.htm</guid>
-    <source url="https://www.ithome.com/1/049/283.htm">IT之家</source>
+    <title>[IT之家] 没可能选骁龙：消息称小米中折叠手机属最高端系列产品，下一代继续搭载自研芯片</title>
+    <link>https://www.ithome.com/1/049/436.htm</link>
+    <description><![CDATA[<p>IT之家 12 月 29 日消息，今年 9 月，在小米秋季旗舰新品发布会上，小米中折叠手机 —— <span class="hot-topic">Xiaomi 18 Fold</span> 正式发布，首发自研旗舰芯玄戒 O3，定价 10999 元起（<a href="https://www.ithome.com/1/034/795.htm" target="_blank">本月初，该机全版本涨价 1000 元，起售价升至 11999 元</a>）。</p><p style="text-align: center;"><img alt="017" src="https://img.ithome.com/newsuploadfiles/2026/9/def1feb0-4bce-4216-9804-2bb466d40d14.jpg" /></p><figcaption>▲ IT之家实拍：小米 18 Fold 暖金白折叠屏手机图赏</figcaption><p>小米创办人、董事长兼 CEO 雷军在发布会现场表示，Xiaomi 18 Fold 中折叠手机在两年前立项，研发了 20 个月，<strong>是小米迄今为止最高端手机</strong>。</p><p>IT之家注意到，今日有网友向博主 @数码闲聊站 询问，小米的下一代中折叠手机有没有可能采用骁龙处理器。博主回复称：“<strong>没可能，最高端的系列当然得是自研芯。</strong>”</p><p>这意味着，小米下一代中折叠旗舰手机将继续搭载自研的玄戒旗舰芯片。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/45ebe988-1b1d-49d2-82d1-3869376ddb8c.jpg" /></p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 15:43:55 -0000</pubDate>
+    <guid isPermaLink="true">https://www.ithome.com/1/049/436.htm</guid>
+    <source url="https://www.ithome.com/1/049/436.htm">IT之家</source>
   </item>
   <item>
-    <title>[V2EX] [程序员] 纸质书在 AI 时代送都没人要了吧</title>
-    <link>https://www.v2ex.com/t/1268555#reply8</link>
-    <description><![CDATA[<p>不如买个订阅<br />
-<img alt="" class="embedded_image" rel="noreferrer" src="https://i.imgur.com/YI1FDHp_d.jpeg?maxwidth=520&amp;shape=thumb&amp;fidelity=high" /></p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:41:12 -0000</pubDate>
-    <guid isPermaLink="true">https://www.v2ex.com/t/1268555#reply8</guid>
-    <source url="https://www.v2ex.com/t/1268555#reply8">V2EX</source>
+    <title>[V2EX] [酷工作] [杭州][3-10W/月] 招 AI 应用算法工程师，想找几个技术底子好、平时就喜欢折腾 AI 的人，一起做 AI 短剧</title>
+    <link>https://www.v2ex.com/t/1268620#reply0</link>
+    <description><![CDATA[<p>最近看了不少简历，企业知识库 RAG、医疗问答 Agent 之类的项目看得有点麻了，想着来 V 站碰碰运气。</p>
+<p>如果你平时自己就舍得花钱订阅各种 AI 产品，新模型出来喜欢第一时间跑跑实验，看到有意思的开源项目会去翻源码，有什么想法顺手就能自己做个产品出来，那应该挺聊得来的。</p>
+<h2>我们在做什么</h2>
+<p>杭州，做 AI 短剧的。</p>
+<p>从网文、海内外短剧数据分析，到非标剧本、漫画、短剧的理解解析，再到剧本创作、分镜、图像视频生成、自动剪辑等，都有自己的研发团队，已经有多条成熟的管线在规模化生产。</p>
+<p>现在主要是继续往深了做，提升各个环节的效果，同时也在做很多新的尝试。希望每次行业里有真正好用的新模型、新技术出来，我们都能稳稳接住，尽快用到实际生产里。</p>
+<h2>想找什么样的人</h2>
+<p>内部是算法岗，实际需要的能力比较杂。</p>
+<ul>
+<li>有扎实的算法基础，懂图像、音频处理，了解深度学习及大模型原理。</li>
+<li>会全栈开发。我们现在日常基本都是 AI Coding 了，但希望你在有 Codex 之前就已经是个不错的程序员。</li>
+<li>自己认真调过 Gemini、Claude、OpenAI 的 API，折腾过 Prompt、JSON Schema、Context Engineering、DAG 等。</li>
+<li>理解 ReAct、Tool Calling，了解 Pi、Mastra、Claude Agent SDK，实际用过 MCP、Skills、Subagent、Agent Teams、CLI Tools 等。知道什么时候该用 Workflow，什么时候该用 Agent。</li>
+<li>对 GPT、Claude、Gemini、Grok、DeepSeek、Seed 等模型各自的长短板有自己的判断。</li>
+<li>有点产品思维和审美，能自己把前端做得好看、好用。</li>
+</ul>
+<p>还有一点我个人特别看重，<strong>能独立负责一块业务，主动推着事情往前走。</strong></p>
+<p>比如一个相对简单的需求，我跟你聊个十几分钟，你就能自己去做实验、下判断，该找谁沟通自己去找，把事情敲定，然后做完上线。</p>
+<p>当然更理想的是，你经常能来找我说，最近发现个好东西，已经试过了，咱们这块可以换个做法。</p>
+<h2>加分项</h2>
+<ul>
+<li>有多模态理解、视频理解、AIGC 相关经验。</li>
+<li>是 AI 重度用户，自己订阅 Claude，玩过 Muse、T3 Code、Orca 等，能聊清楚 Gemini App、AI Studio、Vertex AI、Antigravity 的区别。</li>
+<li>喜欢研究新模型、看技术博客、扒开源项目，有自己的一套开发工作流。</li>
+<li>有独立开发经历，有自己的产品、作品。</li>
+<li>对短剧、网文、影视、内容创作有兴趣。</li>
+</ul>
+<h2>待遇和资源</h2>
+<ul>
+<li><strong>杭州，月薪 3-10W，具体看能力。</strong></li>
+<li>GPT Pro、Google AI Ultra、Claude 等订阅公司提供。</li>
+<li>各种 LLM、图片、视频模型 API，资源充足。</li>
+<li>技术和产品上的自主权都比较大，有想法随时可以试。</li>
+</ul>
+<p>wx: eggacke</p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 15:38:04 -0000</pubDate>
+    <guid isPermaLink="true">https://www.v2ex.com/t/1268620#reply0</guid>
+    <source url="https://www.v2ex.com/t/1268620#reply0">V2EX</source>
   </item>
   <item>
-    <title>[IT之家] 加拿大主要电信运营商罗杰斯出现客户数据泄露，不涉及财务信息</title>
-    <link>https://www.ithome.com/1/049/282.htm</link>
-    <description><![CDATA[<p>IT之家 12 月 29 日消息，据外媒 Bleeping Computer 报道，加拿大三大电信运营商之一的 Rogers（罗杰斯）确认出现一起网络安全事件，<strong>部分客户数据遭遇泄露</strong>，但不涉及财务信息。罗杰斯尚未透露本事件的具体影响范围。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/e193359b-cfda-4c89-b210-a3d69adf8be8.png" /></p><p>罗杰斯表示，该企业于当地时间 12 月 20 日发现未经授权的第三方访问了企业的一套内部系统，该平台由部分为安大略、新不伦瑞克、纽芬兰的互联网及电视客户提供服务的员工使用。</p><p>攻击者获取的信息<strong>可能包括用户的姓名、线下地址、电子邮箱地址、电话号码、罗杰斯账号</strong>，但不包括财务信息、出生日期、密码。</p><p>罗杰斯立即启动了安全保护，对这一事件展开调查，通知相关执法部门。该企业表示用户应提高对疑似诈骗内容的警惕，最好在每个平台使用不同的强密码。</p><p><span class="referenceTitle">参考</span></p><ul class="custom_reference list-paddingleft-1"><li class="list-undefined list-reference-paddingleft"><p><a href="https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/" target="_blank"><span class="link-text-start-with-http">https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/</span></a></p></li></ul>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:40:38 -0000</pubDate>
-    <guid isPermaLink="true">https://www.ithome.com/1/049/282.htm</guid>
-    <source url="https://www.ithome.com/1/049/282.htm">IT之家</source>
+    <title>[V2EX] [Surge] 出过期 Surge Mac 和 Surge iOS</title>
+    <link>https://www.v2ex.com/t/1268619#reply0</link>
+    <description><![CDATA[<p><a href="https://i.imgur.com/rAiU5KI.png" target="_blank"><img class="embedded_image" rel="noreferrer" src="https://i.imgur.com/rAiU5KI.png" /></a><br />
+<a href="https://i.imgur.com/z4Scxrc.png" target="_blank"><img class="embedded_image" rel="noreferrer" src="https://i.imgur.com/z4Scxrc.png" /></a> </p>
+<p>都是 3 设备授权的<br />
+Mac 版升级到最新需要 29.99 （全新购买 69.99)<br />
+iOS 版升级到最新需要 14.99  (全新购买 49.99）</p>
+<p>打包 50 （对你来说相当于总价 95，相较于全新能便宜 25）</p>
+<p>VX: bHVja3lvaGFubgo=</p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 15:35:44 -0000</pubDate>
+    <guid isPermaLink="true">https://www.v2ex.com/t/1268619#reply0</guid>
+    <source url="https://www.v2ex.com/t/1268619#reply0">V2EX</source>
   </item>
   <item>
-    <title>[IT之家] 韩国呼叫中心服务商网络攻击影响扩大：10 家客户约 2.4 万条电话号码泄露</title>
-    <link>https://www.ithome.com/1/049/280.htm</link>
-    <description><![CDATA[<p>IT之家 12 月 29 日消息，据韩联社于韩国标准时间 12 月 29 日报道，客服（呼叫中心）解决方案运营商 Matrix Cloud 服务器遭黑客入侵的余波，正从韩国食品行业向美妆与更广泛的零售流通领域蔓延。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/2/e3cb3f47-21d9-4f54-bc41-56148d68aceb.jpg?x-bce-process=image/format,f_auto" /></p><p>Matrix Cloud 在官网发布的致歉声明中披露，12 月 25 日黑客利用 Web 程序漏洞（SQL 注入）发起外部入侵，<strong>导致旗下使用语音回拨服务的 10 家客户企业约 2.4 万条电话号码泄露</strong>。据悉，泄露内容为语音回拨录音文件列表中所记录的电话号码及通话日期。</p><p>Matrix Cloud 是一家云端解决方案企业，主营将电话、录音、短信及 Kakao 咨询聊天等渠道与客户关系管理（CRM）平台打通，并同步提供实时语音识别、咨询摘要等 AI 客服功能。其官网主要客户介绍页涵盖不倒翁、八道、三养社、每日乳业等食品企业，以及 MyRealTrip、Yeogi Eottae、新罗免税店、新世界免税店、欧莱雅、BHC、Weverse、Laundrygo 等一批知名零售、美妆、旅游与平台企业。</p><p>IT之家注意到，结合已公开确认受波及的食品企业数据来看 —— 东远 F&amp;B 于前一日披露泄露 5168 个客户电话号码，不倒翁也在 29 日公布旗下不倒翁（1023 条）及不倒翁拉面（598 条）共泄露 1621 条客户信息 —— <strong>目前仍有超过 1.7 万条受影响记录尚未公开浮出水面。</strong></p><p>与此同时，旗下拥有 Medicube、Aprilskin、Forment、NDY 等 4 个品牌的韩国美妆企业 APR 也已发出个人信息可能泄露的告知书，可能波及姓名、电话、邮箱、出生日期、住址与咨询内容等 11 类信息。上述 4 个品牌的隐私政策显示，Matrix Cloud 正是其计算机电话集成（CTI）服务受托方。APR 于 29 日在 4 个品牌官方商城发布提示称，因外部客服联动认证信息泄露，系统在 12 月 24 日发现了异常访问记录；不过 APR 同时强调，“确实与 Matrix Cloud 黑客事件存在关联，但实际是否发生客户信息泄露仍在核查中”。</p><p>Matrix Cloud 表示已于 12 月 26 日向韩国互联网振兴院（KISA）上报事故，次日在数据库核查中确认泄露并于 28 日通知客户，目前已完成入侵路径封堵与认证信息更换。</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:39:38 -0000</pubDate>
-    <guid isPermaLink="true">https://www.ithome.com/1/049/280.htm</guid>
-    <source url="https://www.ithome.com/1/049/280.htm">IT之家</source>
+    <title>[IT之家] 比亚迪腾势 Z 官宣以量产规格登顶国内五大赛道，号称电动超跑时代“赛道新王”</title>
+    <link>https://www.ithome.com/1/049/434.htm</link>
+    <description><![CDATA[<p>IT之家 12 月 29 日消息，本月早些时候，比亚迪腾势汽车宣布，旗下腾势 Z 以 6 分 50 秒 964 的成绩，拿下量产电车纽北圈速第一，在世界最严苛的赛道上刷新了全球超跑的新纪录。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/7/bd4f4dee-942c-42ec-bef4-a843cdd878c4.jpg?x-bce-process=image/format,f_auto/auto-orient,o_1" /></p><p>腾势汽车官方今日还宣布，除德国纽北外，<strong>腾势 Z 还以量产规格在国内五大赛道全部登顶</strong>，号称电动超跑时代的“赛道新王”。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/a9638f42-20cd-43b2-89bb-987d856fc27c.png" /></p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/b8bca246-a226-4f44-8d11-faecfe02bd43.jpg" /></p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/3cbf2e9d-c4da-432d-9cbf-305e05722ca9.jpg" /></p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/de72619e-72c8-4986-9461-d3b7f9acaf9a.jpg" /></p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/288a3efe-1d41-4b8f-8534-84a49bc10f78.jpg" /></p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/8eae9868-d676-493e-bd01-94e4f7a0f309.jpg" /></p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/a7535c97-e358-4f5e-b32b-32300cfaf868.jpg" /></p><p>据IT之家今日早些时候报道，<a href="https://www.ithome.com/1/049/404.htm" target="_blank">比亚迪腾势 Z 今日正式上市</a>。该车配备 500kW + 340kW + 340kW 三电机四驱系统（前轴一台、后轴两台），综合最大马力达到 1605 Ps。其中赛道版性能最强，零百加速 1.96 秒，设计最高时速 350 公里。硬顶版和敞篷版因调校及重量差异，零百分别为 2.25 秒和 2.3 秒。</p><ul class="medium-size list-paddingleft-2"><li><p>Coupe 硬顶版：53.99 万元</p></li><li><p>Spider 敞篷版：60.99 万元</p></li><li><p>Racing 赛道版：100.99 万元（每年中国区限量 65 台）</p></li></ul><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/e1ff9920-d829-4650-aeac-b95b0a31316c.jpg" /></p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 15:31:09 -0000</pubDate>
+    <guid isPermaLink="true">https://www.ithome.com/1/049/434.htm</guid>
+    <source url="https://www.ithome.com/1/049/434.htm">IT之家</source>
   </item>
   <item>
-    <title>[IT之家] 二维码扫码充电成历史：跨欧洲交通运输网络公路沿线 50kW 以上老旧快充桩将强制支持刷银行卡</title>
-    <link>https://www.ithome.com/1/049/278.htm</link>
-    <description><![CDATA[<p>IT之家 12 月 29 日消息，据外媒 <span class="link-text-start-with-http">motor.es</span> 报道，根据欧盟生效的《替代燃料基础设施条例》，自 2027 年 1 月 1 日起，欧盟跨欧洲交通运输网络沿线部分早期建设的公共电动汽车充电桩将必须支持银行卡支付。</p><p>IT之家获悉，《替代燃料基础设施条例》第 5 条对公共充电设施的支付方式作出了明确要求。自 2024 年 4 月 13 日起，欧盟境内新建的功率达到或超过 50 kW 的公共充电点，就已经必须提供银行卡支付功能。</p><p>而即将于 2027 年 1 月生效的新要求，<strong>主要针对此前已经投入运营的老旧设备，适用范围包括位于跨欧洲交通运输网络公路沿线、功率达到或超过 50 kW 的公共充电点，以及安全停车区域内的相关充电设施</strong>。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/51994328-cb26-41e8-81d6-8a5c976cbdb7.png" /></p><p>对于没有直接建在高速公路旁的充电站，条例也设置了明确的距离标准：如果充电站距离跨欧洲交通运输网络公路最近的出口不超过 3 公里，且按照实际驾车路线计算，同样需要满足银行卡支付要求。</p><p>在具体部署上，运营商不一定需要为每个充电接口单独安装银行卡读卡器。条例允许同一充电站内的多个充电点共用一个支付终端，既可以采用传统银行卡读卡器，也可以使用支持银行卡读取功能的非接触式支付设备。</p><p>值得注意的是，同一充电站内功率低于 50 kW 的充电设备可以适用不同支付规则。例如，一台 2025 年安装的 22 kW 充电桩，即使与需要支持银行卡支付的 50 kW 以上快充设备位于同一站点，仍然可以只通过二维码提供支付服务，无需接入银行卡支付渠道。</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:39:23 -0000</pubDate>
-    <guid isPermaLink="true">https://www.ithome.com/1/049/278.htm</guid>
-    <source url="https://www.ithome.com/1/049/278.htm">IT之家</source>
+    <title>[IT之家] 万志强谈魅族花 3000 万定制 4 英寸小方屏，称再不会有人为行业创新干这种“傻事”</title>
+    <link>https://www.ithome.com/1/049/433.htm</link>
+    <description><![CDATA[<p>IT之家 12 月 29 日消息，魅族 AI 小方块已定档 1 月 6 日 14:30 发布。根据魅族科技官方最新预热，魅族花费 3000 万为 AI 小方块定制了一块 4 英寸柔性 AMOLED 小方屏，支持原生 10bit 色深、120Hz 多档高刷。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/e781922f-dd9d-4b60-9f4c-76386a7283d2.jpg?x-bce-process=image/format,f_auto" /></p><p>DreamGoGo 创始人、前星纪魅族中国区 CMO 万志强今日发文，谈及了魅族花 3000 万定制 4 英寸小方屏。他表示：</p><blockquote><p>一块屏幕定制费 3000 万，大旗舰手机都很少这么干的。<strong>再不会有人为了行业创新干这种“傻事”了</strong>，目前我看到所有的手机厂商，那些年产值几千亿的巨头们，之前在单款新形态 AI Device 上的投入，<strong>没有超过魅族小方块的</strong>。</p></blockquote><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/f40f5e76-6bc0-4de9-aabd-b436acf7824a.png" /></p><p>有网友质疑，称花 3000 万定制小方屏不如采购当年的骁龙 8 至尊版旗舰芯给魅族 22 手机。对此，万志强透露费用需乘以五。还有网友认为这 3000 万应该是魅族 23 和魅族 22 Air 的经费，万志强表示“那差的远”。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/b77c3930-9dbc-4d0d-a975-9a142c72f045.jpg?x-bce-process=image/format,f_auto" /></p><p>据IT之家了解，魅族 AI 小方块的定位是“手机之外的第二随身设备”：正面配备 4 英寸四边等宽小方屏，背面采用 Unibody 一体式设计。<a href="https://www.ithome.com/0/997/513.htm" target="_blank">在 9 月 2 日的腾讯 WorkBuddy 生态发布会上，魅族 AI 小方块概念机亮相</a>。结合多名博主此前爆料，该机或搭载紫光展锐 T8200 处理器。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/ac62b8b4-d8a3-40f9-87d0-820341dacde5.jpg?x-bce-process=image/format,f_auto" /></p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 15:24:30 -0000</pubDate>
+    <guid isPermaLink="true">https://www.ithome.com/1/049/433.htm</guid>
+    <source url="https://www.ithome.com/1/049/433.htm">IT之家</source>
   </item>
   <item>
-    <title>[V2EX] [问与答] 成吉思汗有感</title>
-    <link>https://www.v2ex.com/t/1268554#reply15</link>
-    <description><![CDATA[<p>成吉思汗及他的继任者们，打下来了欧亚，拥有如此广袤的根据地，为啥他的一部根据了不到百年就退守到草原上去.是否可以说自从出现了近代意义的枪炮，弯弓射大雕也只是土鸡瓦狗，只需要拥有了这些力量，若没有外部能量的输入，是否可以说再相当长的时间内是不动如泰山，稳坐钓鱼台的.</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:36:30 -0000</pubDate>
-    <guid isPermaLink="true">https://www.v2ex.com/t/1268554#reply15</guid>
-    <source url="https://www.v2ex.com/t/1268554#reply15">V2EX</source>
+    <title>[V2EX] [分享创造] 你的 Vibe Coding 年度报告，请查收</title>
+    <link>https://www.v2ex.com/t/1268618#reply0</link>
+    <description><![CDATA[<p>AI 写了 1,284,632 行代码。你认真读了 3 行。</p>
+<p>因为那 3 行标红了。</p>
+<p>给今年用 AI 做过东西的人，做了一个不太正经的年度报告：<strong>Vibe Coding Review 2026</strong>。翻完这 36 页，领一张年度小票，看看你这一年到底给谁打了工。</p>
+<p><a href="https://vibe-coding-review-2026.pages.dev/" rel="nofollow">https://vibe-coding-review-2026.pages.dev/</a></p>
+<p><a href="https://vibe-coding-review-2026.pages.dev/" rel="nofollow"><img alt="Vibe Coding Review 2026" class="embedded_image" rel="noreferrer" src="https://vibe-coding-review-2026.pages.dev/docs/images/cover.png" /></a></p>
+<p><strong>怎么玩</strong></p>
+<ul>
+<li>手机上滑，电脑用滚轮或方向键翻页；想找某一页，点左下角的页码。</li>
+<li>碰到五只小毛球开会，挨个点点看，它们各有各的反应。</li>
+<li>点右上角「存图」保存当前页，可长按或下载 PNG。</li>
+<li>点「分享到 X」可以搜一句台词，挑出最像你的那一张；发帖时记得手动附图。</li>
+<li>翻到结尾可以领年度小票。</li>
+</ul>
+<p><strong>说明</strong></p>
+<ul>
+<li>故事和数字都是编的。网页不会读取你的 AI 聊天记录、代码仓库或账单，也不会要求登录。</li>
+<li>遇到「允许创建文件夹」尽管点，它只负责推进剧情。</li>
+<li>整站只有一个 <code>index.html</code>，插画、动画、文案都在里面，下载下来离线也能翻页和存图。</li>
+<li>我是作者，欢迎吐槽。想加梗或报 bug 可以提 issue：<a href="https://github.com/yinyu985/vibe-coding-review-2026" rel="nofollow">https://github.com/yinyu985/vibe-coding-review-2026</a></li>
+</ul>]]></description>
+    <pubDate>Tue, 29 Dec 2026 15:24:15 -0000</pubDate>
+    <guid isPermaLink="true">https://www.v2ex.com/t/1268618#reply0</guid>
+    <source url="https://www.v2ex.com/t/1268618#reply0">V2EX</source>
   </item>
   <item>
-    <title>[IT之家] 锤子 / 坚果手机 SmartisanOS 欢喜云“云相册”官宣明年 3 月 29 日停止服务</title>
-    <link>https://www.ithome.com/1/049/276.htm</link>
-    <description><![CDATA[<p>IT之家 12 月 29 日消息，公众号“SmartisanOS”今日发布通知，宣布因业务调整，欢喜云服务中的“云相册”将于 2027 年 3 月 29 日停止服务。</p><p>IT之家附通知原文如下：</p><blockquote><p>尊敬的锤子 / 坚果手机 / Smartisan 用户：</p><p>因业务调整，<strong>欢喜云服务中的“云相册”将于 2027 年 3 月 29 日停止服务</strong>，届时云端照片无法继续上传、同步、查看和下载。手机本地的相册、通话、短信、拍照不受影响，已安装的应用仍可正常使用。</p><p><strong>云相册是同步功能：多数用户云相册的照片在本机中存在</strong>。但如果曾恢复出厂设置或刷机后未长时间联网完成回同步、已更换手机、手机丢失或损坏无法开机，或因存储空间长期不足导致换机后回同步未完成，云端可能是你照片的唯一副本。<strong>为避免云副本灭失，烦请所有开启过云相册功能的用户登录查看，并在截止时间前完成取回</strong>。</p><p>取回方式：用电脑或任意手机的浏览器打开 <span class="link-text-start-with-http">https://export.smartisan.com</span>，以 Smartisan ID 登录后点击“一键打包”，完成后在页面下载。打包在后台进行，可关闭页面稍后查看。下载链接为临时链接，30 分钟内有效，过期后刷新页面即可重新获取。</p><p>时间安排：公告发布日起取回通道开放；<strong>【2027 年 3 月 29 日】正式停止服务；【2027 年 6 月 27 日】关闭取回通道下载入口</strong>，此后数据将面临删除或匿名化（法律法规另有要求的除外）。</p><p>如原手机号已停用、无法登录，可通过客服邮箱 <strong>smartisan-support@<span class="link-text-start-with-http">bytedance.com</span></strong> 申请人工核验后取回。</p></blockquote><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/f09e362c-b24f-4eca-a59a-cbb3ba3544b0.jpg?x-bce-process=image/format,f_auto" /></p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:33:36 -0000</pubDate>
-    <guid isPermaLink="true">https://www.ithome.com/1/049/276.htm</guid>
-    <source url="https://www.ithome.com/1/049/276.htm">IT之家</source>
+    <title>[Hacker News] What is "Glistening Summit"? Evidence of more fingerprinting inside Claude</title>
+    <link>https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/</link>
+    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51104907">Comments</a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 15:18:47 -0000</pubDate>
+    <guid isPermaLink="true">https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/</guid>
+    <source url="https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/">Hacker News</source>
   </item>
   <item>
-    <title>[IT之家] 马斯克吐槽“学术界有太多注水论文”遭杨立昆反怼</title>
-    <link>https://www.ithome.com/1/049/275.htm</link>
-    <description><![CDATA[<p>IT之家 12 月 29 日消息，马斯克与图灵奖得主、Meta 前首席 AI 科学家杨立昆在 X 上围绕学术研究价值、论文质量及科研人员招聘标准展开争论。</p><p>IT之家注意到，此次争论由一名网友对杨立昆此前支持同行评审制度的调侃引发。该网友提及，杨立昆曾强调经过同行评审的研究才更符合科学标准，并质疑在 AI 参与评审的时代这一观点是否依然成立。</p><p>马斯克随后现身评论区回复“哈哈”，接着又抛出“学术界大多充斥着无关紧要的论文”的观点，而且其中偶尔还会出现学术造假的问题。</p><p>对此，杨立昆直接反怼马斯克，要求后者承诺，从今以后，自己及旗下员工在招聘研究人员之前不再查看候选人发表过的论文清单。杨立昆认为，如果学术论文大多是无价值内容，企业招聘科研人员时也不应再将论文成果作为重要参考。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/257d12b5-3916-4bdc-bcbc-06dfb2f8325f.png" /></p><p>杨立昆随后进一步解释称，技术创新并不会凭空出现，而是建立在基础研究之上，其中许多研究来自学术界，相关论文可能早在 5 年、10 年甚至 20 年前就已发表。</p><p>他承认，目前学术界确实有不少论文质量偏低、缺乏实际意义，甚至存在逻辑错误，但探索性研究本身就意味着部分研究方向最终不会取得成果。一些曾被认为没有前景的研究，也可能在多年后成为关键技术突破的基础。</p><p>杨立昆还讽刺马斯克称，他旗下公司似乎已经不再招聘研究科学家，而是只招聘工程师。他随后向这些公司的博士学历员工喊话，询问他们如何看待老板对学术研究的评价。</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:31:34 -0000</pubDate>
-    <guid isPermaLink="true">https://www.ithome.com/1/049/275.htm</guid>
-    <source url="https://www.ithome.com/1/049/275.htm">IT之家</source>
+    <title>[IT之家] 发售仅一个多月，《GTA 6》Twitch 直播观众数已远落后于《GTA 5》</title>
+    <link>https://www.ithome.com/1/049/432.htm</link>
+    <description><![CDATA[<p>IT之家 12 月 29 日消息，据游戏媒体 Game Rant 美国东部时间 12 月 29 日报道，尽管《侠盗猎车手 6》（Grand Theft Auto 6，简称《GTA 6》）上月发售后打破了多项纪录，但其在直播平台 Twitch 上的观众人数目前已被前作《GTA 5》远远甩在身后。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/6c4e4226-f9b4-424b-b17f-6575e9e7d7f3.jpg?x-bce-process=image/format,f_auto" /></p><p>在经历了长达 13 年的期待与多次跳票后，Rockstar 的最新大作《GTA 6》于上个月正式发售，凭借极佳口碑成为史上规模最大的娱乐产品发售，并在随后数周主导了流行文化话题。然而在 Twitch 平台上，该作的直播热度却迅速回落。</p><p>截至撰稿时，<strong>《GTA 6》在 Twitch 上的观众人数仅为 2.46 万（24.6K），而相比之下，《GTA 5》分区的观众人数高达 9.24 万（92.4K）。</strong> 这一差距相当明显，尽管实时数据会有所波动，但在短时间内一直保持相对稳定。而且，虽然《GTA 6》发售后也伴随了不少吐槽，但这一数字并不一定意味着游戏本身的热度出现大幅下滑。</p><p><strong>目前来看，《GTA 6》仍是一款纯粹的单人游戏，并且在 Rockstar 尚未公布的《GTA 6 在线模式》（GTA 6 Online）上线之前，这种状态还会持续下去。</strong> 这意味着，尽管游戏内容体量庞大，但玩家最终还是会通关并转向其他作品。对 Twitch 主播而言也是如此，大多数想蹭发售热度的主播已在 11 月和 12 月初播完流程，如今已开始直播其他游戏，观看人数回落也在所难免。</p><p><strong>相比之下，《GTA 5》的 Twitch 观看人数几乎完全由角色扮演（RP）生态支撑，扫一眼该分区便一目了然。</strong> 许多 RP 主播是专职播 RP 的创作者，已围绕这一玩法积累了固定观众群。由于他们目前还无法在《GTA 6》中开展 RP 直播，自然不会急于迁移，而是选择继续留在《GTA 5》RP 服务器中，直到更好的替代品出现。</p><p>好消息是，假日期间，Take-Two 提交了“SixM”的商标申请，这一名称被普遍视为对应《GTA 6》版本的角色扮演模式。此外，Rockstar 早在 2023 年就收购了知名 RP 平台 FiveM 和 RedM 的开发团队 <span class="link-text-start-with-http">Cfx.re</span>，表明公司有意让 RP 在《GTA 6》的未来生态中占据更重要的位置。</p><p>IT之家查询公开信息了解到，Take-Two 分别于 2026 年 12 月 21 日在英国（编号 UK00004492441）、12 月 23 日在美国（序列号 50286541）递交了“SixM”商标注册申请（未获取到精确时分），涵盖自定义多人服务器托管与玩家模组（mod）发布等内容，但官方尚未正式确认该商标与《GTA 6》直接相关；而 <span class="link-text-start-with-http">Cfx.re</span> 加入 Rockstar Games 的官方公告发布于 2023 年 8 月 11 日。</p><p>当相关模式最终落地时，玩家们可以期待《GTA 6》在 Twitch 直播人数上再次稳稳反超《GTA 5》。</p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 15:15:09 -0000</pubDate>
+    <guid isPermaLink="true">https://www.ithome.com/1/049/432.htm</guid>
+    <source url="https://www.ithome.com/1/049/432.htm">IT之家</source>
   </item>
   <item>
-    <title>[V2EX] [分享创造] 做了一个颜色随机生成器小工具：Color Randomizer</title>
-    <link>https://www.v2ex.com/t/1268553#reply0</link>
-    <description><![CDATA[<p>有时候做页面或者 ai 生成新页面，需要找一些合适的主颜色和次颜色，就做了一个可以随机生成颜色的小工具 Color Randomizer：</p>
-<p><a href="https://colorrandomizer.com/" rel="nofollow">https://colorrandomizer.com/</a></p>
-<p>目前支持 HEX、RGB、HSL、OKLCH 等格式，也可以锁定某些颜色通道，调整其他参数。一键复制颜色值，还能预览文字和背景的对比效果等，没有账号和复杂操作，打开就能用。</p>
-<p>目前还在慢慢完善中，分享出来给大家试试。如果有更好的建议，也欢迎交流。</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:30:38 -0000</pubDate>
-    <guid isPermaLink="true">https://www.v2ex.com/t/1268553#reply0</guid>
-    <source url="https://www.v2ex.com/t/1268553#reply0">V2EX</source>
+    <title>[IT之家] 漫威《复仇者联盟 5：毁灭之日》密钥延期，延长上映至 2027 年 2 月 15 日</title>
+    <link>https://www.ithome.com/1/049/431.htm</link>
+    <description><![CDATA[<p>IT之家 12 月 29 日消息，漫威最新电影《复仇者联盟 5：毁灭之日》官宣密钥延期，<strong>延长上映至 2027 年 2 月 15 日</strong>。本片已于 2026 年 12 月 16 日在国内上映，据猫眼专业版数据，<strong>截至当前累计票房 10.20 亿</strong>。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/cb537294-2394-481a-a663-145c68702367.png?x-bce-process=image/format,f_auto" /></p><p>IT之家注：《复仇者联盟 5》讲述了漫威多元宇宙的故事，链接 X 战警、神奇四侠等超级英雄及团体的世界。而毁灭博士在故事里执行着他的计划 —— 多元宇宙碰撞导致了他的家庭破碎，因此他决定创造一个全新秩序的宇宙，名为“斗界”。</p><p>本片由罗素兄弟回归执导，小罗伯特・唐尼、克里斯・埃文斯、克里斯・海姆斯沃斯、佩德罗・帕斯卡、凡妮莎・柯比、汤姆・希德勒斯顿、安东尼・麦凯、塞巴斯蒂安・斯坦等人主演，北美上映日期（2026 年 12 月 18 日）晚于中国大陆。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/76201923-4bd1-4c8c-8c45-0811302109b3.png?x-bce-process=image/format,f_auto" /></p><p><a href="https://api.zuihuimai.com/m/activity/cinema?fixtitle=%E7%94%B5%E5%BD%B1%E7%A5%A8&amp;showclose=1" target="_blank"><img class="lazy" src="https://img.ithome.com/newsuploadfiles/2025/5/bd9a6ff4-1fca-48b2-af81-1eb93b115012.jpg" title="《哪吒之魔童闹海》超过《复联 4》，成为中国影史工作日单日票房冠军" /></a></p><p>IT之家小伙伴记得用<a href="https://api.zuihuimai.com/m/activity/cinema?fixtitle=%E7%94%B5%E5%BD%B1%E7%A5%A8&amp;showclose=1" target="_blank" title="最会买">最会买购买电影票</a>，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 15:03:26 -0000</pubDate>
+    <guid isPermaLink="true">https://www.ithome.com/1/049/431.htm</guid>
+    <source url="https://www.ithome.com/1/049/431.htm">IT之家</source>
+  </item>
+  <item>
+    <title>[V2EX] [分享发现] Coding Agent 长期记忆怎么选？聊点从外挂向量库换回本地 Markdown 的实际体会</title>
+    <link>https://www.v2ex.com/t/1268616#reply2</link>
+    <description><![CDATA[<p>之前给 Coding Agent 配长期记忆，我也用过一阵 Hindsight、Mem0 这类现成插件。自动提取加向量检索在很多场景下是好用的，但后来手里同时挂着十来个本地项目跑了一段时间，发现这套方案还是有点问题。</p>
+<p>最常碰到的是总召回不需要的记忆。向量检索经常把作废的相似的方案一起塞进上下文，或者正在关注某个项目的时候，看上下文突然带出一段完全不需要的记忆，就很迷。</p>
+<p>而且，外挂数据库用起来总归隔了一层。AI 记偏了没法顺手改；明确跟它说某件事作废了、删除记忆，过两天后台整理或者检索一捞，又给翻出来了。再加上我平时 DeepSeek Harness（DSH）、Claude Code、Codex、Antigravity 几个工具混着用，记忆锁在某个插件的里，切个工具就很麻烦。</p>
+<p>后来干脆换了个思路，大道至简，直接用 openclaw 和 claude code 的方案。就是用 Markdown 来管，在每个项目目录里建个 .memory/，建成多层的记忆，直接跟着项目走：</p>
+<p>一是把现行状态和历史记录彻底分开。建个 <a href="http://NOW.md" rel="nofollow">NOW.md</a>（控制在 60 行以内），只写当前的进度和规矩，有变动直接覆盖旧的；以前做过的决定和讨论记录单独放历史文件，只往后补，平时不塞进上下文。真要翻旧账的时候，拿 Node 24 自带的 SQLite 全文搜一下，索引删了也能随时重建。简单直接到人也能读，也能随时改。</p>
+<p>二是换个任意的 agent ，几乎不用怎么交待，一读就懂啥意思，<a href="http://agent.md" rel="nofollow">agent.md</a> 里 2 句话就能说清楚。</p>
+<p>当然，纯 Markdown，短板也有。底层只靠文字索引，按道理会多花一点 token 和响应时间；而且挺吃模型的自觉性，忙起来容易忘更新，或者越写越长，得靠行数限制和定期整理兜底。真要管上万篇文档或者团队协作，专门的检索引擎肯定更合适。只是在我这种个人多项目并行的场景下，随时能打开改一行、一切可控，比极致的检索效率对我更重要。</p>
+<p>这套机制我做进了自己主力用的 DSH 插件里。因为自己平时多项目并行，除了最关键的记忆机制，还做了一些功能，比如：一句话自动定位到最适配的工作区并按任务切模型、所有工作区的汇总界面、单入口会话框（即个人助理）且能处理所有跨项目记忆。有兴趣的可以看看，一起讨论：<br />
+<a href="https://github.com/geyonder/dsh-superagent-fleet" rel="nofollow">https://github.com/geyonder/dsh-superagent-fleet</a></p>
+<p>以上是我的一些感想，反正总体是比较满意的。比如突然打开对话框，直接说“帮我把投影关了”，他马上就知道应该干嘛的感觉还是挺不错的。</p>
+<p>想和大家一起讨论交流：平时多工具混用的时候，都是怎么处理跨工具共享记忆的？有没有什么更顺手的做法？</p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 15:01:22 -0000</pubDate>
+    <guid isPermaLink="true">https://www.v2ex.com/t/1268616#reply2</guid>
+    <source url="https://www.v2ex.com/t/1268616#reply2">V2EX</source>
+  </item>
+  <item>
+    <title>[V2EX] [分享创造] Seatingchartly：免费在线座位表，婚礼桌位和教室座位都能排</title>
+    <link>https://www.v2ex.com/t/1268615#reply0</link>
+    <description><![CDATA[<p>我做了一个免费的在线座位表工具 Seatingchartly（<a href="https://seatingchartly.com/" rel="nofollow">seatingchartly.com</a>），用来排婚礼、宴会、教室和公司活动的座位。不用注册，没有人数或桌数上限，导出也不加水印。</p>
+<p>可以做的事：</p>
+<ul>
+<li>从 Excel、Google Sheets 粘贴名单，也可以导入 CSV、TXT</li>
+<li>摆圆桌、可旋转的长条宴会桌、主桌，以及教室的四人桌组和考试桌排</li>
+<li>手动拖人入座，也可以自动排未入座的人，支持「分开坐」「坐一起」和锁定座位</li>
+<li>记录餐食标签，并统计各类饮食人数</li>
+<li>在平面图和按桌或按字母排序的找座名单之间切换</li>
+<li>导出无水印的 PNG、PDF 和 CSV，也可以把布局存成 JSON 备份</li>
+</ul>
+<p>名单和座位数据保存在浏览器本地。欢迎试用，有布局或桌型上的建议可以留言。</p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 14:56:37 -0000</pubDate>
+    <guid isPermaLink="true">https://www.v2ex.com/t/1268615#reply0</guid>
+    <source url="https://www.v2ex.com/t/1268615#reply0">V2EX</source>
+  </item>
+  <item>
+    <title>[IT之家] 元点机器人官宣达成全球首个 5000 台消费级人形机器人量产交付</title>
+    <link>https://www.ithome.com/1/049/430.htm</link>
+    <description><![CDATA[<p>IT之家 12 月 29 日消息，乐享科技旗下 Zeroth 元点机器人今日在苏州举行 5,000 台人形机器人量产下线交付仪式。官方表示，这一节点标志着<strong>元点 M1 成为全球首款达成这一量产规模的消费级人形机器人</strong><strong>。</strong></p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/b6c843d7-4491-48bf-8001-26569dffa7c9.png?x-bce-process=image/format,f_auto" /></p><p>目前，乐享科技已累计完成百余项原创专利布局，其中发明专利占比超 70%。在发布会现场，元点机器人还邀请媒体和用户走进元点自建的人形机器人量产工厂，<strong>成为全球首家向媒体全链路开放自建量产工厂的消费级人形机器人企业</strong>。</p><p>IT之家从元点机器人官方获悉，元点机器人自建了约 2,000 平方米的元点机器人自主量产工厂，<strong>目前日产能保持超过 100 台</strong>。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/1/ef51d3f1-1936-4895-95ca-4fceccccd403.png" /></p><p>作为参考，<a href="https://www.ithome.com/0/910/381.htm" target="_blank">今年 1 月，元点在美国发布了人形机器人 M1</a>。该机器人高度约 38.1cm，起售价 2,899 美元<span class="exch-money-value ">（IT之家注：现汇率约合 19,399 元人民币；国内 M1 家庭版现价 10,999 元）</span>，定位为家庭陪伴设备。M1 采用谷歌的 Gemini 模型进行对话交互，并提供提醒、跌倒检测以及家庭成员状态查看等功能。</p><p>M1 既可放置在桌面，也可在地面活动，并能在两种模式下跌倒后自行恢复。续航时间约为 2 小时，电量不足时会自动返回充电底座。M1 参数概览如下：</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/f18d5140-4c07-486e-ac6f-c1fde19fa03c.jpg" /></p><dir><a contenteditable="false" href="https://u.jd.com/hrmsUMF" target="_blank"><span class="card main-site"><span class="card-logo"><img src="https://img14.360buyimg.com/pop/jfs/t1/537951/7/6714/88594/6ad98997Ffaff872a/00835dc5dcb626ca.png" /></span><span class="card-info"><span class="card-title"><span class="mall-data">京东</span><span class="card-name"> ZEROTH 元点机器人 M1</span></span><span class="card-abstract"></span><span class="card-controls"><span class="price">10999 元</span><span class="card-btn-deep">直达链接</span></span></span></span></a></dir><p><strong>相关阅读：</strong></p><ul class="small-size list-paddingleft-2"><li><p>《<a href="https://www.ithome.com/0/910/381.htm" target="_blank">Zeroth 元点智能推出“现实版瓦力机器人”：5599 美元，能搬东西能当主持人</a>》</p></li></ul>]]></description>
+    <pubDate>Tue, 29 Dec 2026 14:56:05 -0000</pubDate>
+    <guid isPermaLink="true">https://www.ithome.com/1/049/430.htm</guid>
+    <source url="https://www.ithome.com/1/049/430.htm">IT之家</source>
+  </item>
+  <item>
+    <title>[V2EX] [推广] (支持测试)CDN3900U/P Ai 模型最低至 4 折 阿里腾讯华为火山国内站 7 折 阿里国际/GCP 可至 65 折 AWS 新号 65 折/老号无需迁移 85 折 腾讯国际 55 折（匹配最优方案）</title>
+    <link>https://www.v2ex.com/t/1268614#reply0</link>
+    <description><![CDATA[<p>阿里云 7 折 腾讯云 7 折 华为云 7 折</p>
+<p>阿里 CDN 3900U/P 腾讯 CDN 3900U/P 火山 CDN 3900U/P</p>
+<p>谷歌云 GCP65 折 亚马逊云 AWS 新号 65 折/老号无需迁移 85 折</p>
+<p>腾讯云国际 55 折 阿里云国际 65 折 华为云国际 65 折</p>
+<p>AWS 全球节点 CDN 加速 1 折 Ai 模型低至 4 折 火山国际 7 折</p>
+<p>TG 详聊：@Tiangua7</p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 14:55:21 -0000</pubDate>
+    <guid isPermaLink="true">https://www.v2ex.com/t/1268614#reply0</guid>
+    <source url="https://www.v2ex.com/t/1268614#reply0">V2EX</source>
+  </item>
+  <item>
+    <title>[V2EX] [分享创造] 我用 AI 建了一座游戏之城，也是我的个人网站世界</title>
+    <link>https://www.v2ex.com/t/1268613#reply0</link>
+    <description><![CDATA[<p>大家好，我是山丘。最近用 AI 给自己做了个个人网站，把导航画成了一座城。</p>
+<p><a href="https://richard.zqscreen.cn/" rel="nofollow">进城逛逛</a></p>
+<p><img alt="山丘城全景" class="embedded_image" rel="noreferrer" src="https://richard.zqscreen.cn/media/citadel.webp" /></p>
+<p>原本觉得五栋楼就能把事情说清楚，起完名字才发现，「造物工厂」和「装备工坊」连我自己念起来都绕。后来又老老实实把「产品」「工具」写了回去。</p>
+<p>进工厂可以试敲桌上的木鱼，去工坊能翻到我做的几个 Skill。想读文章就去藏书馆。电脑上按 Esc 可以一层层退回地图。</p>
+<p><img alt="藏书馆" class="embedded_image" rel="noreferrer" src="https://richard.zqscreen.cn/media/room-journal.webp" /></p>
+<p>做这个站最让我纠结的是窗边那架望远镜。最初它和其他能点的物件一样，隔一会儿就闪一下。后来我关掉了它的提示，只在山顶庄园的信里留了一句话。</p>
+<p>技术上倒很简单。房间是一张图，可点击的区域用 SVG 多边形沿物件轮廓描出来。提示点和点击区域分开，拿掉亮点，望远镜照样能用。</p>
+<p>想听听大家的第一反应。进屋之后，有没有哪件东西你觉得肯定能点，点完却没反应？我准备按大家的反馈再改一轮。也欢迎把自己的小站贴出来，互相串门。</p>
+<p>我在知乎、公众号和抖音都叫「山丘的 AI 产品」。本文由 AI 协助整理。</p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 14:55:21 -0000</pubDate>
+    <guid isPermaLink="true">https://www.v2ex.com/t/1268613#reply0</guid>
+    <source url="https://www.v2ex.com/t/1268613#reply0">V2EX</source>
+  </item>
+  <item>
+    <title>[IT之家] 字节跳动发布 SeedWorld 世界模型：支持 4D 场景构建、子弹时间及多视角生成</title>
+    <link>https://www.ithome.com/1/049/429.htm</link>
+    <description><![CDATA[<p>IT之家 12 月 29 日消息，字节跳动今日发文，宣布正式推出 SeedWorld 世界模型，并探索 Programmable World Model（可编程世界模型）新范式。</p><p>世界模型不仅需要模拟真实世界的外观，还需要理解并呈现世界运行的内在规律。</p><p>据字节官方介绍，SeedWorld 支持生成具有高真实感、原生音效和清晰几何结构的动态世界，允许用户精准控制场景空间布局、物体运动、相机视角及事件逻辑。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/7903381f-3ced-4b4c-bb68-e5d1ac715dfa.jpg" /></p><p>SeedWorld 具备世界场景生成和多视角一致性呈现能力，可模拟物理规律并进行长时间场景推演。官方称，该模型在多项公开世界模型基准测试中取得最佳成绩，涉及物理预测、视听物理、相机控制、交互导航和长时模拟等方面。</p><p>在场景构建方面，SeedWorld 支持通过文本提示词、图片、视频、草图和三维几何体创建世界。用户可以提供三维布局和运动轨迹，将多个静态场景串联成随时间变化的 4D 世界。例如，模型可以将画作中的场景转化为可供角色漫游的立体空间。</p><p>SeedWorld 还支持新视角生成和时间控制。用户提供视频及相机运动轨迹后，模型能够按照指定路径生成对应画面，即使是原始素材中没有出现过的视角，也可以生成与原场景保持一致的内容。此外，用户可以让场景时间停留在某一刻，同时继续移动相机，实现类似子弹时间的效果。</p><p>交互方面，用户可以通过键盘、鼠标和自然语言指令控制角色及场景，也可以直接选中物体并拖动，为其指定运动轨迹。模型能够根据物体运动推演周围环境的变化，例如，当鸡蛋沿桌面滚动时，场景中的猫会随之调整目光和前爪动作。</p><p>SeedWorld 还支持物理规律模拟和长时间场景记忆。在交互过程中，用户只需指定动作，模型便可以模拟重力、惯性和碰撞等物理现象，并推演动作对周围环境的影响。例如，球落到蹦床上后，床面会发生形变，而形变又会影响球的反弹轨迹。</p><p>在长时间交互中，模型能够记住暂时离开视野的场景内容，保持不同空间之间的一致性。官方展示的案例中，镜头在金色山林、雪山村落和红枫庭院之间切换，三个场景始终与最初通过对应门扉看到的景象保持一致。</p><p>视听生成方面，SeedWorld 支持视频、环境音、人物对白和音乐的联合生成。在多人聚餐场景中，镜头可以在不同说话人之间切换，人物表情和口型随对白变化，背景环境音也能够保持连贯。</p><p>IT之家注意到，除内容创作外，SeedWorld 还可被用于具身智能研究。据介绍，团队利用 SeedWorld 辅助优化视觉语言动作（VLA）策略：VLA 选择动作后，由 SeedWorld 预测环境变化，再由 VLA 根据预测结果决定下一步行动。通过积累多步交互轨迹，研究团队使用强化学习持续优化 VLA 策略。</p><p>官方评测显示，经过强化学习训练的 VLA 策略在机器人真机任务上的表现优于初始策略，并且随着训练算力增加，真机任务成功率稳步提升。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/ed0c7b63-07d6-4b45-a3b4-cb14c3fd6a86.jpg" /></p><p>应用场景方面，字节跳动表示，SeedWorld 可用于设计、游戏和增强现实（AR）等内容创作领域，也可用于机器人训练与仿真。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/cbc317d9-d72d-4bdc-b10a-bc58688c1757.jpg" /></p><p>字节跳动表示，未来将继续提升 SeedWorld 的仿真精度和控制能力，同时降低交互延迟，让用户的操作能够更快、更准确地反映在生成画面中。</p><p><strong>相关阅读：</strong></p><ul class="small-size list-paddingleft-2"><li><p>《<a href="https://www.ithome.com/1/042/670.htm" target="_blank">字节跳动发布豆包世界模型 Seed-World 1.0 Preview，支持单图构建可交互场景</a>》</p></li></ul>]]></description>
+    <pubDate>Tue, 29 Dec 2026 14:53:54 -0000</pubDate>
+    <guid isPermaLink="true">https://www.ithome.com/1/049/429.htm</guid>
+    <source url="https://www.ithome.com/1/049/429.htm">IT之家</source>
+  </item>
+  <item>
+    <title>[V2EX] [分享创造] 做了个 Mac 休息提醒 App，可以用自己的 AI 工具生成喜欢的休息场景</title>
+    <link>https://www.v2ex.com/t/1268612#reply0</link>
+    <description><![CDATA[<p>官网地址：<a href="https://rushhush.app" rel="nofollow">https://rushhush.app</a></p>
+<p>主要功能就是常规的休息提醒、番茄钟，在这个基础上折腾了下休息场景。</p>
+<p>想着每次休息的时候，屏幕上能不能显示点不一样的东西？于是就做了自定义休息场景，还内置了提示词，可以直接用你自己的 AI 工具生成喜欢的场景。</p>
+<p>至于休息的时候屏幕上显示什么，就看你自己的想象力了。</p>
+<h2>为什么叫 RushHush？</h2>
+<p>Rush 有冲刺、忙碌的意思，代表专注做事情。Hush 则是安静下来，歇一歇。</p>
+<p>两个词结合起来，就有了这个 App 的 slogan：</p>
+<p><strong>忙一阵，歇一会。</strong></p>
+<p><em>A little rush, a little hush.</em></p>
+<p>感兴趣的 V 友可以试试，欢迎提建议～</p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 14:51:52 -0000</pubDate>
+    <guid isPermaLink="true">https://www.v2ex.com/t/1268612#reply0</guid>
+    <source url="https://www.v2ex.com/t/1268612#reply0">V2EX</source>
+  </item>
+  <item>
+    <title>[IT之家] 蔚来 Banyan 榕 4.0.0 开启推送：更新超 40 项功能，世界模型 NWM 3.0 正式上车</title>
+    <link>https://www.ithome.com/1/049/428.htm</link>
+    <description><![CDATA[<p>IT之家 12 月 29 日消息，蔚来宣布为当前 Banyan 榕 3.5.0 及以上的 ES6、EC7、ET7、ES8、ET5、ET5T 车主开启 Banyan 榕 4.0.0 CN 版本的分批次推送（EC6 与 ES7 因备案流程尚未启动）。</p><p>这是 Banyan 榕智能系统的第 44 个版本，覆盖智能辅助驾驶与智能座舱两大板块，新增及优化功能超过 40 项。</p><p style="text-align: center;"><img alt="" src="https://img.ithome.com/newsuploadfiles/2026/12/227ee715-6eb6-4151-b911-21449ab48f1a.gif" /></p><p>本次升级的核心是辅助驾驶技术架构全面切换至蔚来世界模型 NWM 3.0。NWM 3.0 引入 Tubelet 时空联合编码与 4D 时空压缩技术，将注意力机制的端侧计算资源降低 36 倍，同时通过算法、芯片与底盘控制的整车联合优化，实现底盘控制时延降低 78%、整车控制时延下降 54%。</p><p>在训练端，新版本采用显式空间与隐式空间双闭环强化学习，并引入奖励模型，综合训练效率提升至前代的 5 倍，复杂场景人工接管频次降低约 40%。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/a6fc2613-ffca-426c-894f-971680f1243c.jpg" /></p><p>另外，蔚来 Banyan 榕 4.0.0 城区领航辅助的巡航速度上限由原先的数值提升至 100km/h，国道与省道场景的通行效率相应提高。</p><p>系统对“鬼探头”“开门杀”及邻车近距离快速切入的减速避让响应更早，拥堵场景下的博弈变道能力有所增强。选道逻辑同步调整，短距离连续变道与掉头后的车道衔接得到优化，红灯路口前的刹停时机也更早。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/774789a4-f1c3-4a8b-85a1-968fa6a3d329.jpg" /></p><p>高速领航辅助新增“高快变道风格”选项，提供保守、标准、效率三档，变道超越慢车的意愿依次增强，并支持三档跟车距离调节。领航换电的覆盖范围扩展至高速服务区换电站，泊车辅助则新增泊出功能，驾驶员在车内时可通过中控界面或导航推荐选择向左或向右驶出垂直或侧方车位。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/f5f3e1b3-b089-4867-9379-3d982d473a2c.jpg" /></p><p>主动安全层面，追尾碰撞预警及避让辅助在 0 至 100km/h 速度区间内，若系统判断后车快速逼近且前方具备安全通行空间，车辆会主动加速以降低被追尾风险。误加速抑制辅助的前向工作速度上限由 30km/h 提升至 40km/h。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/531309b6-b333-4803-a086-1630a0b7a671.jpg" /></p><p>车端同步新增 NWM 行程总结与“高光时刻”功能：挂入 P 挡后可查看单次行程的零介入、一把泊入等成就；领航辅助激活时长按方向盘左侧右键，可记录触发前约 20 秒的前向视频片段，经筛选后推送至蔚来 App。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/f4a54bbf-bd71-4a15-9efc-54938ed1a783.jpg" /></p><p>智能座舱方面，新增“艺境桌面”主题，支持与地图桌面随挡位自动切换，P 挡进入艺境桌面，D 挡返回地图桌面。桌面在导航状态下显示预计到达时间，非导航状态下提供一键回家、去公司的快捷入口。随版本上线的“无限画布”应用用于查看和设置艺境主题壁纸，汽水音乐应用同步接入，支持抖音账号登录与收藏同步，目前仅支持通过 NOMI 语音执行上一首、下一首切歌。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/0a9a83e0-f97d-4a68-b538-679cd628c75b.jpg" /></p><p>蔚来世界模型 NWM 3.0（IT之家注：NWM 即 NIO World Model，是蔚来自研的端到端智能辅助驾驶技术架构，3.0 版本将工程重心放在端侧算力压缩与控制时延降低上）在 Banyan 榕平台之外，也将陆续部署至 Cedar 雪松、Cedar S 雪松及 Coconut+ 椰子智能系统。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/5e5d12f3-d22b-49a9-a658-05e22c067e65.jpg" /></p><p><strong>相关阅读：</strong></p><ul class="small-size list-paddingleft-2"><li><p>《<a href="https://www.ithome.com/1/048/324.htm" target="_blank">蔚来「Cedar 雪松 2.0.0」大版本今启推送，含世界模型 NWM 3.0 智能辅助驾驶等</a>》</p></li><li><p>《<a href="https://www.ithome.com/1/048/185.htm" target="_blank">蔚来追尾碰撞预警及避让辅助功能将上车，后续还会拓展主动变道躲避追尾能力</a>》</p></li></ul>]]></description>
+    <pubDate>Tue, 29 Dec 2026 14:47:58 -0000</pubDate>
+    <guid isPermaLink="true">https://www.ithome.com/1/049/428.htm</guid>
+    <source url="https://www.ithome.com/1/049/428.htm">IT之家</source>
+  </item>
+  <item>
+    <title>[IT之家] 韩国警方破获利用 AI 参与美国大学入学考试作弊案，30 人被移送检方</title>
+    <link>https://www.ithome.com/1/049/427.htm</link>
+    <description><![CDATA[<p>IT之家 12 月 29 日消息，据韩国《朝鲜日报》（Chosun Ilbo）当地时间 12 月 29 日报道，韩国警方已逮捕并将 30 名涉嫌在美国大学入学考试中进行有组织作弊的人员移送检方，涉案人员包括留学机构院长、中间人、考生及家长。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/8ee13322-f0fe-4fa8-afb5-d8e95f4a3331.jpg?x-bce-process=image/format,f_auto" /></p><figcaption>ACT 考试作弊嫌疑人搜查扣押现场，图源：首尔地方警察厅</figcaption><p>首尔警察厅网络调查队 29 日通报称，已于本月 24 日以妨碍业务罪、教唆伪造证据罪及伪造证据罪等罪名，将 30 人移送首尔中央地方检察厅。<strong>这 30 人包括首尔江南区某留学机构的 7 名相关人员、1 名充当中间人的人员、16 名参加考试的学生以及 6 名家长。</strong></p><p><strong>其中，主导此次升学作弊的机构院长以及负责泄露试题的中间人等 3 名核心涉案人员被羁押移送。</strong></p><p>调查显示，<strong>上述人员涉嫌在去年 4 月和 5 月举行的美国大学入学考试 ACT 和 AP 考试中，实施提前泄露试题或替考等作弊行为</strong>。IT之家注意到，原报道指出，ACT 是用于申请美国四年制大学的入学标准化考试，AP 则是面向高中生的大学课程学分考试，可在美国高校录取中用于加分或获得学分认定。</p><p>警方于去年 4 月接到首尔麻浦区一处 ACT 考场监考人员的举报后立案调查。据警方介绍，考试当天上午，考生在入场前查看了由中间人和机构人员提前提供的试题答案，并借此取得了高分。据悉，机构人员甚至还架设了虚假网站，以掩盖作为试题获取渠道的中间人的存在。</p><p>而在美国波士顿举行的 AP 考试中，警方也发现了机构讲师等人替学生参加考试的线索。他们分工明确、有组织地实施作案，将角色划分为负责管理考场的“现场负责人”（on-site manager）、替学生参考的“枪手”（player），以及在考场外解题并传送答案的“外部解题人”（external solver）。</p><p>据警方透露，<strong>“枪手”会登录未到场考生的账号代为参加考试，同时在考场内协助考生填写答案；“外部解题人”则会在接收“枪手”现场难以解答的题目照片后，利用 AI 生成答案并回传。</strong></p><p>部分参与作弊的人员毕业于美国常春藤盟校。调查还发现，部分学生甚至签署了协议，约定在被大学录取前支付 1 亿韩元<span class="exch-money-value ">（IT之家注：现汇率约合 50.1 万元人民币）</span>的咨询费。</p><p>一名警方相关负责人表示：“我们将加大对那些破坏‘公平竞争’、寄生于私营教育行业并牟取经济利益者的调查力度。”</p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 14:43:03 -0000</pubDate>
+    <guid isPermaLink="true">https://www.ithome.com/1/049/427.htm</guid>
+    <source url="https://www.ithome.com/1/049/427.htm">IT之家</source>
+  </item>
+  <item>
+    <title>[IT之家] 2027 年手机国补虽停但地方继续：深圳明年 1 月 1 日起 6000 元以上电子产品购新定额补贴 500 元</title>
+    <link>https://www.ithome.com/1/049/426.htm</link>
+    <description><![CDATA[<p>IT之家 12 月 29 日消息，国家发展改革委、财政部于 12 月 28 日联合印发《<a href="https://www.ithome.com/1/049/343.htm" target="_blank">关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知</a>》（发改环资〔2026〕1897 号），明确 2027 年“两新”政策继续实施，但消费品以旧换新的支持方向出现明显调整。</p><p>据新闻联播解读，明年，冰箱、电视、手机等品类不再进入补贴范围。明年的补贴不再是广撒网的家电换新，而是精准落到了安全、适老和智能刚需上。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/1a2eab61-972e-4846-90b8-885c3915b4d7.jpg?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_28,color_ffffffdd,skw_1,skc_00000051,g_9,blr_50,bls_50,x_11,y_11" /></p><p>IT之家注意到，虽然明年起手机国补暂停，但是部分地区仍会继续补贴政策。据公众号“深圳商务”消息，深圳市 2027 年 1 月 1 日起，对个人消费者购买符合条件的新车、电子产品，将给予一次性购新补贴。</p><blockquote><h3>汽车购新补贴</h3><ul class="medium-size list-paddingleft-2"><li><p>2027 年 1 月 1 日起，对个人消费者购买新能源或符合国六排放标准的燃油乘用车新车的，发放一次性购车补贴。<strong>每位消费者可享受 1 次补贴</strong>。具体补贴细则和申报入口另行公布。</p></li></ul><h3>电子产品购新补贴</h3><ul class="medium-size list-paddingleft-2"><li><p>2027 年 1 月 1 日起，对个人消费者线上线下购买销售价格 6000 元以上<strong>（不含）</strong>的手机、平板（含 AI 学习机）、智能手表（手环）、智能眼镜的，<strong>每件商品定额补贴 500 元</strong>。每人每类产品可享受一次补贴。</p></li></ul></blockquote><p>需要注意的是，2027 年“深圳优品购”活动与国家消费品以旧换新差异化实施，<strong>同一商品不重复叠加补贴</strong>，如遇上级政策有明确规定的，则按最新政策衔接。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/1e52a78e-abe7-4af1-bb0e-f6ebf8963254.jpg" /></p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 14:41:39 -0000</pubDate>
+    <guid isPermaLink="true">https://www.ithome.com/1/049/426.htm</guid>
+    <source url="https://www.ithome.com/1/049/426.htm">IT之家</source>
+  </item>
+  <item>
+    <title>[V2EX] [程序员] Skill 实在太多了，做了个把 Skill 按场景聚合的小工具</title>
+    <link>https://www.v2ex.com/t/1268609#reply2</link>
+    <description><![CDATA[<p>平时攒的 skill 实在太多了，就自己用 Rust 写了个本地小工具。</p>
+<p>简单来说就是把几个 skill 聚合成一个场景 skill，这样一些少用的 skill 就不会一直占上下文、也不会动不动误触发了；常用的还是可以单独留在最外面。也参考了一些同类工具做统一管理。</p>
+<p><img alt="SkillScene 概览" class="embedded_image" rel="noreferrer" src="https://raw.githubusercontent.com/yjrhgvbn/skillscene/main/docs/overview-zh.jpg" /></p>
+<p>GitHub：<a href="https://github.com/yjrhgvbn/skillscene" rel="nofollow">https://github.com/yjrhgvbn/skillscene</a></p>
+<p>欢迎试试。</p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 14:36:47 -0000</pubDate>
+    <guid isPermaLink="true">https://www.v2ex.com/t/1268609#reply2</guid>
+    <source url="https://www.v2ex.com/t/1268609#reply2">V2EX</source>
+  </item>
+  <item>
+    <title>[Hacker News] Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model</title>
+    <link>https://kantiai.com/</link>
+    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51104266">Comments</a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 14:34:56 -0000</pubDate>
+    <guid isPermaLink="true">https://kantiai.com/</guid>
+    <source url="https://kantiai.com/">Hacker News</source>
+  </item>
+  <item>
+    <title>[IT之家] Steam 新一周游戏销量榜公布：《流放之路 2》连冠全球，《双人成行》登顶国区</title>
+    <link>https://www.ithome.com/1/049/425.htm</link>
+    <description><![CDATA[<p>IT之家 12 月 29 日消息，Steam 平台现已公布了最新一周游戏销量排行榜（2026 年 12 月 22 日 - 2026 年 12 月 29 日，无免费游戏），《流放之路 2》蝉联全球付费游戏榜首，国区榜单则由 -80% 折扣的《双人成行》登顶，《逃离塔科夫》本期在双榜均大幅攀升。</p><p>全球榜单：</p><ul class="medium-size list-paddingleft-2"><li><p>《流放之路 2》</p></li><li><p>《EA SPORTS FC™ 27》</p></li><li><p>《艾尔登法环》</p></li><li><p>《使命召唤 ®：现代战争 ® 4》</p></li><li><p>《赛博朋克 2077》</p></li><li><p>《AION 2》</p></li><li><p>《博德之门 3》</p></li><li><p>《荒野大镖客：救赎 2》</p></li><li><p>《逃离塔科夫》</p></li><li><p>《极限竞速：地平线 6》</p></li></ul><p style="text-align: center;"><img alt="全球周销量排行榜" class="nowebp" src="https://img.ithome.com/newsuploadfiles/2026/12/457ab02e-4c16-4692-b612-2f025927bf79.jpg" /></p><p>国区榜单：</p><ul class="medium-size list-paddingleft-2"><li><p>《双人成行》</p></li><li><p>《星露谷物语》</p></li><li><p>《博德之门 3》</p></li><li><p>《NBA 2K27》</p></li><li><p>《逃离塔科夫》</p></li><li><p>《天国：拯救 2》</p></li><li><p>《双影奇境》</p></li><li><p>《胡闹厨房 2》</p></li><li><p>《GTA 5 增强版》</p></li><li><p>《赛博朋克 2077》</p></li></ul><p style="text-align: center;"><img alt="中国周销量排行榜" class="nowebp" src="https://img.ithome.com/newsuploadfiles/2026/12/d4ad6643-2944-4edc-b4be-584297b61883.jpg" /></p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 14:31:06 -0000</pubDate>
+    <guid isPermaLink="true">https://www.ithome.com/1/049/425.htm</guid>
+    <source url="https://www.ithome.com/1/049/425.htm">IT之家</source>
+  </item>
+  <item>
+    <title>[IT之家] 谷歌 Gemini 4 测试环境遭入侵：Carbon、Hydrogen 部分模型代码被窃取，正与执法部门合作调查</title>
+    <link>https://www.ithome.com/1/049/424.htm</link>
+    <description><![CDATA[<p>IT之家 12 月 29 日消息，谷歌今日发布安全公告，称公司于 2026 年 12 月 24 日至 25 日遭遇网络入侵事件。</p><p>其中一名攻击者利用涉及员工凭证的漏洞，未经授权访问谷歌托管 Gemini 模型的独立云端测试环境，并获取了两个 AI 模型部分版本的代码副本，分别为 Gemini 4 Hydrogen 和 Gemini 4 Carbon。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/9ad96243-ef2d-4c23-9b8e-146cf49a18c4.jpg" /></p><p>谷歌安全团队已阻断攻击者对测试环境的访问。谷歌表示，目前没有迹象显示模型遭到篡改、存在内部人员参与，或客户、用户及训练数据被未授权访问。IT之家后续将保持关注。</p><p>谷歌还表示，没有迹象表明攻击者访问了其他模型，包括尚未发布的下一代模型。此次事件没有影响谷歌产品和业务的正常运行，公司正与执法部门合作调查事件，并试图确认攻击者身份。</p><p>谷歌指出，近年来，公司及其他 AI 企业的模型代码多次成为攻击目标，相关攻击者尝试访问、蒸馏或窃取 AI 模型代码。</p><p>为应对此类攻击，谷歌采用自动化检测、反蒸馏采样和快速账号处置等措施，并结合谷歌安全 AI 框架（SAIF）的多层安全控制机制加强防护。谷歌表示，针对领先 AI 企业的攻击活动正在快速演变，行业需要加强协同防御。公司将继续分享威胁情报、与合作伙伴协调、限制滥用行为并强化自身安全防护。</p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 14:29:02 -0000</pubDate>
+    <guid isPermaLink="true">https://www.ithome.com/1/049/424.htm</guid>
+    <source url="https://www.ithome.com/1/049/424.htm">IT之家</source>
+  </item>
+  <item>
+    <title>[Hacker News] I'm starting to feel like I need a lawyer present when talking to Claude</title>
+    <link>https://twitter.com/dennisivy11/status/2137618379943084101</link>
+    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51104148">Comments</a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 14:26:54 -0000</pubDate>
+    <guid isPermaLink="true">https://twitter.com/dennisivy11/status/2137618379943084101</guid>
+    <source url="https://twitter.com/dennisivy11/status/2137618379943084101">Hacker News</source>
+  </item>
+  <item>
+    <title>[V2EX] [分享创造] Marbaze：一个网页版的迷宫 Daily Game</title>
+    <link>https://www.v2ex.com/t/1268608#reply3</link>
+    <description><![CDATA[<p>就是某一天想起来以前很小的时候玩过的一个类似的东西，然后想着，弄成在线版本的 DLE 游戏，感兴趣的可以玩一下。</p>
+<p><a href="https://marbaze.com/" rel="nofollow">Marbaze — Daily Maze Game</a></p>
+<p><img alt="marbaze" class="embedded_image" rel="noreferrer" src="https://marbaze.com/og-image.png" /></p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 14:24:46 -0000</pubDate>
+    <guid isPermaLink="true">https://www.v2ex.com/t/1268608#reply3</guid>
+    <source url="https://www.v2ex.com/t/1268608#reply3">V2EX</source>
+  </item>
+  <item>
+    <title>[IT之家] 中国第一！华为乾崑智驾 ADS 累计辅助驾驶里程官宣突破 195 亿公里</title>
+    <link>https://www.ithome.com/1/049/423.htm</link>
+    <description><![CDATA[<p>IT之家 12 月 29 日消息，在今天的阿维塔 T09 技术发布会上，华为智能汽车解决方案 BU CEO 靳玉志宣布，<strong>华为乾崑智驾 ADS 累计辅助驾驶里程接近 200 亿公里（195 亿公里）</strong>，中国第一，平均安全行驶里程已经达到中国司机的 6 倍。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/47fa1495-6959-4005-bb0f-70aa321c6d3e.jpg" /></p><p style="text-align: left;">今年 7 月，在 2026 华为乾崑媒体日上，华为智能汽车解决方案 BU CEO 靳玉志透露，从 2023 年到 2026 年，华为乾崑智驾的算力增长超过 20 倍。他表示，<strong>未来 5 年，华为乾崑在算力研发上将持续投入，达到 700 到 800 亿元</strong>。</p><p style="text-align: left;">IT之家从华为乾崑官网获悉最新数据 —— 乾崑智驾累计辅助驾驶里程已突破 196 亿公里。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/4d2637ba-2323-4e98-8ee1-9d2d4a86c944.jpg" /></p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 14:24:15 -0000</pubDate>
+    <guid isPermaLink="true">https://www.ithome.com/1/049/423.htm</guid>
+    <source url="https://www.ithome.com/1/049/423.htm">IT之家</source>
+  </item>
+  <item>
+    <title>[IT之家] Epic 喜加一：休闲动作游戏《Two Skateboards Driving Simulator》免费领</title>
+    <link>https://www.ithome.com/1/049/422.htm</link>
+    <description><![CDATA[<p>IT之家 12 月 29 日消息，由 Atomic Fabrik 开发并发行的休闲动作游戏《Two Skateboards Driving Simulator》现已在 Epic 游戏商城开放免费领取。</p><p>需要注意的是，本次限免并非 Epic 官方活动，而是由开发团队自行发起的特别促销，限免将于北京时间 2027 年 1 月 11 日上午 7 点结束，IT之家附游戏商品页（<a href="https://store.epicgames.com/p/two-skateboards-driving-simulator-c0ea1f" target="_blank"><span class="link-text-start-with-http">https://store.epicgames.com/p/two-skateboards-driving-simulator-c0ea1f</span></a>）。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/48609cb5-d2c1-4110-973f-83fa853e81b2.png" /></p><p>《Two Skateboards Driving Simulator》于 2022 年 12 月推出，玩法主打操控两名滑板手协同闯关。玩家需要同时掌握两名角色的移动节奏，操控他们穿越各种障碍并抵达终点。由于两名滑板手的行动需要相互配合，过程中任何一次操作失误，都可能导致挑战失败。</p><p>游戏提供了多个不同难度的挑战关卡，同时设有滑板商店系统，玩家可以解锁不同款式的滑板、轮子及其他配件，自由搭配角色装备外观。</p><p>值得注意的是，尽管官方商店介绍多次强调双人之间的默契配合，但游戏实际上仅支持单人游玩，并未提供本地或在线多人合作模式，玩家只能与人机进行对战。</p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 14:24:15 -0000</pubDate>
+    <guid isPermaLink="true">https://www.ithome.com/1/049/422.htm</guid>
+    <source url="https://www.ithome.com/1/049/422.htm">IT之家</source>
+  </item>
+  <item>
+    <title>[IT之家] GEEKOM 预告配备 LPCAMM2 的 X7 358H 笔电，支持 9600MT/s 内存速率</title>
+    <link>https://www.ithome.com/1/049/421.htm</link>
+    <description><![CDATA[<p>IT之家 12 月 29 日消息，迷你主机与笔记本电脑制造商 GEEKOM（积核）今日宣布将以 "Your AI Era, Powered by GEEKOM." 为主题参展 CES 2027。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/452255b6-349c-4a03-9476-6303fbe64ed2.jpg" /></p><p>该企业将在本届消费电子展上带来一系列产品，包括IT之家此前报道过的 <a href="https://www.ithome.com/1/043/079.htm" target="_blank">A10 Ultra 迷你主机、GeekBook G16 Mega 笔记本电脑</a>，还有四机合计 576GB 内存的 A10 Mega 集群方案。</p><p>IT之家注意到，展品中的 GeekBook P14 Ultra 笔电将结合英特尔酷睿 Ultra X7 处理器 358H 和至高 64GB 的 <strong>LPDDR5X-9600 LPCAMM2</strong>。</p><p>尽管酷睿 Ultra X7 358H 在处理器级别支持 9600MT/s 的 LPDDR5X 内存，但英特尔在 "Panther Lake" 平台上对 LPCAMM2 内存模组仅官方支持至 &nbsp;8533MT/s，<strong>更高传输速率需要制造商自行认证</strong>。</p><p class="j_iframe_show ithome-content-placeholder" style="text-align: center;"></p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 14:20:44 -0000</pubDate>
+    <guid isPermaLink="true">https://www.ithome.com/1/049/421.htm</guid>
+    <source url="https://www.ithome.com/1/049/421.htm">IT之家</source>
+  </item>
+  <item>
+    <title>[V2EX] [WORLD] 为什么只有一块地的?近市区的地块呢?</title>
+    <link>https://www.v2ex.com/t/1268607#reply0</link>
+    <description><![CDATA[<p><img alt="" class="embedded_image" rel="noreferrer" src="https://i.v2ex.co/Ci7jo4x0.png" /></p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 14:20:28 -0000</pubDate>
+    <guid isPermaLink="true">https://www.v2ex.com/t/1268607#reply0</guid>
+    <source url="https://www.v2ex.com/t/1268607#reply0">V2EX</source>
+  </item>
+  <item>
+    <title>[IT之家] Steam 喜加一：多人派对游戏《果冻碰碰乐》下架前免费领</title>
+    <link>https://www.ithome.com/1/049/420.htm</link>
+    <description><![CDATA[<p>IT之家 12 月 29 日消息，开发团队 JellyPangPang 宣布旗下多人派对游戏《果冻碰碰乐（Pop! JellyPangPang）》将从 2027 年 1 月 5 日起下架，玩家可以在游戏下架前免费领取，IT之家附 Steam 商品页（<a href="https://store.steampowered.com/app/5396440/%E6%9E%9C%E5%86%BB%E7%A2%B0%E7%A2%B0%E4%B9%90_Pop_JellyPangPang/" target="_blank"><span class="link-text-start-with-http">https://store.steampowered.com/app/5396440/%E6%9E%9C%E5%86%BB%E7%A2%B0%E7%A2%B0%E4%B9%90_Pop_JellyPangPang/</span></a>）。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/8ae68661-455b-405a-8cb0-42ca95a738ab.png" /></p><p>《果冻碰碰乐》于 11 月 11 日推出，凭借多人派对玩法获得玩家「特别好评」。开发团队表示，此次暂停运营主要是为了从根本上改善游戏的线上对战体验，希望进一步提升多人对战的流畅度，但现有游戏架构难以达到预期效果，因此决定更换游戏引擎、重新搭建对战服务器，并基于全新架构开发更多关卡和玩法。</p><p>希望通过 Steam 体验游戏的玩家，可以趁商店页面仍然开放时提前下载。已经获得游戏的玩家仍然可以正常游玩，官方承诺将继续维持线上对战服务器和账号存档服务器的运行。如果未来计划关闭相关服务器，至少会提前 90 天通知玩家。</p><h3>游戏图赏：</h3><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/488dc114-060c-4dcc-a2ff-2325cbbc514a.jpg" /></p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/4dcee775-56fd-4756-bb62-df75630dc13d.jpg" /></p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/33a15a03-72aa-42ba-979e-c6d833732755.jpg" /></p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 14:18:44 -0000</pubDate>
+    <guid isPermaLink="true">https://www.ithome.com/1/049/420.htm</guid>
+    <source url="https://www.ithome.com/1/049/420.htm">IT之家</source>
+  </item>
+  <item>
+    <title>[V2EX] [推广] 帮朋友做烘焙小店的营养标签，结果顺手做了个网站</title>
+    <link>https://www.v2ex.com/t/1268605#reply0</link>
+    <description><![CDATA[<p>去年朋友开了家小烘焙工作室，想把燕麦饼干放到超市和电商上卖，结果第一关就卡住了：包装上要印 Nutrition Facts 营养标签。</p>
+<p>一开始我们用 Excel 硬算。查 USDA 数据库、把每种原料的克数填进去、算每份的热量和 %DV，再手动套 FDA 的取整规则。好不容易算完，朋友说"份量改成一块 35g 吧"，整张表又得从头核一遍，然后再让设计师重新排版。来回折腾了三四轮，我们都快疯了。</p>
+<p>后来又遇到几个坑：</p>
+<ul>
+<li>烤完的饼干比面团轻了一截，水分流失不算进去，数字就不准</li>
+<li>有些原料数据缺项，Excel 里默认当成 0，差点印错</li>
+<li>要出口加拿大的话，还得做英法双语版的营养表</li>
+</ul>
+<p>作为程序员，忍了几次之后，我决定干脆写个工具。于是有了 <a href="https://nutrition-label-generator.com" rel="nofollow">LabelNutri</a>。</p>
+<p>它现在能做的事：</p>
+<ul>
+<li>搜索 USDA 和加拿大 CNF 食物数据库，按克数加原料，也支持自定义原料或直接填实验室数据</li>
+<li>填烘烤后的成品重量，自动处理水分损失，按份数/份重算每份营养</li>
+<li>自动应用 FDA 取整规则，缺失的营养数据会提醒，而不是悄悄当 0</li>
+<li>支持美国竖版、横版、双栏，以及加拿大英法双语营养表</li>
+<li>实时预览，检查打印尺寸</li>
+</ul>
+<p>不用注册就能无限预览，想先试试可以直接打开这个 <a href="https://nutrition-label-generator.com" rel="nofollow">nutrition label generator</a> 把自己的配方丢进去。</p>
+<p>朋友的饼干后来顺利上架了，这个工具也就一直维护下来。如果你或身边有人在做食品小生意、出口北美，欢迎试用拍砖，有什么需求或者 bug 直接在帖子里说，我都会看。</p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 14:16:36 -0000</pubDate>
+    <guid isPermaLink="true">https://www.v2ex.com/t/1268605#reply0</guid>
+    <source url="https://www.v2ex.com/t/1268605#reply0">V2EX</source>
+  </item>
+  <item>
+    <title>[Hacker News] Google says attacker copied Gemini 4 Hydrogen and Carbon code</title>
+    <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
+    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51104011">Comments</a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 14:16:35 -0000</pubDate>
+    <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</guid>
+    <source url="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">Hacker News</source>
+  </item>
+  <item>
+    <title>[IT之家] 瑞莎推出 2499 元 mcDuck 开源双足机器人开发套件：ZERO 3W 主控、15 颗 TTL 舵机，同步推出五款配件</title>
+    <link>https://www.ithome.com/1/049/419.htm</link>
+    <description><![CDATA[<p>IT之家 12 月 29 日消息，开源硬件厂商瑞莎（Radxa）昨日宣布推出 mcDuck 开源双足机器人开发套件并开放预售，预售价 2499 元。</p><dir><a contenteditable="false" href="https://u.jd.com/hOmdZAC" target="_blank"><span class="card main-site"><span class="card-logo"><img src="https://img14.360buyimg.com/pop/jfs/t1/608345/38/6233/202026/6b320e28Fbbff7233/00833203207aeb87.png" /></span><span class="card-info"><span class="card-title"><span class="mall-data">京东</span><span class="card-name"> RADXA 瑞莎 Radxa mcDuck 麦克鸭【不含机身 3D 打印结构】</span></span><span class="card-abstract"> 开源双足机器人开发套件 MicroDuck 替代方案 15 自由度 强化学习 Microduck 开发套件</span><span class="card-controls"><span class="price"> 2499 元</span><span class="card-btn-deep">直达链接</span></span></span></span></a></dir><p>据介绍，mcDuck 是一套 15 自由度的双足机器人开发套件，主控采用瑞莎 ZERO 3W 主板，搭载瑞芯微 RK3566 四核 Cortex-A55 处理器，集成 0.8 TOPS NPU，板载 Wi-Fi 6 与蓝牙 5.4。</p><p>其关节驱动由 15 颗飞特 HD-1910-C001 TTL 总线舵机承担，该舵机采用空心杯电机与金属齿牙箱，峰值堵转扭矩 9kg·cm@4.8V。</p><p>该套件同时配备瑞莎 8M 219 摄像头、ToF 测距模块 2512、六轴 IMU 模块 2530 以及双麦克风与扬声器，构成完整的感知与交互链路。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/2ee058bc-bdbd-4e39-a562-709f7343e587.jpg?x-bce-process=image/format,f_auto" /></p><p>功能层面，mcDuck 支持起立坐下、点头回应、靠近互动、视觉追踪、姿态互动、语音指令、有声表达与语音对话八类交互玩法。IT之家注意到，其视觉追踪依托摄像头实现，靠近互动由 ToF 测距触发，姿态互动则依赖 IMU 感知身体倾斜；出厂预装相关控制程序，开箱即可完成上述基础交互。</p><p>面向开发者，mcDuck 提供开放结构模型与软件源码，覆盖 3D 打印结构、组装、编程与强化学习教程。</p><p>另外，3D 打印结构件需自行打印，瑞莎提供结构模型文件；可拆卸 3500mAh 电池为选配项，依所购版本配置而定。用户可在开源代码与仿真环境中调整步态策略，将训练结果部署至实机。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/350945a6-50c2-44b1-91df-aca16c6d57e2.jpg?x-bce-process=image/format,f_auto" /></p><p>与套件同步预售的还有五款配件，预售价整体立减 10 元：瑞莎 ZERO 机器人运控交互板、ToF 测距模块 2512、IMU 模块 2530、NP-F 系列电源转接板以及 6530C 散热器。</p><p>其中运控交互板通过 40-Pin 排针连接 ZERO 3W 主板，集成双麦克风接口与双路 TTL 总线舵机接口，用于简化主控、舵机与音频设备之间的接线。购买 IMU 模块 2530 可获赠 NP-F 电源转接板。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/09466d94-8086-4a1a-a7ed-ad437bdb75de.png?x-bce-process=image/format,f_auto" /></p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/fca33521-11ce-42c7-9836-4e2256999d70.png?x-bce-process=image/format,f_auto" /></p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 14:12:28 -0000</pubDate>
+    <guid isPermaLink="true">https://www.ithome.com/1/049/419.htm</guid>
+    <source url="https://www.ithome.com/1/049/419.htm">IT之家</source>
+  </item>
+  <item>
+    <title>[IT之家] Epic 喜加一：原价 9 元恐怖游戏《Together After Dark》再度免费领</title>
+    <link>https://www.ithome.com/1/049/418.htm</link>
+    <description><![CDATA[<p>IT之家 12 月 29 日消息，开发商 ALMNHALI 旗下心理恐怖游戏《Together After Dark》在 Epic 游戏商城再度开启限时免费“喜加一”领取活动，活动将持续至北京时间明年 1 月 2 日，游戏在国区定价为 9 元，IT之家附游戏商品页（<a href="https://store.epicgames.com/p/together-after-dark-fa0ce0?lang" target="_blank"><span class="link-text-start-with-http">https://store.epicgames.com/p/together-after-dark-fa0ce0</span>?lang</a>）。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/7/2d966cb0-fc23-4319-b7a5-f7a893174fa0.png" /></p><p>据介绍，《Together After Dark》是一款支持 1 至 4 人合作游玩的心理恐怖生存游戏。游戏主打多人合作探索与恐怖氛围营造，玩家需要相互配合，共同应对潜伏在黑暗中的危险以逃出生天。</p><p>随着调查不断深入，玩家不仅要面对层出不穷的超自然现象和未知威胁，还需要破解隐藏在森林深处的谜团，逐步揭开事件背后的真相，并努力从这场噩梦般的冒险中生还。</p><h3>游戏图赏：</h3><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/7/d79d51ff-b1c2-4d46-a95b-fed26d2dcdbb.png" /></p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/7/aa6b965b-0ba5-4722-a82b-259a93270c58.png" /></p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/7/fec49112-e31e-4a20-86f0-9ad7079dd929.png" /></p>]]></description>
+    <pubDate>Tue, 29 Dec 2026 14:06:58 -0000</pubDate>
+    <guid isPermaLink="true">https://www.ithome.com/1/049/418.htm</guid>
+    <source url="https://www.ithome.com/1/049/418.htm">IT之家</source>
+  </item>
+  <item>
+    <title>[Hacker News] Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis</title>
+    <link>https://github.com/constantterm/gln</link>
+    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51102377">Comments</a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 11:58:22 -0000</pubDate>
+    <guid isPermaLink="true">https://github.com/constantterm/gln</guid>
+    <source url="https://github.com/constantterm/gln">Hacker News</source>
+  </item>
+  <item>
+    <title>[Hacker News] Sony updates PlayStation privacy policy with AI rules users can't opt out of</title>
+    <link>https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</link>
+    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51102198">Comments</a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 11:37:46 -0000</pubDate>
+    <guid isPermaLink="true">https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</guid>
+    <source url="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html">Hacker News</source>
+  </item>
+  <item>
+    <title>[Hacker News] Anthropic removes Claude feature that silently scanned your devices</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
+    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51101985">Comments</a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 11:12:53 -0000</pubDate>
+    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</guid>
+    <source url="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">Hacker News</source>
+  </item>
+  <item>
+    <title>[Hacker News] Times the US military tried to shoot down the planet Venus</title>
+    <link>https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html</link>
+    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51101836">Comments</a>]]></description>
+    <pubDate>Tue, 29 Dec 2026 10:54:19 -0000</pubDate>
+    <guid isPermaLink="true">https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html</guid>
+    <source url="https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html">Hacker News</source>
   </item>
   <item>
     <title>[小众软件] 14MB，3.9GB 文件秒开：开源编辑器 Winc 0.4 发布</title>
@@ -705,188 +1173,12 @@ GitHub 开源地址：<a href="https://github.com/Austin-tong/music-pilot" rel="
     <source url="https://www.cnbeta.com.tw/articles/science/1593116.htm">cnBeta.COM.TW RSS订阅</source>
   </item>
   <item>
-    <title>[cnBeta.COM.TW RSS订阅] 日本科研团队提出有机夜光材料设计新准则 无需稀土也能实现长效夜光</title>
-    <link>https://www.cnbeta.com.tw/articles/science/1593114.htm</link>
-    <description><![CDATA[<p>紧急情况下突然断电时，夜光标识可以引导人们走向安全出口。目前这类标识大多采用含稀土元素的无机发光涂料，这些原料价格不菲，开采和提炼过程也会给环境带来相当大的负担。</p> <a href="https://www.cnbeta.com.tw/articles/science/1593114.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:24:20 -0000</pubDate>
-    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/science/1593114.htm</guid>
-    <source url="https://www.cnbeta.com.tw/articles/science/1593114.htm">cnBeta.COM.TW RSS订阅</source>
-  </item>
-  <item>
-    <title>[cnBeta.COM.TW RSS订阅] 地球反射的微光或可助NASA寻找下一个宜居世界</title>
-    <link>https://www.cnbeta.com.tw/articles/science/1593112.htm</link>
-    <description><![CDATA[<p>美国国家航空航天局（NASA）的科学家近日检验了一种寻找潜在宜居星球的新方法：把地球当作一颗遥远的系外行星来观测。</p> <a href="https://www.cnbeta.com.tw/articles/science/1593112.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:23:29 -0000</pubDate>
-    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/science/1593112.htm</guid>
-    <source url="https://www.cnbeta.com.tw/articles/science/1593112.htm">cnBeta.COM.TW RSS订阅</source>
-  </item>
-  <item>
-    <title>[cnBeta.COM.TW RSS订阅] 基因改造细菌将废弃塑料变成食品原料</title>
-    <link>https://www.cnbeta.com.tw/articles/science/1593110.htm</link>
-    <description><![CDATA[<p>美国麻省理工学院研究团队通过基因工程改造细菌，将塑料废弃物分解产生的有机化合物转化为维生素和蛋白质等营养物质，并将其制成食品原料，用于制作蛋白棒。这项发表于最新一期《自然·化学工程》杂志的研究，为塑料废弃物资源化利用提供了新思路。</p> <a href="https://www.cnbeta.com.tw/articles/science/1593110.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:22:41 -0000</pubDate>
-    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/science/1593110.htm</guid>
-    <source url="https://www.cnbeta.com.tw/articles/science/1593110.htm">cnBeta.COM.TW RSS订阅</source>
-  </item>
-  <item>
-    <title>[cnBeta.COM.TW RSS订阅] DeepSeek月内第10次故障：网页和API性能下降 对话服务等受影响</title>
-    <link>https://www.cnbeta.com.tw/articles/tech/1593108.htm</link>
-    <description><![CDATA[<p>12月29日16时41分，DeepSeek服务状态页面显示“网页/API 性能下降”，目前“已定位原因，正在实施修复”，受影响的包括对话服务和V4 Pro API服务。这是DeepSeek一天之内的第二次故障。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593108.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:20:16 -0000</pubDate>
-    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593108.htm</guid>
-    <source url="https://www.cnbeta.com.tw/articles/tech/1593108.htm">cnBeta.COM.TW RSS订阅</source>
-  </item>
-  <item>
-    <title>[cnBeta.COM.TW RSS订阅] 博主：一旦iPhone 18e上高刷 将对国产手机造成巨大冲击</title>
-    <link>https://www.cnbeta.com.tw/articles/tech/1593106.htm</link>
-    <description><![CDATA[<p><strong>苹果将在明年上半年推出三款新机，分别是iPhone 18、iPhone 18e和iPhone Air 2，其中iPhone 18e的定位最低，是否配备高刷屏成为该机的最大悬念。</strong>博主数码闲聊站表示，如果苹果违背祖训上了高刷，那对国产手机的冲击力很大。当然，也不排除苹果会效仿iPad mini，硬件配备高刷屏，却通过软件将刷新率锁定在60Hz。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593106.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:19:34 -0000</pubDate>
-    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593106.htm</guid>
-    <source url="https://www.cnbeta.com.tw/articles/tech/1593106.htm">cnBeta.COM.TW RSS订阅</source>
-  </item>
-  <item>
-    <title>[IT之家] 安卓手机也能跑 HarmonyOS 7：开发者开源 Droidmony 项目，还能运行电脑端鸿蒙系统</title>
-    <link>https://www.ithome.com/1/049/253.htm</link>
-    <description><![CDATA[<p>IT之家 12 月 29 日消息，开发者 @OpenHarmony810 近日发布了 Droidmony 开源项目，<strong>支持在 Android 上直接以应用形式运行 HarmonyOS 7 系统</strong>。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/4564d25a-07a4-4a5e-870a-59279cbaf077.png" /></p><p>据这名开发者描述，Droidmony 几乎以原生速度运行 —— 无需刷机、Root 或借助虚拟机，就能在安卓手机上运行 HarmonyOS 7，并支持 120Hz 高刷和 GPU 加速，甚至可以手动安装 HAP 应用。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/c67ec7b9-0b0d-496b-9c37-168131825748.jpg" /></p><p>IT之家注意到，目前 Droidmony 仅适用于搭载骁龙平台的设备，可以“变身”Pura 70 Pro+ 和 MateBook Pro 运行 HarmonyOS 7 系统。</p><p style="text-align: center;"><img alt="Droidmony" src="https://img.ithome.com/newsuploadfiles/2026/12/56347e78-4161-46b3-ad10-8191757b070b.png" /></p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:16:53 -0000</pubDate>
-    <guid isPermaLink="true">https://www.ithome.com/1/049/253.htm</guid>
-    <source url="https://www.ithome.com/1/049/253.htm">IT之家</source>
-  </item>
-  <item>
-    <title>[IT之家] 巨头退场但需求旺盛：消息称成熟制程晶圆代工 2027Q1 报价上涨多达 20%</title>
-    <link>https://www.ithome.com/1/049/247.htm</link>
-    <description><![CDATA[<p>IT之家 12 月 29 日消息，台媒《经济日报》今日报道称，<strong>成熟制程晶圆代工报价将在 2027 年第 1 季度上涨多达两成</strong>。</p><p>从供需两面来看，晶圆代工领域两大巨头台积电、三星电子正逐步压缩 8 英寸产能，将精力集中于 12 英寸；而随着人工智能产业的持续发酵（尤其是高功耗服务器的不断升级迭代），PMIC 和功率半导体需求同步快速攀升。此外，大国政策变动也引发供应链局部化，实际可利用的产能因此下滑。</p><p>机构 TrendForce（集邦）也指出，<strong>全球十大晶圆代工企业的 8 英寸产线利用率在 2026 年出现 10% 回升</strong>，已接近九成，预计明年这部分产能供给仍将相当吃紧，涨价在所难免。</p><blockquote class="ai-point"><h3>延伸阅读</h3><p><span>所谓成熟制程通常指 28nm 及以上工艺。8 英寸晶圆主要生产电源管理 IC、驱动 IC、CIS 图像传感器、MOSFET、功率器件等特征尺寸大于 90nm 的产品；12 英寸晶圆则多用于 CPU、GPU、手机 AP 等需要高效能、高速运算的芯片。</span></p><p><span>据 TrendForce 报道，台积电 6 英寸 Fab2 与 8 英寸 Fab5 预计 2027 年停产，三星则计划 2026 年下半年关停韩国器兴（Giheung）的 8 英寸 S7 厂，月产能减少约 5 万片。</span></p><p><span>AI 服务器功耗攀升是需求激增主因。中芯国际赵海军曾表示，一个装有 72 颗 GPU 的算力机柜，仅电源供应与电源管理器件用量就可达 1.6 万余个。</span></p><p><span>此前世界先进、联电、力积电均已表态 2027 年继续涨价。力积电自 2026 年 7 月起将 8 英寸与 12 英寸逻辑代工价上调 10% 至 15%。</span></p></blockquote>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:15:46 -0000</pubDate>
-    <guid isPermaLink="true">https://www.ithome.com/1/049/247.htm</guid>
-    <source url="https://www.ithome.com/1/049/247.htm">IT之家</source>
-  </item>
-  <item>
-    <title>[cnBeta.COM.TW RSS订阅] 《塞尔达传说：时之笛》被指太像马力欧 任天堂当年笑称希望如此</title>
-    <link>https://www.cnbeta.com.tw/articles/game/1593104.htm</link>
-    <description><![CDATA[<p>近日，ResetEra用户翻出了美国任天堂时任营销副总裁彼得·梅因在1998年接受的一次采访。当年《塞尔达传说：时之笛》尚未发售，部分玩家担心新作的3D动作玩法太像《超级马里奥64》，丢了系列原有的角色扮演特色。梅因当时却笑着表示，希望如此。</p> <a href="https://www.cnbeta.com.tw/articles/game/1593104.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:13:56 -0000</pubDate>
-    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/game/1593104.htm</guid>
-    <source url="https://www.cnbeta.com.tw/articles/game/1593104.htm">cnBeta.COM.TW RSS订阅</source>
-  </item>
-  <item>
-    <title>[cnBeta.COM.TW RSS订阅] “把钱放银行最安全”正在崩塌？圣诞3天，全球10国银行连环失守</title>
-    <link>https://www.cnbeta.com.tw/articles/tech/1593102.htm</link>
-    <description><![CDATA[<p>圣诞假期期间，全球银行业接连拉响网络安全警报。从亚洲到欧洲再到南美洲，多家金融机构相继遭遇网络攻击、客户数据泄露及未经授权的资金转账，部分银行被迫紧急关闭网上银行、限制支付服务。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593102.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:09:13 -0000</pubDate>
-    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593102.htm</guid>
-    <source url="https://www.cnbeta.com.tw/articles/tech/1593102.htm">cnBeta.COM.TW RSS订阅</source>
-  </item>
-  <item>
-    <title>[IT之家] 《龙之家族 3》成 2026 年盗版下载量最高电视剧，力压《辐射 2》《七王国的骑士》</title>
-    <link>https://www.ithome.com/1/049/234.htm</link>
-    <description><![CDATA[<p>IT之家 12 月 29 日消息，据 TorrentFreak 今日发布的年度报告，HBO 剧集《龙之家族》第三季成为 2026 年 BitTorrent 网站盗版下载量最高的电视剧。</p><p>紧随其后的是亚马逊 Prime Video 的《辐射》第二季，第三名则是 HBO 旗下另一部《冰与火之歌 / 权力的游戏》衍生剧《七王国的骑士》。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/28e0e3d6-3a8e-44c5-962e-69e76f2c9981.png" /></p><p>这是《龙之家族》继 2022 年和 2024 年之后，第三次登上 TorrentFreak 年度盗版下载量榜单榜首。该剧于 2026 年推出第三季，此次再度夺冠，也意味着该剧每年推出新剧集时，均位居该榜单第一。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/177df357-5fc8-410b-8446-41d2100db408.jpg" /></p><p>TorrentFreak 今年调整了年度榜单的统计方法。考虑到不同剧集的发行方式存在差异，部分剧集采用每周更新模式，另一些剧集则一次性上线整季内容，因此今年不再单纯比较单集下载量，而是统计每部剧集在新一季首播后 60 天内的总下载量。</p><p>根据榜单，排名第四至第十的剧集依次为《黑帮领地》、《指环王：力量之戒》、《幻视任务》、《嗜血法医：杀魔复生》、《黑袍纠察队》、《塔尔萨之王》和《末日地堡》。</p><p>从流媒体平台分布来看，Netflix 旗下剧集今年没有进入前十名。派拉蒙 Paramount+ 和亚马逊 Prime Video 各有三部剧集上榜，苹果 Apple TV 仅有《末日地堡》入围，迪士尼也仅有《幻视任务》。</p><p>IT之家注：这份榜单根据 BitTorrent 流量采样数据估算得出，而 BitTorrent 仅占盗版传播渠道的一部分，除此之外还有大量用户通过盗版网站在线观看剧集，而这些平台通常不会公开播放数据。</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:08:18 -0000</pubDate>
-    <guid isPermaLink="true">https://www.ithome.com/1/049/234.htm</guid>
-    <source url="https://www.ithome.com/1/049/234.htm">IT之家</source>
-  </item>
-  <item>
-    <title>[cnBeta.COM.TW RSS订阅] 中国AI企业抱团华为半导体：DeepSeek训练用昇腾 中芯国际开工率97%</title>
-    <link>https://www.cnbeta.com.tw/articles/tech/1593100.htm</link>
-    <description><![CDATA[<p>12月29日，据日经中文网报道，DeepSeek等中国AI企业正围绕华为半导体深化合作，通过技术共享等方式抱团，以对抗美国管制。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593100.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:07:41 -0000</pubDate>
-    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593100.htm</guid>
-    <source url="https://www.cnbeta.com.tw/articles/tech/1593100.htm">cnBeta.COM.TW RSS订阅</source>
-  </item>
-  <item>
-    <title>[cnBeta.COM.TW RSS订阅] AI筛查900万篇论文发现740篇存疑 美国国立卫生研究院将移交调查</title>
-    <link>https://www.cnbeta.com.tw/articles/science/1593098.htm</link>
-    <description><![CDATA[<p>12月29日，据美国法律媒体Law Commentary报道，美国国立卫生研究院（NIH）院长杰伊·巴塔查里亚（Jay Bhattacharya）当地时间12月28日宣布，<strong>将把涉嫌科研欺诈的相关线索移交联邦科研诚信机构调查。此前，两个独立研究团队借助AI从约900万篇科学论文中筛出了740篇存在数据异常的论文。</strong></p> <a href="https://www.cnbeta.com.tw/articles/science/1593098.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:06:52 -0000</pubDate>
-    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/science/1593098.htm</guid>
-    <source url="https://www.cnbeta.com.tw/articles/science/1593098.htm">cnBeta.COM.TW RSS订阅</source>
-  </item>
-  <item>
-    <title>[cnBeta.COM.TW RSS订阅] DeepSeek 12月29日再现服务异常：V4 Pro、V4.1 Flash及对话服务受影响，约33分钟恢复</title>
-    <link>https://www.cnbeta.com.tw/articles/tech/1593096.htm</link>
-    <description><![CDATA[<p>12月29日，<strong>DeepSeek今日下午再次出现服务异常，网页端及API服务性能下降，涉及DeepSeek V4 Pro API、DeepSeek V4.1 Flash API和对话服务，目前已恢复正常。</strong></p> <a href="https://www.cnbeta.com.tw/articles/tech/1593096.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:06:16 -0000</pubDate>
-    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593096.htm</guid>
-    <source url="https://www.cnbeta.com.tw/articles/tech/1593096.htm">cnBeta.COM.TW RSS订阅</source>
-  </item>
-  <item>
     <title>[少数派] 社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单</title>
     <link>https://sspai.com/post/121846</link>
     <description><![CDATA[除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon<a href="https://sspai.com/post/121846" target="_blank">查看全文</a>]]></description>
     <pubDate>Tue, 29 Dec 2026 09:03:00 -0000</pubDate>
     <guid isPermaLink="true">https://sspai.com/post/121846</guid>
     <source url="https://sspai.com/post/121846">少数派</source>
-  </item>
-  <item>
-    <title>[IT之家] 2026 年美国数据中心建设许可数量同比激增 83%，弗吉尼亚州独占近半</title>
-    <link>https://www.ithome.com/1/049/231.htm</link>
-    <description><![CDATA[<p>IT之家 12 月 29 日消息，据 Tom's Hardware 报道，研究与许可追踪网站 <span class="link-text-start-with-http">MLQ.ai</span> 的数据显示（数据截至 12 月 24 日），2026 年美国数据中心建设许可数量同比激增 83%，从 2025 年的 1138 份跃升至 2080 份。其中近半数位于弗吉尼亚州，若加上得克萨斯州与亚利桑那州，这三个州合计占到全美许可总量的约 82%。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/f509477f-95ef-43b2-9a4c-bd549a6e939f.jpg?x-bce-process=image/format,f_auto" /></p><p><strong>这些许可涵盖新建、扩建以及消防安全等各类市政审批申报，无论最终是否获批均独立计入</strong>。自 2023 年以来，全美数据中心许可数量呈阶梯式攀升，从 2023 年的 164 份升至 2024 年的 491 份，此后几乎以每年翻倍的速度增长。不过 2026 年各月分布并不均衡，5 月曾高达 309 份，7 月则回落至 88 份，11 月又回升至 184 份。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/18aa0d71-6655-4aba-9cb0-b70803ea9ff9.jpg?x-bce-process=image/format,f_auto" /></p><p><strong>仅弗吉尼亚州劳登县一地今年就录得 674 份许可，约占全美总量的三分之一</strong>，这片紧邻华盛顿特区的区域素有“数据中心巷（Data Center Alley）”之称。弗吉尼亚州稳居榜首并不意外 —— 哈佛大学主导的一项近期研究显示，全美 403 座超大规模数据中心中有 142 座位于该州。按企业统计，亚马逊云科技（AWS）以 281 份许可高居全美单一企业之首，其次是数据中心托管服务商 Equinix（128 份）与微软（102 份）。此外，有超过四分之一的许可未具名运营商，意味着相关科技巨头的实际申报数量可能更高。</p><p>以下为 2026 年（截至 12 月 24 日）美国数据中心许可数量排名前五的州：</p><table><tbody><tr class="firstRow"><td><strong>州</strong></td><td><strong>许可数量</strong></td><td><strong>占全美比例</strong></td><td><strong>许可最多的辖区</strong></td></tr><tr><td>弗吉尼亚州</td><td>1024</td><td>49.2%</td><td>劳登县（674）</td></tr><tr><td>得克萨斯州</td><td>374</td><td>18.0%</td><td>达拉斯（208）</td></tr><tr><td>亚利桑那州</td><td>309</td><td>14.9%</td><td>古德伊尔（154）</td></tr><tr><td>内华达州</td><td>123</td><td>5.9%</td><td>拉斯维加斯（92）</td></tr><tr><td>艾奥瓦州</td><td>82</td><td>3.9%</td><td>锡达拉皮兹（73）</td></tr></tbody></table><p>IT之家注意到，也要留意这一数据的统计局限：该统计口径同时涵盖新建整栋大楼与单个电梯等小型工程，<strong>因此许可数量并不能直接等同于实际新建成的数据中心数量</strong>。例如，达拉斯一座在建的四层数据中心自 8 月以来就产生了至少 19 份许可，涉及不同楼层的布线、管道与制冷；CyrusOne 在弗吉尼亚州某站点的两部电梯也分别算作两条记录。对比来看，<strong>ConstructConnect 统计显示 2026 年 1 月至 10 月全美实际破土动工的数据中心项目为 201 个</strong>；另一方面，<span class="link-text-start-with-http">MLQ.ai</span> 仍在补录历史数据与新增辖区，仅自 11 月中旬以来其历史总库就增加了约三分之一。不过政府宏观数据也印证了扩建热潮：美国人口普查局数据显示，10 月数据中心建筑支出折合年率达 1,052 亿美元<span class="exch-money-value ">（IT之家注：现汇率约合 7,039.56 亿元人民币）</span>，同比增长 94%（仅统计建筑本身，不含内部服务器）。</p><p>与此同时，扩建热潮也遭遇了地方监管阻力。劳登县监事会已于上月投票决定，在重写数据中心与变电站审批规则期间，暂停最长 12 个月的新项目表决，可能影响目前在审的 33 个项目。不过，这一“暂停”并非全面禁令：企业仍可递交申请并进入审查流程，无需监事会表决的项目也可继续推进。目前劳登县已有 114 栋已获批但尚未拿到建筑许可的数据中心大楼，相关新规预计将在 2027 年夏季完成修订。半导体研究机构 SemiAnalysis 也在今年 10 月指出，全美 300 多项地方禁令预计仅会拖延 3 个项目，显示这类暂缓举措的实际冲击可能远小于表面声势。</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 09:00:11 -0000</pubDate>
-    <guid isPermaLink="true">https://www.ithome.com/1/049/231.htm</guid>
-    <source url="https://www.ithome.com/1/049/231.htm">IT之家</source>
-  </item>
-  <item>
-    <title>[IT之家] 惠科首个 M-LED 芯片制造基地在四川南充点亮，一期计划投资 31 亿元</title>
-    <link>https://www.ithome.com/1/049/230.htm</link>
-    <description><![CDATA[<p>IT之家 12 月 29 日消息，惠科 (HKC) 今日宣布，其位于四川南充的<strong>全色系 M-LED 新型显示芯片项目一期正式点亮</strong>。该项目是企业首个 M-LED 芯片制造基地，规划占地 475 亩，其中一期计划投资 31 亿元。</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/eb722ae2-178c-4138-b650-150ebab7cd35.png" /></p><p>IT之家了解到，南充惠科芯晶显示科技有限公司聚焦色系 M-LED 新型显示芯片的研发与制造，覆盖外延生长、芯片制造与封装等关键工艺。<strong>其</strong><strong>一期主要建设 4 英寸全色系 M-LED 新型显示芯片生产线</strong>，设计月产能为 15 万片。</p><p>M-LED 微型发光器件可为更小点间距、更高分辨率的直显产品及精细化分区控光的背光产品提供技术支撑，满足多元化应用需求。本项目将进一步拓展惠科光电显示技术版图，<strong>加强发光芯片与显示背板、封装、模组及终端产品之间的技术协同</strong>，推动上下游研发创新与制造工艺的深度融合。</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 08:57:08 -0000</pubDate>
-    <guid isPermaLink="true">https://www.ithome.com/1/049/230.htm</guid>
-    <source url="https://www.ithome.com/1/049/230.htm">IT之家</source>
-  </item>
-  <item>
-    <title>[IT之家] 12 月第十次故障：DeepSeek 网页与 API 性能下降约 34 分钟，服务恢复后短时间内再次遇到问题</title>
-    <link>https://www.ithome.com/1/049/229.htm</link>
-    <description><![CDATA[<p>IT之家 12 月 29 日消息，2026 年 12 月 29 日，DeepSeek 服务状态页面发布事件报告，确认网页与 API 出现性能下降，事件状态已标记为“已解决”，服务已恢复，持续约 34 分钟。</p><p>但在此次故障解决后，DeepSeek 于 16:41 再次出现网页 / API 性能下降的问题。截至 17:09，此次问题也已得到解决，DeepSeek 服务已恢复，持续约 28 分钟。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/9e1a7a17-e8e1-431b-8467-33253898bd8b.jpg" /></p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/a4057fde-c9de-4ace-b572-ccd2a6e36158.jpg" /></p><p>根据状态页面记录，此次性能下降发生于北京时间 12 月 29 日 15 时 25 分至 15 时 59 分，持续约 34 分钟。受影响的服务包括 DeepSeek V4 Pro API、DeepSeek V4.1 Flash API 以及对话服务。</p><p>在 15 时 25 分的更新记录中，状态页面显示“正在排查问题，以定位原因”，上述三项服务均标记为性能下降。至 15 时 59 分，页面更新为“本次问题已解决，服务已恢复”，三项服务运行状态均显示正常。</p><p>IT之家注意到，这已经是 DeepSeek 本月累计第十次（第七天）发生较严重故障，但此前故障时长均低于 15 分钟。</p><p style="text-align: center;"><img class="nowebp no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/88c89992-9961-4cb6-9b56-b64c588581b8.png" /></p><p>截至发稿，深度求索官方未就此次事件发布进一步说明，暂未披露此次性能下降的具体原因，也未说明受影响用户范围或请求失败比例。</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 08:50:07 -0000</pubDate>
-    <guid isPermaLink="true">https://www.ithome.com/1/049/229.htm</guid>
-    <source url="https://www.ithome.com/1/049/229.htm">IT之家</source>
-  </item>
-  <item>
-    <title>[IT之家] 波兰第二大城市克拉科夫市政厅遭网络攻击，电子政务服务大面积中断</title>
-    <link>https://www.ithome.com/1/049/228.htm</link>
-    <description><![CDATA[<p>IT之家 12 月 29 日消息，据网络安全媒体 The Record 于当地时间 12 月 28 日报道，<strong>波兰第二大城市克拉科夫市政厅遭遇网络攻击，导致大部分电子政务服务中断，当地居民在办理证件、缴纳税费和使用公共交通服务时均受到影响。</strong></p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/3/3f4568db-ff27-4ef4-ad79-e5fc6fe38dcf.jpg?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_28,color_ffffffdd,skw_1,skc_00000051,g_7,blr_50,bls_50,x_11,y_11/format,f_auto" /></p><p>克拉科夫市长卢卡什 · 吉巴拉（Lukasz Gibala）于当地时间 12 月 28 日在 X 平台发文证实：“克拉科夫正在处理一起网络攻击的善后工作，我们正努力恢复用于服务居民的电子服务与系统。”</p><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/94c85a35-4147-4c3f-a554-5bfefc35a634.png?x-bce-process=image/format,f_auto" /></p><p>市政府表示，在 12 月 23 日至 24 日发生攻击后，当局已主动切断 IT 基础设施与互联网的连接以保护数据并防止进一步受损，目前暂未发现数据加密或大规模销毁的迹象。市政厅同时声明称：“现阶段，我们尚未明确确认外传信息中是否包含居民个人数据以及涉及范围，但无法排除这种可能性。”官方表示，绝大部分 IT 系统在技术层面仍可正常运行，当前服务中断主要源自应对攻击所采取的安全隔离措施。</p><p>受此事件影响，<strong>官方文件、证明及行政决定的签发，市政厅现场缴费，以及与居民的电子邮件和电话沟通均出现故障</strong>。当地官方移动应用 mKraków 也受到波及，<strong>导致居民无法通过该应用缴纳停车费、申领部分市政福利、购买公共交通通票或查询公交时刻表</strong>。当局已敦促居民仅在紧急事项时前往市政办公点办理，并在电子邮件恢复前改用传统邮寄方式联系。目前市政府尚未给出全面恢复的时间表，也未披露幕后攻击者身份。</p><p>IT之家查询相关后续报道了解到，克拉科夫市 IT 中心负责人帕维尔 · 施密特（Paweł Schmidt）表示，攻击起初看似普通子系统故障，工作人员于 12 月 24 日早晨介入排查后才发现是一起网络攻击，尽管暂未发现钓鱼邮件证据，但“看起来像是一场来自外部的有针对性、有准备的攻击”；副市长卡罗尔 · 瓦瓦霍夫斯基（Karol Wałachowski）则透露，断网决定是在与国家网络安全应急团队协商后作出的，目的是阻止黑客“窃取信息或访问数据”。</p><p>值得注意的是，近期波兰多家企业与公共机构接连遭遇高调网络攻击，波及国家电网运营商、能源巨头 Orlen 与 Tauron、政府企业门户及波兰航空（LOT）第三方服务商。其中，波兰国家电网运营商上周因遭网攻一度下线官网（内部系统及输电设施未受影响）；能源公司 Orlen 的燃油零售业务在多个欧洲国家受阻，Tauron 则可能发生客户个人信息泄露；12 月中旬波兰政府企业门户因网攻离线并可能涉及约 5000 人数据；本月初波兰航空也披露其负责处理乘客投诉与索赔的第三方服务商遭黑导致数据泄露。目前尚不清楚上述事件之间是否存在关联，也不清楚幕后黑手是谁。</p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 08:50:05 -0000</pubDate>
-    <guid isPermaLink="true">https://www.ithome.com/1/049/228.htm</guid>
-    <source url="https://www.ithome.com/1/049/228.htm">IT之家</source>
-  </item>
-  <item>
-    <title>[IT之家] 摩尔线程创始人张建中称中美 AI 算力 1:7，差距必须通过芯片去填补</title>
-    <link>https://www.ithome.com/1/049/227.htm</link>
-    <description><![CDATA[<p>IT之家 12 月 29 日消息，摩尔线程创始人、董事长兼 CEO 张建中在摩尔线程 MUSA 开发者大会上表示，预计 2027 年 5 万亿以上参数的模型才能参与竞争，10 万亿以上参数的模型才可能跻身全球前三，<strong>而美国与中国的 AI 算力是 7:1，这个差距必须通过芯片去填补</strong>。</p><p style="text-align: center;"><a class="ithome_super_player" href="https://weibo.com/1651428902/Ryc724a5i?refer_flag=1001030103_" target="_blank"><img src="https://img.ithome.com/newsuploadfiles/2026/12/c34e8610-10c5-443a-8b22-723a8361e986.jpg" /></a></p><p>据IT之家今日早些时候报道，在今天的摩尔线程 MUSA 开发者大会上，摩尔线程多款新品发布：</p><ul class="medium-size list-paddingleft-2"><li><p><a href="https://www.ithome.com/1/048/887.htm" target="_blank">摩尔线程“庐山”工程第一片晶圆首秀</a>，全国产打造；</p></li><li><p><a href="https://www.ithome.com/1/048/893.htm" target="_blank">摩尔线程夸娥 3.0 十万卡超级智算集群发布</a>，支持 10 万亿参数以上的超大规模 AI 训练，采用十万卡单体液冷超节点集群设计，AI 算力可达 240 EFLOPS，系统内存达 25PB，存储容量达 350PB；</p></li><li><p><a href="https://www.ithome.com/1/048/902.htm" target="_blank">摩尔线程第一台 AI 智算服务器 MTT SGX6000H 发布</a>，基于摩尔线程新一代旗舰级 GPU S6000 打造，单台性能号称强于某“国际旗舰 BXXX”；</p></li><li><p><a href="https://www.ithome.com/1/048/908.htm" target="_blank">摩尔线程驱动 AI 基础设施核心算力的旗舰级 GPU —— MTT S6000 发布</a>，具备全精度、高算力、大带宽、超互联的特性，原生支持 FP4 至 FP64 全精度计算，AI 算力达到了前代产品 S5000 的 3 倍；</p></li><li><p><a href="https://www.ithome.com/1/048/915.htm" target="_blank">摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 发布</a>，支持原生 FP4 精度，搭载 192GB 大显存，宣称可单卡支撑全场景 AI 应用；</p></li><li><p><a href="https://www.ithome.com/1/048/933.htm" target="_blank">摩尔线程 MTT C256 超节点发布</a>，由 256 颗 MTT S6000 组成，面向 10 万亿级大模型训练与高并发云端推理。AI 算力可达 610 PFLOPS。</p></li></ul><p style="text-align: center;"><img class="no-alt-img" src="https://img.ithome.com/newsuploadfiles/2026/12/4ae1f095-4fea-4da8-bfea-15fe3dc95c18.jpg?x-bce-process=image/format,f_auto" /></p><p class="j_iframe_show ithome-content-placeholder" style="text-align: center;"></p>]]></description>
-    <pubDate>Tue, 29 Dec 2026 08:43:38 -0000</pubDate>
-    <guid isPermaLink="true">https://www.ithome.com/1/049/227.htm</guid>
-    <source url="https://www.ithome.com/1/049/227.htm">IT之家</source>
-  </item>
-  <item>
-    <title>[cnBeta.COM.TW RSS订阅] 图像分析削弱特朗普关于古巴无人机构成威胁的说法</title>
-    <link>https://www.cnbeta.com.tw/articles/tech/1593094.htm</link>
-    <description><![CDATA[<p>武器专家表示，特朗普公布的照片似乎显示的是中短程无人机系统，不太可能对美国本土构成直接安全威胁。多名独立分析人士和美国国防部前官员在审查特朗普政府迄今公布的图像后表示，美国周一凌晨对古巴发动军事打击所针对的无人机，不会对美国本土构成直接安全威胁。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593094.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
-    <pubDate>Tue, 29 Dec 2026 07:31:00 -0000</pubDate>
-    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593094.htm</guid>
-    <source url="https://www.cnbeta.com.tw/articles/tech/1593094.htm">cnBeta.COM.TW RSS订阅</source>
-  </item>
-  <item>
-    <title>[cnBeta.COM.TW RSS订阅] 美联邦法官关闭马斯克与特斯拉4000万美元和解赔偿基金</title>
-    <link>https://www.cnbeta.com.tw/articles/tech/1593092.htm</link>
-    <description><![CDATA[<p>美国一名联邦法官下令关闭埃隆·马斯克（Elon Musk）与特斯拉（TSLA）就证券欺诈案达成和解后设立的投资者赔偿基金。这一裁定为始于2018年特斯拉私有化风波的相关监管善后程序画上句号。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593092.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
-    <pubDate>Tue, 29 Dec 2026 07:29:24 -0000</pubDate>
-    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593092.htm</guid>
-    <source url="https://www.cnbeta.com.tw/articles/tech/1593092.htm">cnBeta.COM.TW RSS订阅</source>
-  </item>
-  <item>
-    <title>[cnBeta.COM.TW RSS订阅] 美团：2027年为骑手提供更多社保补贴 减轻骑手参保负担</title>
-    <link>https://www.cnbeta.com.tw/articles/tech/1593090.htm</link>
-    <description><![CDATA[<p>12月29日下午消息，美团宣布2027年将进一步升级骑手养老保险缴费服务机制，扩大补贴覆盖范围，向更多骑手提供更高比例的社保补贴，进一步减轻骑手个人缴费负担。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593090.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
-    <pubDate>Tue, 29 Dec 2026 07:26:11 -0000</pubDate>
-    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593090.htm</guid>
-    <source url="https://www.cnbeta.com.tw/articles/tech/1593090.htm">cnBeta.COM.TW RSS订阅</source>
-  </item>
-  <item>
-    <title>[cnBeta.COM.TW RSS订阅] “鸿茅药酒事件”当事人谭秦东因病去世 终年47岁</title>
-    <link>https://www.cnbeta.com.tw/articles/tech/1593088.htm</link>
-    <description><![CDATA[<p>谭秦东妻子刘璇在“谭秦东医生”微博账号发布讣告：2026年12月上旬，谭秦东因心衰引发全身多器官衰竭，在ICU重症监护室治疗了半个多月；2026年12月28日凌晨1点30分，谭秦东突发心脏骤停，经医院八个小时的全力抢救，医治无效。2026年12月28日早上9点，谭秦东离世，终年47岁。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593088.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
-    <pubDate>Tue, 29 Dec 2026 07:24:48 -0000</pubDate>
-    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593088.htm</guid>
-    <source url="https://www.cnbeta.com.tw/articles/tech/1593088.htm">cnBeta.COM.TW RSS订阅</source>
   </item>
   <item>
     <title>[小众软件] 《仙剑奇侠传 98 柔情版》第三方高清重制版｜Windows</title>
@@ -1381,62 +1673,6 @@ GitHub 开源地址：<a href="https://github.com/Austin-tong/music-pilot" rel="
     <source url="https://www.appinn.com/eggs-christmas-2026/">小众软件</source>
   </item>
   <item>
-    <title>[Hacker News] rm -rf /usr (2011)</title>
-    <link>https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123</link>
-    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51099356">Comments</a>]]></description>
-    <pubDate>Tue, 29 Dec 2026 05:28:12 -0000</pubDate>
-    <guid isPermaLink="true">https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123</guid>
-    <source url="https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123">Hacker News</source>
-  </item>
-  <item>
-    <title>[cnBeta.COM.TW RSS订阅] 英国前内阁大臣用AI开发“末日App” 帮家庭储备应急物资</title>
-    <link>https://www.cnbeta.com.tw/articles/tech/1593086.htm</link>
-    <description><![CDATA[<p>12月29日，据英国《卫报》报道，<strong>英国前内阁大臣达伦·琼斯（Darren Jones）近日利用AI工具开发了一款“末日App”，帮助普通家庭提前储备物资，以应对自然灾害、网络攻击及大规模停电等突发事件。</strong></p> <a href="https://www.cnbeta.com.tw/articles/tech/1593086.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
-    <pubDate>Tue, 29 Dec 2026 03:53:56 -0000</pubDate>
-    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593086.htm</guid>
-    <source url="https://www.cnbeta.com.tw/articles/tech/1593086.htm">cnBeta.COM.TW RSS订阅</source>
-  </item>
-  <item>
-    <title>[cnBeta.COM.TW RSS订阅] 传西山居开启较大幅度裁员 CEO郭炜炜此前已离职</title>
-    <link>https://www.cnbeta.com.tw/articles/tech/1593084.htm</link>
-    <description><![CDATA[<p>近日，西山居公司整体开启较大幅度人员优化，部分已经谈好赔偿，还有一部分人还在谈赔偿方案。今年8月，金山集团高级副总裁、西山居CEO、《剑网3》系列制作人郭炜炜通过个人微博发文，宣布8月28日是其“在西山居任职的最后一天”，不再保留公司任何内部职务。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593084.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
-    <pubDate>Tue, 29 Dec 2026 03:52:20 -0000</pubDate>
-    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593084.htm</guid>
-    <source url="https://www.cnbeta.com.tw/articles/tech/1593084.htm">cnBeta.COM.TW RSS订阅</source>
-  </item>
-  <item>
-    <title>[cnBeta.COM.TW RSS订阅] Google工程师用Rust重写Chrome标签页、地址栏与工具栏</title>
-    <link>https://www.cnbeta.com.tw/articles/tech/1593082.htm</link>
-    <description><![CDATA[<p>据 Windows Latest 报道，Google正稳步推进用 Rust 语言重写 Chrome 部分界面的工作。目前 Chrome 主要由 C++ 编写，但 Rust 已越来越多地用于内存安全相关组件。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593082.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
-    <pubDate>Tue, 29 Dec 2026 03:50:12 -0000</pubDate>
-    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593082.htm</guid>
-    <source url="https://www.cnbeta.com.tw/articles/tech/1593082.htm">cnBeta.COM.TW RSS订阅</source>
-  </item>
-  <item>
-    <title>[cnBeta.COM.TW RSS订阅] Claude桌面应用被曝暗藏电脑扫描工具 Anthropic称仅为测试</title>
-    <link>https://www.cnbeta.com.tw/articles/tech/1593080.htm</link>
-    <description><![CDATA[<p>Anthropic 日前就 Claude 桌面应用暗中检查部分用户电脑一事作出回应。该公司称，这是一次旨在识别倒卖账号者和“账号农场”的测试，没有任何用户的聊天内容被读取，目前该测试已经关闭。不过，由于用户是在外部开发者发现相关代码后才得知此事，不少人仍然感到不满。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593080.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
-    <pubDate>Tue, 29 Dec 2026 03:49:19 -0000</pubDate>
-    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593080.htm</guid>
-    <source url="https://www.cnbeta.com.tw/articles/tech/1593080.htm">cnBeta.COM.TW RSS订阅</source>
-  </item>
-  <item>
-    <title>[Hacker News] Gratitude in the Time of Private Equity</title>
-    <link>https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/</link>
-    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51098599">Comments</a>]]></description>
-    <pubDate>Tue, 29 Dec 2026 03:48:08 -0000</pubDate>
-    <guid isPermaLink="true">https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/</guid>
-    <source url="https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/">Hacker News</source>
-  </item>
-  <item>
-    <title>[cnBeta.COM.TW RSS订阅] 东京零售商称2026年AMD锐龙处理器销量大幅攀升 约占七成</title>
-    <link>https://www.cnbeta.com.tw/articles/tech/1593078.htm</link>
-    <description><![CDATA[<p>多年来，AMD锐龙处理器一直是游戏玩家和生产力用户的热门之选。据日本媒体ITMedia报道，2026年，东京的零售商见证了锐龙产品普及率明显上升。随着这些商家陆续为全年经营收尾，部分硬件商家表示，AMD在CPU市场上已呈“压倒性优势”。</p> <a href="https://www.cnbeta.com.tw/articles/tech/1593078.htm" target="_blank"><strong>阅读全文</strong></a>]]></description>
-    <pubDate>Tue, 29 Dec 2026 03:46:44 -0000</pubDate>
-    <guid isPermaLink="true">https://www.cnbeta.com.tw/articles/tech/1593078.htm</guid>
-    <source url="https://www.cnbeta.com.tw/articles/tech/1593078.htm">cnBeta.COM.TW RSS订阅</source>
-  </item>
-  <item>
     <title>[少数派] App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你</title>
     <link>https://sspai.com/post/120982</link>
     <description><![CDATA[我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。<a href="https://sspai.com/post/120982" target="_blank">查看全文</a>]]></description>
@@ -1461,92 +1697,12 @@ GitHub 开源地址：<a href="https://github.com/Austin-tong/music-pilot" rel="
     <source url="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">Hacker News</source>
   </item>
   <item>
-    <title>[Hacker News] Humane</title>
-    <link>https://www.yanirnulman.com/humane</link>
-    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51097400">Comments</a>]]></description>
-    <pubDate>Tue, 29 Dec 2026 01:13:50 -0000</pubDate>
-    <guid isPermaLink="true">https://www.yanirnulman.com/humane</guid>
-    <source url="https://www.yanirnulman.com/humane">Hacker News</source>
-  </item>
-  <item>
     <title>[少数派] 派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等</title>
     <link>https://sspai.com/post/121835</link>
     <description><![CDATA[少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...<a href="https://sspai.com/post/121835" target="_blank">查看全文</a>]]></description>
     <pubDate>Tue, 29 Dec 2026 00:26:12 -0000</pubDate>
     <guid isPermaLink="true">https://sspai.com/post/121835</guid>
     <source url="https://sspai.com/post/121835">少数派</source>
-  </item>
-  <item>
-    <title>[Hacker News] The recovery of the Morris Worm's original source code, after 38 years</title>
-    <link>https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm</link>
-    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51095312">Comments</a>]]></description>
-    <pubDate>Mon, 28 Dec 2026 22:13:22 -0000</pubDate>
-    <guid isPermaLink="true">https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm</guid>
-    <source url="https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm">Hacker News</source>
-  </item>
-  <item>
-    <title>[Hacker News] Check if Claude Desktop's hidden device check ran on your computer</title>
-    <link>https://github.com/LayoutXML/Umber-Finch-check</link>
-    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51093851">Comments</a>]]></description>
-    <pubDate>Mon, 28 Dec 2026 20:36:56 -0000</pubDate>
-    <guid isPermaLink="true">https://github.com/LayoutXML/Umber-Finch-check</guid>
-    <source url="https://github.com/LayoutXML/Umber-Finch-check">Hacker News</source>
-  </item>
-  <item>
-    <title>[Hacker News] Time to DeClaude</title>
-    <link>https://de-claude.net/</link>
-    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51093837">Comments</a>]]></description>
-    <pubDate>Mon, 28 Dec 2026 20:36:07 -0000</pubDate>
-    <guid isPermaLink="true">https://de-claude.net/</guid>
-    <source url="https://de-claude.net/">Hacker News</source>
-  </item>
-  <item>
-    <title>[Hacker News] Linux man-pages are no longer maintained due to lack of funding</title>
-    <link>https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/</link>
-    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51093501">Comments</a>]]></description>
-    <pubDate>Mon, 28 Dec 2026 20:16:25 -0000</pubDate>
-    <guid isPermaLink="true">https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/</guid>
-    <source url="https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/">Hacker News</source>
-  </item>
-  <item>
-    <title>[Hacker News] The Mind of a DeepSeek Engineer</title>
-    <link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
-    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51093131">Comments</a>]]></description>
-    <pubDate>Mon, 28 Dec 2026 19:51:59 -0000</pubDate>
-    <guid isPermaLink="true">https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</guid>
-    <source url="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer">Hacker News</source>
-  </item>
-  <item>
-    <title>[Hacker News] What will enter the public domain in 2027?</title>
-    <link>https://publicdomainreview.org/features/entering-the-public-domain/2027/</link>
-    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51092981">Comments</a>]]></description>
-    <pubDate>Mon, 28 Dec 2026 19:39:32 -0000</pubDate>
-    <guid isPermaLink="true">https://publicdomainreview.org/features/entering-the-public-domain/2027/</guid>
-    <source url="https://publicdomainreview.org/features/entering-the-public-domain/2027/">Hacker News</source>
-  </item>
-  <item>
-    <title>[Hacker News] Mosquito biting preferences at a large music festival</title>
-    <link>https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875</link>
-    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51092939">Comments</a>]]></description>
-    <pubDate>Mon, 28 Dec 2026 19:36:56 -0000</pubDate>
-    <guid isPermaLink="true">https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875</guid>
-    <source url="https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875">Hacker News</source>
-  </item>
-  <item>
-    <title>[Hacker News] Major breach of Ansible's official registry</title>
-    <link>https://lava.security/blog/ansible-galaxy-compromise</link>
-    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51090466">Comments</a>]]></description>
-    <pubDate>Mon, 28 Dec 2026 17:00:54 -0000</pubDate>
-    <guid isPermaLink="true">https://lava.security/blog/ansible-galaxy-compromise</guid>
-    <source url="https://lava.security/blog/ansible-galaxy-compromise">Hacker News</source>
-  </item>
-  <item>
-    <title>[Hacker News] Claymation with Three.js</title>
-    <link>https://github.com/fournarin/claymation</link>
-    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51090336">Comments</a>]]></description>
-    <pubDate>Mon, 28 Dec 2026 16:52:49 -0000</pubDate>
-    <guid isPermaLink="true">https://github.com/fournarin/claymation</guid>
-    <source url="https://github.com/fournarin/claymation">Hacker News</source>
   </item>
   <item>
     <title>[异次元软件世界] 情怀杀！微软重制新版 XP+Win11 经典“融合”壁纸，致敬蓝天绿丘 (暗亮双版)</title>
@@ -1569,12 +1725,12 @@ iOS / Google Play 版使用兑换码 IPLAYSOFT，可 5 折买断永久版…… 
     <source url="https://www.iplaysoft.com/p/showcal">异次元软件世界</source>
   </item>
   <item>
-    <title>[Hacker News] ESPC386: An ESP32-Powered PC Emulator</title>
-    <link>https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/</link>
-    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51087520">Comments</a>]]></description>
-    <pubDate>Mon, 28 Dec 2026 13:47:54 -0000</pubDate>
-    <guid isPermaLink="true">https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/</guid>
-    <source url="https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/">Hacker News</source>
+    <title>[Hacker News] Building a C++ Build System with C++ Modules Support</title>
+    <link>https://ozgurakkurt.com/blog/cpp-build-system/</link>
+    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51087680">Comments</a>]]></description>
+    <pubDate>Mon, 28 Dec 2026 13:58:56 -0000</pubDate>
+    <guid isPermaLink="true">https://ozgurakkurt.com/blog/cpp-build-system/</guid>
+    <source url="https://ozgurakkurt.com/blog/cpp-build-system/">Hacker News</source>
   </item>
   <item>
     <title>[小众软件] 知名种子站 EZTV 遭入侵：抽查 500 条下载链接，498 条指向恶意软件</title>
@@ -1668,12 +1824,12 @@ iOS / Google Play 版使用兑换码 IPLAYSOFT，可 5 折买断永久版…… 
     <source url="https://www.appinn.com/eztv-hacked-malware/">小众软件</source>
   </item>
   <item>
-    <title>[Hacker News] Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work</title>
-    <link>https://iamtechartist.com/medical-imaging/</link>
-    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51085018">Comments</a>]]></description>
-    <pubDate>Mon, 28 Dec 2026 10:18:12 -0000</pubDate>
-    <guid isPermaLink="true">https://iamtechartist.com/medical-imaging/</guid>
-    <source url="https://iamtechartist.com/medical-imaging/">Hacker News</source>
+    <title>[Hacker News] Counting large numbers of events in small floating point registers</title>
+    <link>https://dotat.at/@/2026-12-02-approx-count.html</link>
+    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51086379">Comments</a>]]></description>
+    <pubDate>Mon, 28 Dec 2026 12:20:17 -0000</pubDate>
+    <guid isPermaLink="true">https://dotat.at/@/2026-12-02-approx-count.html</guid>
+    <source url="https://dotat.at/@/2026-12-02-approx-count.html">Hacker News</source>
   </item>
   <item>
     <title>[少数派] 派评 | 近期值得关注的 App</title>
@@ -1929,14 +2085,6 @@ iOS / Google Play 版使用兑换码 IPLAYSOFT，可 5 折买断永久版…… 
     <pubDate>Mon, 28 Dec 2026 09:24:39 -0000</pubDate>
     <guid isPermaLink="true">https://www.appinn.com/desktopwallpaper-3-26/</guid>
     <source url="https://www.appinn.com/desktopwallpaper-3-26/">小众软件</source>
-  </item>
-  <item>
-    <title>[Hacker News] Milk and Cookies: An Abstract Algebra</title>
-    <link>https://xorvoid.com/milk_and_cookies.html</link>
-    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51084377">Comments</a>]]></description>
-    <pubDate>Mon, 28 Dec 2026 09:13:51 -0000</pubDate>
-    <guid isPermaLink="true">https://xorvoid.com/milk_and_cookies.html</guid>
-    <source url="https://xorvoid.com/milk_and_cookies.html">Hacker News</source>
   </item>
   <item>
     <title>[少数派] 教育的新目标，绝不是换套题来做</title>
@@ -2224,14 +2372,6 @@ iOS / Google Play 版使用兑换码 IPLAYSOFT，可 5 折买断永久版…… 
     <pubDate>Sun, 27 Dec 2026 23:21:09 -0000</pubDate>
     <guid isPermaLink="true">https://sspai.com/post/121734</guid>
     <source url="https://sspai.com/post/121734">少数派</source>
-  </item>
-  <item>
-    <title>[Hacker News] Show HN: gpucc – An experimental fully GPU-based C compiler</title>
-    <link>https://github.com/kklemon/gpucc</link>
-    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51079151">Comments</a>]]></description>
-    <pubDate>Sun, 27 Dec 2026 22:56:12 -0000</pubDate>
-    <guid isPermaLink="true">https://github.com/kklemon/gpucc</guid>
-    <source url="https://github.com/kklemon/gpucc">Hacker News</source>
   </item>
   <item>
     <title>[小众软件] Obsidian 发布 2026 年度用户调查：本地存储第一，Markdown 第二</title>
@@ -2622,14 +2762,6 @@ iOS / Google Play 版使用兑换码 IPLAYSOFT，可 5 折买断永久版…… 
     <source url="https://www.appinn.com/evihcra/">小众软件</source>
   </item>
   <item>
-    <title>[Hacker News] NetBSD: The operating system that refuses to retire</title>
-    <link>https://yespress.io/netbsd</link>
-    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51071582">Comments</a>]]></description>
-    <pubDate>Sun, 27 Dec 2026 08:02:30 -0000</pubDate>
-    <guid isPermaLink="true">https://yespress.io/netbsd</guid>
-    <source url="https://yespress.io/netbsd">Hacker News</source>
-  </item>
-  <item>
     <title>[少数派] 都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？</title>
     <link>https://sspai.com/post/121442</link>
     <description><![CDATA[AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己<a href="https://sspai.com/post/121442" target="_blank">查看全文</a>]]></description>
@@ -2638,12 +2770,20 @@ iOS / Google Play 版使用兑换码 IPLAYSOFT，可 5 折买断永久版…… 
     <source url="https://sspai.com/post/121442">少数派</source>
   </item>
   <item>
-    <title>[Hacker News] Lockfree Programming: A Mental Model</title>
-    <link>https://xorvoid.com/lockfree_programming_a_mental_model.html</link>
-    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51069475">Comments</a>]]></description>
-    <pubDate>Sun, 27 Dec 2026 02:22:32 -0000</pubDate>
-    <guid isPermaLink="true">https://xorvoid.com/lockfree_programming_a_mental_model.html</guid>
-    <source url="https://xorvoid.com/lockfree_programming_a_mental_model.html">Hacker News</source>
+    <title>[Hacker News] PocketNT: Run Windows on ARM64 programs natively on Android</title>
+    <link>https://github.com/everettjf/PocketNT</link>
+    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51069843">Comments</a>]]></description>
+    <pubDate>Sun, 27 Dec 2026 03:17:23 -0000</pubDate>
+    <guid isPermaLink="true">https://github.com/everettjf/PocketNT</guid>
+    <source url="https://github.com/everettjf/PocketNT">Hacker News</source>
+  </item>
+  <item>
+    <title>[Hacker News] Taming Reward Seeking in Inkling 2 Small and Mini</title>
+    <link>https://thinkingmachines.ai/blog/taming-reward-seeking/</link>
+    <description><![CDATA[<a href="https://news.ycombinator.com/item?id=51063549">Comments</a>]]></description>
+    <pubDate>Sat, 26 Dec 2026 17:03:18 -0000</pubDate>
+    <guid isPermaLink="true">https://thinkingmachines.ai/blog/taming-reward-seeking/</guid>
+    <source url="https://thinkingmachines.ai/blog/taming-reward-seeking/">Hacker News</source>
   </item>
   <item>
     <title>[小众软件] ViewRS：赶快卸载 Windows 自带照片！Rust 打造，16MB 开源看图神器，双击秒开[Win/macOS/Linux]</title>
@@ -4273,14 +4413,6 @@ Glance SSH 把 SSH 终端、SFTP 文件管理和 Amazon S3 放进了同一个 Ap
     <source url="http://www.dgtle.com/article-1704645-1.html">数字尾巴</source>
   </item>
   <item>
-    <title>[数字尾巴] vivo Y200 GT 体验：新一代国民神机？</title>
-    <link>http://www.dgtle.com/article-1704224-1.html</link>
-    <description><![CDATA[<p>vivo Y 系列一直是蓝厂产品的中流砥柱，因为这个系列可以说是面向于最广大人民群众而打造的。每一代新品的表现如何，将会直接影响到 vivo 在整个手机市场的占有份额，所以 vivo 在 Y 系列也是下足了功夫。那 vivo 最新推出的 Y200 GT 又能不能成为新一代国民神机？值得我们一起探究。<br /></p><figure class="img-alt-wap"><img src="http://s1.dgtle.com/dgtle_img/article/2024/05/20/b4199202405201015317234_1800_500_w.jpeg?imageView2/2/w/600" /></figure><p><b>直屏 + 轻薄机身</b></p><p></p><div style="text-align: justify;"><b><br /></b></div>vivo 在产品设计方面依旧有自己的坚持，vivo Y200 GT 正是延续了旗下性能系列 iQOO 的舷窗 DECO，相信大家都非常熟悉了。<br /><p></p><figure class="img-alt-wap"><img src="http://s1.dgtle.com/dgtle_img/article/2024/05/20/d5329202405201017025576_1800_500_w.jpeg?imageView2/2/w/600" /></figure><p>比较有意思的是蓝色的 「风暴」 配色，顾名思义后盖的纹理就如风暴一般，在不同的光线下，风暴的反射纹理会有所不同。萤石 AG 磨砂的设计，在增加手感的同时，也减少了沾染指纹的问题。<br /></p><figure class="img-alt-wap"><img src="http://s1.dgtle.com/dgtle_img/article/2024/05/20/0f217202405201019599242_1800_500_w.jpeg?imageView2/2/w/600" /></figure><p>屏幕方面是 6.78 英寸的直屏，分辨率为 2800*1260，支持 144Hz 高刷。而且在高亮度能做到 1Pulse 类 DC 调光，低亮度是 3840Hz 高频 PWM 调光，照顾到各种亮度下的护眼情况。如果对频闪比较敏感的话，一定要注意选择低亮度有高频 PWM 的屏幕。<br /></p><figure class="img-alt-wap"><img src="http://s1.dgtle.com/dgtle_img/article/2024/05/20/fe508202405201020308351_1800_500_w.jpeg?imageView2/2/w/600" /></figure><p>手机本体只有 7.98mm 的厚度和 194.6 克的重量，能够兼顾到大屏和轻薄手感。直立边框的边缘也做了手感优化，拿在手上不会觉得撑手。<br /></p><figure class="img-alt-wap"><img src="http://s1.dgtle.com/dgtle_img/article/2024/05/20/867aa202405201020461585_1800_500_w.jpeg?imageView2/2/w/600" /></figure><p>而且必须要说的是，在蓝厂系中端机都取消屏幕支架之后，新机器的边框宽度和整体颜值都得到了提升，质感表现是很有惊喜的。<br /></p><figure class="img-alt-wap"><img src="http://s1.dgtle.com/dgtle_img/article/2024/05/20/92c0e202405201021027402_1800_500_w.jpeg?imageView2/2/w/600" /></figure><p><b>低功耗高性能</b></p><p></p><div style="text-align: justify;"><b><br /></b></div>由于是面向最广大用户的中端产品定位，SoC 的选择尤为重要。vivo Y200 GT 采用了第三代骁龙 7 SoC，由台积电 4nm 工艺制程打造。第三代骁龙 7 延续了第二代骁龙 8 的诸多先进设计，同时又保持了骁龙 7 系的低功耗特性，似乎是更值得选择的国民 SoC。<br /><br />简单测试了一下常规跑分软件，安兔兔跑分超过 85 万，3DMark Wild Life 跑分为 5310，GeekBench6 单核分数是 1196，多核为 3241。这个测试成绩对于这颗 SoC 而言也是属于比较好的发挥，可见 vivo 现在对于性能释放做得比较积极，对于用户而言当然是有益的。<br /><p></p><figure class="img-alt-wap"><img src="http://s1.dgtle.com/dgtle_img/article/2024/05/20/a98ea202405201021535375.jpeg?imageView2/2/w/600" /></figure><p>再配合现在已经打磨得很成熟的 OriginOS 4，日常使用还是足够丝滑的。比较有意思的还是在于蓝心小 V 目前的可用性已经足够好，不仅是贴心的智能助理，生活、工作上有问题现在都习惯直接问蓝心小 V，大模型生成的答案准确性很高，还不会有烦人的广告。<br /></p><figure class="img-alt-wap"><img src="http://s1.dgtle.com/dgtle_img/article/2024/05/20/b91e7202405201022386444_1800_500_w.jpeg?imageView2/2/w/600" /></figure><p>在生活、工作之余，这台手机的性能也足以畅玩 《王者荣耀》、《和平精英》 等国民游戏。实际测试下来，这两款游戏都可以做到当前可开启画质的最高帧数运行。<br /></p><figure class="img-alt-wap"><img src="http://s1.dgtle.com/dgtle_img/article/2024/05/20/27454202405201023464741.jpeg?imageView2/2/w/600" /></figure><figure class="img-alt-wap"><img src="http://s1.dgtle.com/dgtle_img/article/2024/05/20/687ca202405201024012421.jpeg?imageView2/2/w/600" /></figure><p>但如果你想畅玩 《原神》 的话，那可能就需要适当降低画质了，毕竟这个游戏本身优化不算特别好。<br /><br /><b>工作和生活，既要和又要</b></p><p></p><div style="text-align: justify;"><b><br /></b></div>其实从这几天体验下来就能发现，vivo Y200 GT 在定义产品的时候，就已经洞察完受众用户的特殊需求了。因为 vivo Y200 系列专门推出了全新的 「职业模式」，开启之后能够实现自动增强屏幕亮度、延长自动锁屏时间（20 分钟）、免提通话增强，更离谱的是，还能在数据网络下提升外卖应用抢单的网络能力。<br /><p></p><figure class="img-alt-wap"><img src="http://s1.dgtle.com/dgtle_img/article/2024/05/20/c2e25202405201024568352_1800_500_w.jpeg?imageView2/2/w/600" /></figure><p>很明显这些功能的使用场景确实是应对了真实的户外工作场景，如果从事长时间户外物流运输工作，那这些特色功能相信也可以解决工作上的痛点。<br /><br />更重要的是，vivo Y200 GT 还有 6000 毫安时蓝海大电池和 80W 超级快充。经过实际测试，以 40% 亮度在线观看 2 小时视频前台耗电仅为 6%。90% 亮度模拟户外地图导航一小时前台耗电为 7%，这个续航表现非常夸张。就算超高强度工作一整天，应该都可以轻松应对。6000 毫安时蓝海大电池和极低功耗的第三代骁龙 7 这个甜点组合，满足用户长时间续航和较好性能的双重需求。<br /></p><figure class="img-alt-wap"><img src="http://s1.dgtle.com/dgtle_img/article/2024/05/20/9923c202405201025164086_1800_500_w.jpeg?imageView2/2/w/600" /></figure><p>为了满足工作需求，vivo Y200 GT 也提升了相应的耐用性能力，支持 IP64 防尘防水。基本上日常的防溅水和雨水淋湿不会对它造成影响，而且还支持湿手操控，这一点是比较贴心的。<br /><br />手机虽然是大屏和轻薄的设计方向，不过整体刚性是没有问题的。采用了 vivo 磐石抗摔结构打造，内部有坚固的骨架和缓冲设计保护重要零部件，拿在手上扎实的手感让人放心。<br /><br />而在影像方面，vivo Y200 GT 使用的是一颗 LYT600 传感器，5000 万像素，另外还有一颗是 200 万像素的虚化摄像头。<br /></p><figure class="img-alt-wap"><img src="http://s1.dgtle.com/dgtle_img/article/2024/05/20/c2b56202405201025339296_1800_500_w.jpeg?imageView2/2/w/600" /></figure><p>虽说传感器本身规格不是很高，但 vivo 的调校还是相当靠谱了。白天自然不用多说，画面色彩真实、宽容度很高，在大太阳下，依旧可以还原云层细节和景物内容。<br /></p><figure class="img-alt-wap"><img src="http://s1.dgtle.com/dgtle_img/article/2024/05/20/35561202405201026156930_1800_500_w.jpeg?imageView2/2/w/600" /></figure><figure class="img-alt-wap"><img src="http://s1.dgtle.com/dgtle_img/article/2024/05/20/ee0b2202405201026249749_1800_500_w.jpeg?imageView2/2/w/600" /></figure><p>比较惊喜的还是在夜景方面，vivo 长久以来的强算法能力得到充分发挥。不仅准确还原了灯光颜色和细节，把灯光过曝和阴影欠曝的部分都计算回来了，噪点优化算法很优秀。而且整体画面曝光控制得很不错，比肉眼所见稍亮一些，直出的效果已经很完善。<br /></p><figure class="img-alt-wap"><img src="http://s1.dgtle.com/dgtle_img/article/2024/05/20/776f220240520102649746_1800_500_w.jpeg?imageView2/2/w/600" /></figure><figure class="img-alt-wap"><img src="http://s1.dgtle.com/dgtle_img/article/2024/05/20/dc3be202405201027056714_1800_500_w.jpeg?imageView2/2/w/600" /></figure><p><b>总结</b></p><p></p><div style="text-align: justify;"><b><br /></b></div>对于很多人而言，可能旗舰手机并不是他们的必需品，毕竟没那么多人一定要最强的芯片和最强的影像。<p></p><figure class="img-alt-wap"><img src="http://s1.dgtle.com/dgtle_img/article/2024/05/20/08351202405201028478839_1800_500_w.jpeg?imageView2/2/w/600" /></figure><p><span style="letter-spacing: 0px;">细想一下绝大部分用户使用手机的需求：有一个高清大屏方便观看、大电池不用担心续航问题、足够的性能满足流畅运行、甚至能简单玩玩大众游戏、基础的拍照能力。以上提及的这些需求，vivo Y200 GT 都可以满足，更重要的是，方方面面都能给到你不错的体验，甚至能说很多地方都是有惊喜的。</span></p><p><br />简单来说，vivo Y200 GT 就是一款配置均衡而全面的国民神机，它能够兼顾绝大部分用户的使用需求，同时它足够耐用好用，自然也是工作用机的好选择。</p><p><br /></p>]]></description>
-    <pubDate>Mon, 20 May 2024 07:15:50 -0000</pubDate>
-    <guid isPermaLink="true">http://www.dgtle.com/article-1704224-1.html</guid>
-    <source url="http://www.dgtle.com/article-1704224-1.html">数字尾巴</source>
-  </item>
-  <item>
     <title>[Surely I am Joking] 计算机科学基础班第 5 期成功结束</title>
     <link>https://yinwang.org/posts/cs5-completed</link>
     <description><![CDATA[<p>现在我可以宣布，计算机科学基础班（第5期）已经圆满结束。课程的效果大大超乎了我的预期。不但原有的内容得到了很大改进，而且新增加的命令式编程方法，Python，Java，Rust 语言，也恰好地实现了它们的作用。到最后还增加了一节特别的 Bonus 课：C++。</p>
@@ -4382,6 +4514,14 @@ Glance SSH 把 SSH 终端、SFTP 文件管理和 Amazon S3 放进了同一个 Ap
     <pubDate>Fri, 22 Dec 2023 16:00:00 -0000</pubDate>
     <guid isPermaLink="true">https://yinwang.org/posts/cs-course-5</guid>
     <source url="https://yinwang.org/posts/cs-course-5">Surely I am Joking</source>
+  </item>
+  <item>
+    <title>[数字尾巴] 「我的苹果新品体验」获奖名单公示</title>
+    <link>http://www.dgtle.com/article-1691945-1.html</link>
+    <description><![CDATA[<p>本次活动正式结束，恭喜以下用户获得「我的苹果新品体验」奖励。</p><p><br /></p><p><br /></p><p>另外也特别感谢参与本次活动的尾巴们，期待未来能看到更多你们的作品。</p><p><br /></p><p><br /></p><p>一等奖（倍思数码配件大礼包 ProMax）：</p><p>锤石<br />获奖作品：<a href="https://www.dgtle.com/article-1692574-1.html?backend=1" style="background-color: rgb(252, 252, 252); letter-spacing: 0px;" target="_blank">https://www.dgtle.com/article-1692574-1.html?backend=1</a></p><p><br /></p><p><br /></p><p>二等奖（倍思数码配件大礼包 Pro）：</p><p>他山石</p><p>获奖作品：<a href="https://www.dgtle.com/article-1692920-1.html?backend=1" target="_blank">https://www.dgtle.com/article-1692920-1.html?backend=1</a><br />独钓邕江雪</p><p>获奖作品：<a href="https://www.dgtle.com/article-1692637-1.html?backend=1" style="background-color: rgb(252, 252, 252); letter-spacing: 0px;" target="_blank">https://www.dgtle.com/article-1692637-1.html?backend=1</a></p><p><br /></p><p><br /></p><p>三等奖（倍思数码配件大礼包 Plus）：</p><p>風efeng</p><p>获奖作品：<a href="https://www.dgtle.com/article-1692694-1.html?backend=1" target="_blank">https://www.dgtle.com/article-1692694-1.html?backend=1</a><br />可乐换雪碧不加冰</p><p>获奖作品：<a href="https://www.dgtle.com/article-1692641-1.html?backend=1" target="_blank">https://www.dgtle.com/article-1692641-1.html?backend=1</a><br />samtoxic</p><p>获奖作品：<a href="https://www.dgtle.com/article-1694592-1.html?backend=1" style="background-color: rgb(252, 252, 252); letter-spacing: 0px;" target="_blank">https://www.dgtle.com/article-1694592-1.html?backend=1</a><br /></p><hr /><p><span style="letter-spacing: 0px;">iPhone 15 系列产品今日正式发售啦，下单的尾巴们都收到货了吗？新品实际上手体验如何？有哪些地方超出你的预期？欢迎大家来数字尾巴社区分享你的真机上手体验，优质内容有机会获得尾巴官方赠送的倍思手机配件大礼包哦。</span><br /></p><p> </p><p><br /></p><h2><b>活动时间：</b></h2><p><br /></p><p>9 月 22 日—11 月 22 日</p><p><br /></p><p><br /></p><h2><b>活动参与：</b></h2><p><br /></p><p>▪ 在数字尾巴社区内以文章的形式发表你对苹果新产品的主观测评，要求图文并茂，内容充实；</p><p><br /></p><p>▪ 完成文章发布后，请在本活动评论区留下投稿的文章标题与链接，以便运营人员统计和推荐。</p><p><br /></p><p>▪ 注：文章在发布时请选择标签「手机」进行发布，发布在其他标签下默认不参与本次活动！<br /><br /></p><h4><b>注：运营同学将为每篇文章首段加入活动引导语，请勿删除！</b></h4><p><br /><br /></p><h2><b>创作指引：</b></h2><div><b><br /></b></div><p>▪ 图文建议：插图数量≥6张，拒绝网图，文字≥800字，注意空行，排版美观；</p><p>▪ 选题建议：可以从横向对比、纵向深入、功能交互等选题入手，拒绝参数堆砌。</p><p><br /></p><p><br /></p><h2><b>创作案例：</b></h2><div><p></p><figure class="img-alt-wap"><img src="http://s1.dgtle.com/dgtle_img/article/2023/09/18/d69dd202309181432331548_1800_500_w.png?imageView2/2/w/600" /></figure><p style="text-align: center;">石鸽：<a href="https://www.dgtle.com/article-1675053-1.html" style="letter-spacing: 0px;" target="_blank">iPhone 14 Pro 和它的朋友们</a></p><p style="text-align: center;"><br /></p><p></p><figure class="img-alt-wap"><img src="http://s1.dgtle.com/dgtle_img/article/2023/09/18/a67e9202309181434524348_1800_500_w.png?imageView2/2/w/600" /></figure><p></p><p style="text-align: center;">麦豆爸爸:<a href="https://www.dgtle.com/article-1675033-1.html" style="letter-spacing: 0px;" target="_blank">iPhone 14 Pro 14天使用报告，寻找你自己的「数码周期」</a></p><p style="text-align: center;"><br /></p><p></p><figure class="img-alt-wap"><img src="http://s1.dgtle.com/dgtle_img/article/2023/09/18/a3711202309181436127366_1800_500_w.png?imageView2/2/w/600" title="" /></figure><p></p><p></p><div style="text-align: center;"><span style="letter-spacing: 0px;">ABinYa:</span><a href="https://www.dgtle.com/article-1675052-1.html" style="letter-spacing: 0px;" target="_blank">王守义十四香到底香不香？ —— iPhone 14 Pro上手初体验</a></div><div style="text-align: center;"><br /></div><div style="text-align: center;"><br /></div><div style="text-align: center;"><br /></div><p></p></div><h2><b>活动评选：</b></h2><p><br /></p><p>50% 转赞评数据＋50% 编辑评定，若多篇投稿，则选择数据最佳的那一篇纳入评选。</p><p><br /><br /></p><h2><b>活动奖励：</b></h2><p></p><p><br /></p><p>一等奖：倍思数码配件大礼包 ProMax*1<br /></p><figure class="img-alt-wap"><figure class="img-alt-wap"><img src="http://s1.dgtle.com/dgtle_img/article/2023/09/19/6446b202309191216308183_1800_500_w.jpeg?imageView2/2/w/600" title="" /></figure><p></p></figure><p>二等奖：倍思数码配件大礼包 Pro*2<br /></p><figure class="img-alt-wap"><figure class="img-alt-wap"><img src="http://s1.dgtle.com/dgtle_img/article/2023/09/19/52204202309191216336009_1800_500_w.jpeg?imageView2/2/w/600" /></figure></figure><p>三等奖：倍思数码配件大礼包 Plus*3<br /></p><figure class="img-alt-wap"><figure class="img-alt-wap"><img src="http://s1.dgtle.com/dgtle_img/article/2023/09/19/c9a9a20230919121649884_1800_500_w.jpeg?imageView2/2/w/600" /></figure><p></p></figure><h4><b>注：本次活动奖品礼包中的手机保护壳、手机贴膜型号只可选择 iPhone 15 系列，谢谢！</b></h4><p><br /><br /></p><p></p><p></p><p></p><h2><b>活动说明：</b></h2><p><b><br /></b></p><p>▪ 若内容被举报存在抄袭、洗稿行为，经查实将直接取消获奖资格；<br /></p><p><br /></p><p>▪ 投稿内容若有广告软文痕迹将不予推荐，投稿内容必须首发数字尾巴平台；<br /><br /></p><p>▪ 活动将于 11 月 22 日 23 时 59 分正式结束，请注意预留审核及运营推荐时间，避免影响内容数据；<br /><br /></p><p>▪ 获奖评选会综合考量内容质量、多篇投稿、一稿多投等因素对获奖名额进行最终的调整；<br /><br /></p><p>▪ 报名用户如在活动期间，违反平台规则导致账号封禁，将取消获奖资格或追回相应奖励；<br /><br /></p><p>▪ 本次活动获奖用户需已兴趣形式分享所获奖品，投稿则代表着已知悉并同意此次的要求；<br /><br /></p><p></p><p>▪ 本次活动最终解释权归数字尾巴公司所有，如有任何问题可在站内私信联系「尾<span style="letter-spacing: 0px;">巴风纪委员」或「尾巴小秘书」</span><span style="letter-spacing: 0px;">。</span></p><p><br /></p>]]></description>
+    <pubDate>Fri, 08 Dec 2023 12:00:00 -0000</pubDate>
+    <guid isPermaLink="true">http://www.dgtle.com/article-1691945-1.html</guid>
+    <source url="http://www.dgtle.com/article-1691945-1.html">数字尾巴</source>
   </item>
   <item>
     <title>[Surely I am Joking] 根治脚气的简单方法</title>
